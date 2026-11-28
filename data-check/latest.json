@@ -1,15 +1,15 @@
 {
-  "run_at": "2026-11-27T16:43:45+00:00",
-  "date": "2026-11-27",
+  "run_at": "2026-11-28T15:36:08+00:00",
+  "date": "2026-11-28",
   "verified": "2026-10-23",
-  "verified_age_days": 35,
+  "verified_age_days": 36,
   "partial": false,
-  "report": "report-2026-11-27.md",
+  "report": "report-2026-11-28.md",
   "total": 86,
   "counts": {
-    "changed": 3,
+    "changed": 2,
     "baseline": 0,
-    "unchanged": 80,
+    "unchanged": 81,
     "blocked": 1,
     "unreachable": 2
   },
@@ -18,7 +18,24 @@
     {
       "id": "unltd-climate-action",
       "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 5,
+      "runs": 6,
+      "dates": [
+        "6 January 2027"
+      ],
+      "money": [],
+      "signals": [
+        "Next round on 6 January 2027 at 10:00 (38 days)"
+      ],
+      "name": "Community Climate Action",
+      "funder": "UnLtd",
+      "url": "https://unltd.org.uk/community-climate-action/",
+      "last_seen": "2026-11-28T15:36:08+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "unltd-awards",
+      "first_seen": "2026-11-23T18:16:48+00:00",
+      "runs": 6,
       "dates": [
         "6 January 2027"
       ],
@@ -26,27 +43,10 @@
       "signals": [
         "Next round on 6 January 2027 at 10:00 (39 days)"
       ],
-      "name": "Community Climate Action",
-      "funder": "UnLtd",
-      "url": "https://unltd.org.uk/community-climate-action/",
-      "last_seen": "2026-11-27T16:43:45+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "unltd-awards",
-      "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 5,
-      "dates": [
-        "6 January 2027"
-      ],
-      "money": [],
-      "signals": [
-        "Next round on 6 January 2027 at 10:00 (40 days)"
-      ],
       "name": "Starting Up and Scaling Up Awards",
       "funder": "UnLtd",
       "url": "https://unltd.org.uk/awards/eligibility-criteria/",
-      "last_seen": "2026-11-27T16:43:45+00:00",
+      "last_seen": "2026-11-28T15:36:08+00:00",
       "title_changed": false
     },
     {
@@ -609,13 +609,13 @@
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (39 days)"
+        "Next round on 6 January 2027 at 10:00 (38 days)"
       ],
       "added": [
-        "Next round on 6 January 2027 at 10:00 (39 days)"
+        "Next round on 6 January 2027 at 10:00 (38 days)"
       ],
       "removed": [
-        "Next round on 6 January 2027 at 10:00 (40 days)"
+        "Next round on 6 January 2027 at 10:00 (39 days)"
       ]
     },
     {
@@ -633,13 +633,13 @@
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (40 days)"
+        "Next round on 6 January 2027 at 10:00 (39 days)"
       ],
       "added": [
-        "Next round on 6 January 2027 at 10:00 (40 days)"
+        "Next round on 6 January 2027 at 10:00 (39 days)"
       ],
       "removed": [
-        "Next round on 6 January 2027 at 10:00 (41 days)"
+        "Next round on 6 January 2027 at 10:00 (40 days)"
       ]
     },
     {
@@ -673,30 +673,6 @@
       "signals": [],
       "added": [],
       "removed": []
-    },
-    {
-      "id": "dogger-bank-operators-fund",
-      "name": "Dogger Bank Operators Fund",
-      "funder": "Dogger Bank Wind Farm operators",
-      "url": "https://redcarfundseekers.org.uk/funding/dogger-bank-operators-fund/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": false,
-      "dates": [
-        "27 November 2026"
-      ],
-      "money": [],
-      "signals": [
-        "Reference: RFS-00314 \u00b7 Last updated: 27 November 2026"
-      ],
-      "added": [
-        "Reference: RFS-00314 \u00b7 Last updated: 27 November 2026"
-      ],
-      "removed": [
-        "Reference: RFS-00314 \u00b7 Last updated: 20 November 2026"
-      ]
     }
   ],
   "stale": [
@@ -704,91 +680,91 @@
       "id": "acw-major-productions",
       "name": "Major Productions",
       "closes": "2026-11-18",
-      "problem": "deadline passed 9 days ago"
+      "problem": "deadline passed 10 days ago"
     },
     {
       "id": "forest-of-dean-startup",
       "name": "Business Start Up Grant",
       "closes": "2026-11-19",
-      "problem": "deadline passed 8 days ago"
+      "problem": "deadline passed 9 days ago"
     },
     {
       "id": "city-bridge-economic-change",
       "name": "Communities Building Economic Change",
       "closes": "2026-11-03",
-      "problem": "deadline passed 24 days ago"
+      "problem": "deadline passed 25 days ago"
     },
     {
       "id": "acni-small-capital",
       "name": "Arts Council of Northern Ireland \u2014 Small Capital Grants",
       "closes": "2026-11-16",
-      "problem": "deadline passed 11 days ago"
+      "problem": "deadline passed 12 days ago"
     },
     {
       "id": "rosa-voices-frontline",
       "name": "Rosa \u2014 Voices from the Frontline",
       "closes": "2026-11-16",
-      "problem": "deadline passed 11 days ago"
+      "problem": "deadline passed 12 days ago"
     },
     {
       "id": "heritage-grants-large",
       "name": "National Lottery Heritage Grants \u00a3250,000\u2013\u00a310m",
       "closes": "2026-11-12",
-      "problem": "deadline passed 15 days ago"
+      "problem": "deadline passed 16 days ago"
     },
     {
       "id": "cfni-foyle",
       "name": "The Foyle Foundation Fund",
       "closes": "2026-11-16",
-      "problem": "deadline passed 11 days ago"
+      "problem": "deadline passed 12 days ago"
     },
     {
       "id": "essex-nhs-community-health",
       "name": "NHS Essex Community Health Partnership Fund",
       "closes": "2026-11-25",
-      "problem": "deadline passed 2 days ago"
+      "problem": "deadline passed 3 days ago"
     },
     {
       "id": "spen-community-benefit",
       "name": "SP Energy Networks Community Benefit Programme",
       "closes": "2026-11-06",
-      "problem": "deadline passed 21 days ago"
+      "problem": "deadline passed 22 days ago"
     },
     {
       "id": "oglesby-climate-action",
       "name": "Spotlight: Local Climate Action",
       "closes": "2026-11-03",
-      "problem": "deadline passed 24 days ago"
+      "problem": "deadline passed 25 days ago"
     },
     {
       "id": "sylvia-waddilove",
       "name": "Sylvia Waddilove Foundation UK Grants",
       "closes": "2026-10-30",
-      "problem": "deadline passed 28 days ago"
+      "problem": "deadline passed 29 days ago"
     },
     {
       "id": "voices-from-the-frontline",
       "name": "Voices from the Frontline",
       "closes": "2026-11-16",
-      "problem": "deadline passed 11 days ago"
+      "problem": "deadline passed 12 days ago"
     },
     {
       "id": "bath-west-community-energy-fund",
       "name": "Bath & West Community Energy Fund",
       "closes": "2026-10-29",
-      "problem": "deadline passed 29 days ago"
+      "problem": "deadline passed 30 days ago"
     },
     {
       "id": "brockaghboy-community-benefit-fund",
       "name": "Brockaghboy Community Benefit Fund",
       "closes": "2026-11-05",
-      "problem": "deadline passed 22 days ago"
+      "problem": "deadline passed 23 days ago"
     },
     {
       "id": "community-wellbeing-health-fund",
       "name": "Community Wellbeing & Health Fund",
       "closes": "2026-11-02",
-      "problem": "deadline passed 25 days ago"
+      "problem": "deadline passed 26 days ago"
     }
   ]
 }
