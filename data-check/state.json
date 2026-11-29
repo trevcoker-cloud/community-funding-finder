@@ -1,18 +1,13 @@
 {
   "daily": {
-    "last_run": "2026-11-28T15:35:56+00:00",
-    "duration_s": 26.8,
+    "last_run": "2026-11-29T15:37:33+00:00",
+    "duration_s": 33.4,
     "added": [],
     "added_total": 25,
     "queued_total": 0,
-    "report": "report-2026-11-28.md"
+    "report": "report-2026-11-29.md"
   },
   "daily_history": [
-    {
-      "run_at": "2026-11-19T15:49:17+00:00",
-      "added": [],
-      "queued": 0
-    },
     {
       "run_at": "2026-11-20T15:30:20+00:00",
       "added": [],
@@ -57,14 +52,19 @@
       "run_at": "2026-11-28T15:35:56+00:00",
       "added": [],
       "queued": 0
+    },
+    {
+      "run_at": "2026-11-29T15:37:33+00:00",
+      "added": [],
+      "queued": 0
     }
   ],
-  "last_run": "2026-11-28T15:36:08+00:00",
+  "last_run": "2026-11-29T15:37:48+00:00",
   "verified": "2026-10-23",
   "checks": {
     "afl-england": {
       "url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england/who-can-apply",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england/who-can-apply",
@@ -74,7 +74,7 @@
     },
     "afl-scotland": {
       "url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-scotland/who-can-apply",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-scotland/who-can-apply",
@@ -84,7 +84,7 @@
     },
     "afl-wales": {
       "url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-wales/who-can-apply",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-wales/who-can-apply",
@@ -94,7 +94,7 @@
     },
     "afl-ni": {
       "url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-northern-ireland/who-can-apply",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-northern-ireland/who-can-apply",
@@ -104,7 +104,7 @@
     },
     "afl-england-environment": {
       "url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england-environment",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england-environment",
@@ -114,7 +114,7 @@
     },
     "reaching-communities": {
       "url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/reaching-communities-england/who-can-apply",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/reaching-communities-england/who-can-apply",
@@ -124,7 +124,7 @@
     },
     "uk-fund": {
       "url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/the-uk-fund/how-to-apply",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/the-uk-fund/how-to-apply",
@@ -134,7 +134,7 @@
     },
     "strengthening-communities-ni": {
       "url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/strengthening-communities/how-to-apply",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/strengthening-communities/how-to-apply",
@@ -144,7 +144,7 @@
     },
     "young-start": {
       "url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/young-start-main-grants/who-can-apply",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/young-start-main-grants/who-can-apply",
@@ -154,7 +154,7 @@
     },
     "heritage-grants": {
       "url": "https://www.heritagefund.org.uk/funding/national-lottery-heritage-grants-10k-250k-0",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.heritagefund.org.uk/funding/national-lottery-heritage-grants-10k-250k-0",
@@ -164,7 +164,7 @@
     },
     "ace-project-grants": {
       "url": "https://www.artscouncil.org.uk/ProjectGrants/national-lottery-project-grants-guidance-library",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 403,
       "ok": false,
       "final_url": "https://www.artscouncil.org.uk/ProjectGrants/national-lottery-project-grants-guidance-library",
@@ -174,7 +174,7 @@
     },
     "creative-scotland-open-fund": {
       "url": "https://www.creativescotland.com/funding/help-with-your-application/who-can-apply",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.creativescotland.com/funding/help-with-your-application/who-can-apply",
@@ -184,7 +184,7 @@
     },
     "acw-major-productions": {
       "url": "https://arts.wales/funding/organisations/major-productions",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://arts.wales/funding/organisations/major-productions",
@@ -194,7 +194,7 @@
     },
     "movement-fund": {
       "url": "https://www.sportengland.org/funding-and-campaigns/our-funding/movement-fund",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.sportengland.org/funding-and-campaigns/our-funding/movement-fund",
@@ -204,17 +204,17 @@
     },
     "matthew-good-grants-for-good": {
       "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
-      "title": "Grants for Good - Grants for small charities up to \u00a35,000",
-      "hash": "1923223a879099bb2f3db63b2f9fb3f8a5363b60d65f48763329e41247c2d8b5",
+      "title": "One moment, please...Loader",
+      "hash": "c19a192dff1f2561798a1b02a03e787d3cea382f0730e35cc94c2fb388bcd8cb",
       "content_type": "text/html"
     },
     "warwick-climate-nature": {
       "url": "https://www.warwickdc.gov.uk/info/20468/sustainability_and_climate_change/2111/community_climate_and_nature_fund",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.warwickdc.gov.uk/info/20468/sustainability_and_climate_change/2111/community_climate_and_nature_fund",
@@ -224,27 +224,27 @@
     },
     "unltd-climate-action": {
       "url": "https://unltd.org.uk/community-climate-action/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://unltd.org.uk/community-climate-action",
       "title": "Community Climate Action | UnLtdUnLtd logoUnLtd logoUnLtd logoUnLtd logoUnLtd logoUnLtd logo",
-      "hash": "5b1de961c79fc288eecbf02e9dee57143b3d2deccc4e01b5cdd1ac7242bc9e43",
+      "hash": "d43e4f464d47b5667e2d02d5a04cf3157378e2d24c2a19b0ab3f3c68317c7f3b",
       "content_type": "text/html"
     },
     "unltd-awards": {
       "url": "https://unltd.org.uk/awards/eligibility-criteria/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://unltd.org.uk/awards/eligibility-criteria/",
       "title": "Eligibility Criteria | UnLtdUnLtd logoUnLtd logoUnLtd logoUnLtd logoUnLtd logoUnLtd logo",
-      "hash": "3fba6ddff15b6e80cde39588305ddda443ed2b6ff5a674c265ecf1e284144bf8",
+      "hash": "d0d07c2b93d6ded3ebac693bc684058db61bd4bfeb799e40f0dc44734ba33db4",
       "content_type": "text/html"
     },
     "bbc-children-in-need": {
       "url": "https://www.bbcchildreninneed.co.uk/grants/apply/minimum-standards/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.bbcchildreninneed.co.uk/grants/apply/minimum-standards/",
@@ -254,7 +254,7 @@
     },
     "reach-fund": {
       "url": "https://www.sibgroup.org.uk/fund/reach-fund/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.sibgroup.org.uk/fund/reach-fund/",
@@ -264,17 +264,17 @@
     },
     "key-fund": {
       "url": "https://thekeyfund.co.uk/funding/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://thekeyfund.co.uk/funding/",
-      "title": "",
-      "hash": "c202ded30e62b6dd57e94fe245cfc195b0f3b8a84ca4c16aeff33f05e1c61229",
+      "title": "One moment, please...Loader",
+      "hash": "c19a192dff1f2561798a1b02a03e787d3cea382f0730e35cc94c2fb388bcd8cb",
       "content_type": "text/html"
     },
     "big-issue-invest": {
       "url": "https://www.bigissue.com/invest/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.bigissue.com/invest/",
@@ -284,7 +284,7 @@
     },
     "forest-of-dean-startup": {
       "url": "https://www.gov.uk/business-finance-support/forest-of-dean-district-council-business-start-up-grant",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.gov.uk/business-finance-support/forest-of-dean-district-council-business-start-up-grant",
@@ -294,7 +294,7 @@
     },
     "lloyds-new-beginnings": {
       "url": "https://www.lloydsbankfoundation.org.uk/funding/good-place-to-live-new-beginnings",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.lloydsbankfoundation.org.uk/funding/good-place-to-live-new-beginnings",
@@ -304,7 +304,7 @@
     },
     "coop-green-opportunities": {
       "url": "https://www.coopfoundation.org.uk/how-we-fund/green-opportunities-fund/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.coopfoundation.org.uk/how-we-fund/green-opportunities-fund/",
@@ -314,7 +314,7 @@
     },
     "yef-open-call": {
       "url": "https://youthendowmentfund.org.uk/grants/open-call/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://youthendowmentfund.org.uk/grants/open-call/",
@@ -324,7 +324,7 @@
     },
     "community-ownership-fund": {
       "url": "https://www.gov.uk/government/publications/community-ownership-fund-prospectus/community-ownership-fund-round-4-prospectus",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.gov.uk/government/publications/community-ownership-fund-prospectus/community-ownership-fund-round-4-prospectus",
@@ -334,7 +334,7 @@
     },
     "garfield-weston": {
       "url": "https://garfieldweston.org/what-we-fund/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://garfieldweston.org/what-we-fund/",
@@ -344,7 +344,7 @@
     },
     "paul-hamlyn-youth": {
       "url": "https://www.phf.org.uk/funding/youth-fund",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.phf.org.uk/funding/youth-fund",
@@ -354,7 +354,7 @@
     },
     "paul-hamlyn-migration": {
       "url": "https://www.phf.org.uk/funding/migration",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.phf.org.uk/funding/migration",
@@ -364,7 +364,7 @@
     },
     "the-fore-spring-2027": {
       "url": "https://thefore.org/who-we-fund/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://thefore.org/who-we-fund/",
@@ -374,7 +374,7 @@
     },
     "leathersellers-small-grants": {
       "url": "https://leathersellers.org/grant/small-grants-programme/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://leathersellers.org/grant/small-grants-programme/",
@@ -384,7 +384,7 @@
     },
     "city-bridge-economic-change": {
       "url": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
@@ -394,7 +394,7 @@
     },
     "trust-for-london-disability": {
       "url": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/",
@@ -404,7 +404,7 @@
     },
     "acni-small-capital": {
       "url": "https://artscouncil-ni.org/funding-for-organisations/small-capital-grants-programme",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://artscouncil-ni.org/funding-for-organisations/small-capital-grants-programme",
@@ -414,7 +414,7 @@
     },
     "rosa-voices-frontline": {
       "url": "https://rosauk.org/2026/10/06/applications-open-for-rosas-voices-from-the-frontline-fund-2026/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://rosauk.org/2026/10/06/applications-open-for-rosas-voices-from-the-frontline-fund-2026/",
@@ -424,7 +424,7 @@
     },
     "leche-trust-heritage": {
       "url": "https://www.lechetrust.org/what-we-fund",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.lechetrust.org/what-we-fund",
@@ -434,7 +434,7 @@
     },
     "heritage-grants-large": {
       "url": "https://www.heritagefund.org.uk/funding/national-lottery-heritage-grants-250k-10m/deadlines",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.heritagefund.org.uk/funding/national-lottery-heritage-grants-250k-10m/deadlines",
@@ -444,7 +444,7 @@
     },
     "clothworkers-open": {
       "url": "https://www.clothworkersfoundation.org.uk/apply-for-a-grant",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.clothworkersfoundation.org.uk/apply-for-a-grant",
@@ -454,7 +454,7 @@
     },
     "bernard-sunley": {
       "url": "https://bernardsunley.org/our-grant-giving/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://bernardsunley.org/our-grant-giving/",
@@ -464,7 +464,7 @@
     },
     "pilkington-trust": {
       "url": "https://austin-hope-pilkington.org.uk/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://austin-hope-pilkington.org.uk/",
@@ -474,7 +474,7 @@
     },
     "doyly-carte": {
       "url": "https://doylycartecharitabletrust.org/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://doylycartecharitabletrust.org/",
@@ -484,7 +484,7 @@
     },
     "morrisons-connecting": {
       "url": "https://www.morrisonsfoundation.com/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.morrisonsfoundation.com/",
@@ -494,7 +494,7 @@
     },
     "robertson-wee": {
       "url": "https://www.therobertsontrust.org.uk/funding/types-of-funding",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.therobertsontrust.org.uk/funding/types-of-funding",
@@ -504,7 +504,7 @@
     },
     "robertson-big-change": {
       "url": "https://www.therobertsontrust.org.uk/funding/types-of-funding",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.therobertsontrust.org.uk/funding/types-of-funding",
@@ -514,7 +514,7 @@
     },
     "cfni-foyle": {
       "url": "https://communityfoundationni.org/achieving-impact/available-grants/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://communityfoundationni.org/achieving-impact/available-grants/",
@@ -524,7 +524,7 @@
     },
     "cgrf-ni-small": {
       "url": "https://www.executiveoffice-ni.gov.uk/articles/central-good-relations-fund",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.executiveoffice-ni.gov.uk/articles/central-good-relations-fund",
@@ -534,7 +534,7 @@
     },
     "fund-for-wales": {
       "url": "https://communityfoundationwales.org.uk/grants/fund-for-wales/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://communityfoundationwales.org.uk/grants/fund-for-wales/",
@@ -544,17 +544,17 @@
     },
     "quartet-express": {
       "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://quartetcf.org.uk/grants/express-grant-programme/",
-      "title": "Express Grant Programme",
-      "hash": "57c2a3b6fdf40a801e2aa7d4ed652fb328fea27e90335fdc390f017694a3c7a8",
+      "title": "One moment, please...Loader",
+      "hash": "c19a192dff1f2561798a1b02a03e787d3cea382f0730e35cc94c2fb388bcd8cb",
       "content_type": "text/html"
     },
     "mk-community-roots": {
       "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/",
@@ -564,7 +564,7 @@
     },
     "mk-sapling": {
       "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/",
@@ -574,7 +574,7 @@
     },
     "essex-nhs-community-health": {
       "url": "https://www.essexcommunityfoundation.org.uk/2026/10/nhs-essex-community-health-partnership-fund-opens-for-applications/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.essexcommunityfoundation.org.uk/2026/10/nhs-essex-community-health-partnership-fund-opens-for-applications/",
@@ -584,17 +584,17 @@
     },
     "norfolk-breckland": {
       "url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
-      "title": "Breckland Council Communities Grants | Norfolk Community Foundationfundraising-regulator",
-      "hash": "5bc3497f2805b84cfb91427e70ac385273d494c6085559aea622b6ac2e1c2b72",
+      "title": "One moment, please...Loader",
+      "hash": "c19a192dff1f2561798a1b02a03e787d3cea382f0730e35cc94c2fb388bcd8cb",
       "content_type": "text/html"
     },
     "spen-community-benefit": {
       "url": "https://localgiving.org/sp-energy-networks-community-benefit-funding",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://localgiving.org/sp-energy-networks-community-benefit-funding",
@@ -604,7 +604,7 @@
     },
     "pilgrim-historic-buildings": {
       "url": "https://www.thepilgrimtrust.org.uk/preservation-and-conservation-grants/historic-buildings-and-structures/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.thepilgrimtrust.org.uk/preservation-and-conservation-grants/historic-buildings-and-structures/",
@@ -614,7 +614,7 @@
     },
     "biffa-community-buildings": {
       "url": "https://www.biffa-award.org/community-buildings/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.biffa-award.org/who-we-support/community/community-buildings",
@@ -624,7 +624,7 @@
     },
     "tesco-fruit-veg": {
       "url": "https://tescostrongerstarts.org.uk/apply-for-a-grant/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://tescostrongerstarts.org.uk/apply-for-a-grant/",
@@ -634,7 +634,7 @@
     },
     "oglesby-climate-action": {
       "url": "https://oglesbycharitabletrust.org.uk/spotlight-local-climate-action/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://oglesbycharitabletrust.org.uk/spotlight-local-climate-action/",
@@ -644,7 +644,7 @@
     },
     "sylvia-waddilove": {
       "url": "https://pwwsolicitors.co.uk/charity-grants/waddilove-foundation-uk/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://pwwsolicitors.co.uk/charity-grants/waddilove-foundation-uk/",
@@ -654,7 +654,7 @@
     },
     "toy-trust": {
       "url": "https://www.toytrust.co.uk/apply/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.toytrust.co.uk/apply/",
@@ -664,7 +664,7 @@
     },
     "seed-grants": {
       "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/seed-grants",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/seed-grants",
@@ -674,7 +674,7 @@
     },
     "create-and-engage": {
       "url": "https://arts.wales/funding/individuals/create-and-engage",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://arts.wales/funding/individuals/create-and-engage",
@@ -684,7 +684,7 @@
     },
     "social-impact-loans-for-social-enterprises-and-c": {
       "url": "https://www.bigissue.com/invest/apply-for-funding/loans/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.bigissue.com/invest/apply-for-funding/loans/",
@@ -694,7 +694,7 @@
     },
     "voices-from-the-frontline": {
       "url": "https://rosauk.org/our-programmes/voices-from-the-frontline/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://rosauk.org/our-programmes/voices-from-the-frontline/",
@@ -704,7 +704,7 @@
     },
     "community-spaces-grants": {
       "url": "https://www.therobertsontrust.org.uk/funding/types-of-funding/community-spaces-grants",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.therobertsontrust.org.uk/funding/types-of-funding/community-spaces-grants",
@@ -714,17 +714,17 @@
     },
     "bath-west-community-energy-fund": {
       "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
-      "title": "Bath and West community energy grant",
-      "hash": "a033136925fcd7a588b766f85e61371858129ae69699d56c6a5bc81afeeb862f",
+      "title": "One moment, please...Loader",
+      "hash": "c19a192dff1f2561798a1b02a03e787d3cea382f0730e35cc94c2fb388bcd8cb",
       "content_type": "text/html"
     },
     "equity-revenue-participation-or-quasi-equity": {
       "url": "https://www.bigissue.com/invest/apply-for-funding/equity/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.bigissue.com/invest/apply-for-funding/equity/",
@@ -734,7 +734,7 @@
     },
     "small-grants": {
       "url": "https://www.therobertsontrust.org.uk/funding/types-of-funding/small-grants",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.therobertsontrust.org.uk/funding/types-of-funding/small-grants",
@@ -744,17 +744,17 @@
     },
     "north-somerset-community-transport-grant": {
       "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
-      "title": "North Somerset Community Transport Grant - Quartet CF",
-      "hash": "3ea964bfa8fa09b56e57990aaf5e83c31f0916ff53fe3a0f9e7f3c99be032dce",
+      "title": "One moment, please...Loader",
+      "hash": "c19a192dff1f2561798a1b02a03e787d3cea382f0730e35cc94c2fb388bcd8cb",
       "content_type": "text/html"
     },
     "project-grants": {
       "url": "https://www.bbcchildreninneed.co.uk/grants/apply/project-costs-funding-stream/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.bbcchildreninneed.co.uk/grants/apply/project-costs-funding-stream/",
@@ -764,7 +764,7 @@
     },
     "large-grants": {
       "url": "https://www.therobertsontrust.org.uk/funding/types-of-funding/large-grants",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.therobertsontrust.org.uk/funding/types-of-funding/large-grants",
@@ -774,7 +774,7 @@
     },
     "brockaghboy-community-benefit-fund": {
       "url": "https://communityfoundationni.org/grants/brockaghboy-wind-farm/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 404,
       "ok": false,
       "final_url": "https://communityfoundationni.org/grants/brockaghboy-wind-farm/",
@@ -784,7 +784,7 @@
     },
     "growth-impact-fund": {
       "url": "https://www.bigissue.com/invest/growth-impact-fund-big-issue-invest/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.bigissue.com/invest/growth-impact-fund-big-issue-invest/",
@@ -794,17 +794,17 @@
     },
     "community-wellbeing-health-fund": {
       "url": "https://quartetcf.org.uk/grants/to-improve-wellbeing-and-health-outcomes-through-community-based-support/",
-      "checked": "2026-11-28T15:36:08+00:00",
-      "status": 404,
-      "ok": false,
+      "checked": "2026-11-29T15:37:48+00:00",
+      "status": 200,
+      "ok": true,
       "final_url": "https://quartetcf.org.uk/grants/to-improve-wellbeing-and-health-outcomes-through-community-based-support/",
-      "title": "",
-      "hash": "",
-      "content_type": ""
+      "title": "One moment, please...Loader",
+      "hash": "c19a192dff1f2561798a1b02a03e787d3cea382f0730e35cc94c2fb388bcd8cb",
+      "content_type": "text/html"
     },
     "swef-enterprise-fund-start-up-grant": {
       "url": "https://communityfoundationni.org/grants/swef-enterprise-fund-start-up-grant/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://communityfoundationni.org/grants/swef-enterprise-fund-start-up-grant/",
@@ -814,7 +814,7 @@
     },
     "swef-enterprise-fund-business-grant": {
       "url": "https://communityfoundationni.org/grants/swef-enterprise-fund-business-grant/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://communityfoundationni.org/grants/swef-enterprise-fund-business-grant/",
@@ -824,7 +824,7 @@
     },
     "energy-resilience-fund": {
       "url": "https://www.sibgroup.org.uk/fund/energy-resilience-fund/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.sibgroup.org.uk/fund/energy-resilience-fund/",
@@ -834,7 +834,7 @@
     },
     "oak-grants": {
       "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/oak-grants",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/oak-grants",
@@ -844,7 +844,7 @@
     },
     "rathsherry-community-benefit-fund": {
       "url": "https://communityfoundationni.org/grants/rathsherry-community-benefit-fund/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://communityfoundationni.org/grants/rathsherry-community-benefit-fund/",
@@ -854,7 +854,7 @@
     },
     "dogger-bank-operators-fund": {
       "url": "https://redcarfundseekers.org.uk/funding/dogger-bank-operators-fund/",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://redcarfundseekers.org.uk/funding/dogger-bank-operators-fund/",
@@ -864,7 +864,7 @@
     },
     "support-for-victims-and-survivors-of-child-sexua": {
       "url": "https://www.nottinghamcvs.co.uk/news-and-events/support-victims-survivors-child-abuse-fund",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.nottinghamcvs.co.uk/news-and-events/support-victims-survivors-child-abuse-fund",
@@ -874,7 +874,7 @@
     },
     "boost-charitable-trust": {
       "url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/boost-charitable-trust",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/boost-charitable-trust",
@@ -884,7 +884,7 @@
     },
     "jean-sainsbury-animal-welfare-trust": {
       "url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/jsaw-animal-welfare-fund",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/jsaw-animal-welfare-fund",
@@ -894,7 +894,7 @@
     },
     "flexible-finance-fund": {
       "url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/flexible-finance-fund",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/flexible-finance-fund",
@@ -904,7 +904,7 @@
     },
     "severn-trent-core-funding": {
       "url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/severn-trent-core-funding",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/severn-trent-core-funding",
@@ -914,7 +914,7 @@
     },
     "funding-for-local-charities-from-boots-charitabl": {
       "url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/funding-local-charities-boots-charitable-trust",
-      "checked": "2026-11-28T15:36:08+00:00",
+      "checked": "2026-11-29T15:37:48+00:00",
       "status": 200,
       "ok": true,
       "final_url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/funding-local-charities-boots-charitable-trust",
@@ -927,7 +927,24 @@
     {
       "id": "unltd-climate-action",
       "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 6,
+      "runs": 7,
+      "dates": [
+        "6 January 2027"
+      ],
+      "money": [],
+      "signals": [
+        "Next round on 6 January 2027 at 10:00 (37 days)"
+      ],
+      "name": "Community Climate Action",
+      "funder": "UnLtd",
+      "url": "https://unltd.org.uk/community-climate-action/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "unltd-awards",
+      "first_seen": "2026-11-23T18:16:48+00:00",
+      "runs": 7,
       "dates": [
         "6 January 2027"
       ],
@@ -935,28 +952,114 @@
       "signals": [
         "Next round on 6 January 2027 at 10:00 (38 days)"
       ],
-      "name": "Community Climate Action",
-      "funder": "UnLtd",
-      "url": "https://unltd.org.uk/community-climate-action/",
-      "last_seen": "2026-11-28T15:36:08+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "unltd-awards",
-      "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 6,
-      "dates": [
-        "6 January 2027"
-      ],
-      "money": [],
-      "signals": [
-        "Next round on 6 January 2027 at 10:00 (39 days)"
-      ],
       "name": "Starting Up and Scaling Up Awards",
       "funder": "UnLtd",
       "url": "https://unltd.org.uk/awards/eligibility-criteria/",
-      "last_seen": "2026-11-28T15:36:08+00:00",
+      "last_seen": "2026-11-29T15:37:48+00:00",
       "title_changed": false
+    },
+    {
+      "id": "quartet-express",
+      "first_seen": "2026-11-07T14:13:14+00:00",
+      "runs": 4,
+      "dates": [
+        "2 November 2026",
+        "28 October 2026",
+        "24 November 2026",
+        "25 November 2026"
+      ],
+      "money": [
+        "\u00a34,000"
+      ],
+      "signals": [
+        "25 November 2026"
+      ],
+      "name": "Express Grant Programme",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": true
+    },
+    {
+      "id": "bath-west-community-energy-fund",
+      "first_seen": "2026-11-07T14:13:14+00:00",
+      "runs": 4,
+      "dates": [
+        "2 November 2026",
+        "28 October 2026",
+        "24 November 2026",
+        "25 November 2026"
+      ],
+      "money": [],
+      "signals": [
+        "25 November 2026"
+      ],
+      "name": "Bath & West Community Energy Fund",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": true
+    },
+    {
+      "id": "north-somerset-community-transport-grant",
+      "first_seen": "2026-11-07T14:13:14+00:00",
+      "runs": 4,
+      "dates": [
+        "2 November 2026",
+        "28 October 2026",
+        "24 November 2026",
+        "25 November 2026"
+      ],
+      "money": [],
+      "signals": [
+        "25 November 2026"
+      ],
+      "name": "North Somerset Community Transport Grant",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": true
+    },
+    {
+      "id": "matthew-good-grants-for-good",
+      "first_seen": "2026-11-20T15:30:37+00:00",
+      "runs": 2,
+      "dates": [],
+      "money": [],
+      "signals": [
+        "Fuse Youth Services is a grassroots charity in Bridlington, East Yorkshire. It offers early support to children and young people aged 8 - 25, so problems do not reach crisis point. Fuse began in 2021 after a local youth organisation closed, and young people chose its name them\u2026"
+      ],
+      "name": "Grants for Good",
+      "funder": "Matthew Good Foundation",
+      "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": true
+    },
+    {
+      "id": "key-fund",
+      "first_seen": "2026-11-18T12:55:33+00:00",
+      "runs": 2,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "name": "Key Fund social investment",
+      "funder": "Key Fund",
+      "url": "https://thekeyfund.co.uk/funding/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "norfolk-breckland",
+      "first_seen": "2026-11-29T15:37:48+00:00",
+      "runs": 1,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "name": "Breckland Council Communities Grants",
+      "funder": "Norfolk Community Foundation",
+      "url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": true
     },
     {
       "id": "dogger-bank-operators-fund",
@@ -989,68 +1092,6 @@
       "funder": "The Leathersellers",
       "url": "https://leathersellers.org/grant/small-grants-programme/",
       "last_seen": "2026-11-26T16:58:05+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "quartet-express",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 3,
-      "dates": [
-        "2 November 2026",
-        "28 October 2026",
-        "24 November 2026",
-        "25 November 2026"
-      ],
-      "money": [
-        "\u00a34,000"
-      ],
-      "signals": [
-        "25 November 2026"
-      ],
-      "name": "Express Grant Programme",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
-      "last_seen": "2026-11-25T17:17:15+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "bath-west-community-energy-fund",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 3,
-      "dates": [
-        "2 November 2026",
-        "28 October 2026",
-        "24 November 2026",
-        "25 November 2026"
-      ],
-      "money": [],
-      "signals": [
-        "25 November 2026"
-      ],
-      "name": "Bath & West Community Energy Fund",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
-      "last_seen": "2026-11-25T17:17:15+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "north-somerset-community-transport-grant",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 3,
-      "dates": [
-        "2 November 2026",
-        "28 October 2026",
-        "24 November 2026",
-        "25 November 2026"
-      ],
-      "money": [],
-      "signals": [
-        "25 November 2026"
-      ],
-      "name": "North Somerset Community Transport Grant",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
-      "last_seen": "2026-11-25T17:17:15+00:00",
       "title_changed": false
     },
     {
@@ -1153,21 +1194,6 @@
       "title_changed": false
     },
     {
-      "id": "matthew-good-grants-for-good",
-      "first_seen": "2026-11-20T15:30:37+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [],
-      "signals": [
-        "Fuse Youth Services is a grassroots charity in Bridlington, East Yorkshire. It offers early support to children and young people aged 8 - 25, so problems do not reach crisis point. Fuse began in 2021 after a local youth organisation closed, and young people chose its name them\u2026"
-      ],
-      "name": "Grants for Good",
-      "funder": "Matthew Good Foundation",
-      "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
-      "last_seen": "2026-11-20T15:30:37+00:00",
-      "title_changed": false
-    },
-    {
       "id": "acw-major-productions",
       "first_seen": "2026-11-19T15:49:31+00:00",
       "runs": 1,
@@ -1227,19 +1253,6 @@
       "name": "The Foyle Foundation Fund",
       "funder": "Community Foundation Northern Ireland",
       "url": "https://communityfoundationni.org/achieving-impact/available-grants/",
-      "last_seen": "2026-11-18T12:55:33+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "key-fund",
-      "first_seen": "2026-11-18T12:55:33+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "name": "Key Fund social investment",
-      "funder": "Key Fund",
-      "url": "https://thekeyfund.co.uk/funding/",
       "last_seen": "2026-11-18T12:55:33+00:00",
       "title_changed": false
     },

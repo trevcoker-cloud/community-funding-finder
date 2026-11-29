@@ -1,24 +1,41 @@
 {
-  "run_at": "2026-11-28T15:36:08+00:00",
-  "date": "2026-11-28",
+  "run_at": "2026-11-29T15:37:48+00:00",
+  "date": "2026-11-29",
   "verified": "2026-10-23",
-  "verified_age_days": 36,
+  "verified_age_days": 37,
   "partial": false,
-  "report": "report-2026-11-28.md",
+  "report": "report-2026-11-29.md",
   "total": 86,
   "counts": {
-    "changed": 2,
-    "baseline": 0,
-    "unchanged": 81,
+    "changed": 8,
+    "baseline": 1,
+    "unchanged": 75,
     "blocked": 1,
-    "unreachable": 2
+    "unreachable": 1
   },
-  "pending_total": 32,
+  "pending_total": 33,
   "pending": [
     {
       "id": "unltd-climate-action",
       "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 6,
+      "runs": 7,
+      "dates": [
+        "6 January 2027"
+      ],
+      "money": [],
+      "signals": [
+        "Next round on 6 January 2027 at 10:00 (37 days)"
+      ],
+      "name": "Community Climate Action",
+      "funder": "UnLtd",
+      "url": "https://unltd.org.uk/community-climate-action/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "unltd-awards",
+      "first_seen": "2026-11-23T18:16:48+00:00",
+      "runs": 7,
       "dates": [
         "6 January 2027"
       ],
@@ -26,28 +43,114 @@
       "signals": [
         "Next round on 6 January 2027 at 10:00 (38 days)"
       ],
-      "name": "Community Climate Action",
-      "funder": "UnLtd",
-      "url": "https://unltd.org.uk/community-climate-action/",
-      "last_seen": "2026-11-28T15:36:08+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "unltd-awards",
-      "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 6,
-      "dates": [
-        "6 January 2027"
-      ],
-      "money": [],
-      "signals": [
-        "Next round on 6 January 2027 at 10:00 (39 days)"
-      ],
       "name": "Starting Up and Scaling Up Awards",
       "funder": "UnLtd",
       "url": "https://unltd.org.uk/awards/eligibility-criteria/",
-      "last_seen": "2026-11-28T15:36:08+00:00",
+      "last_seen": "2026-11-29T15:37:48+00:00",
       "title_changed": false
+    },
+    {
+      "id": "quartet-express",
+      "first_seen": "2026-11-07T14:13:14+00:00",
+      "runs": 4,
+      "dates": [
+        "2 November 2026",
+        "28 October 2026",
+        "24 November 2026",
+        "25 November 2026"
+      ],
+      "money": [
+        "\u00a34,000"
+      ],
+      "signals": [
+        "25 November 2026"
+      ],
+      "name": "Express Grant Programme",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": true
+    },
+    {
+      "id": "bath-west-community-energy-fund",
+      "first_seen": "2026-11-07T14:13:14+00:00",
+      "runs": 4,
+      "dates": [
+        "2 November 2026",
+        "28 October 2026",
+        "24 November 2026",
+        "25 November 2026"
+      ],
+      "money": [],
+      "signals": [
+        "25 November 2026"
+      ],
+      "name": "Bath & West Community Energy Fund",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": true
+    },
+    {
+      "id": "north-somerset-community-transport-grant",
+      "first_seen": "2026-11-07T14:13:14+00:00",
+      "runs": 4,
+      "dates": [
+        "2 November 2026",
+        "28 October 2026",
+        "24 November 2026",
+        "25 November 2026"
+      ],
+      "money": [],
+      "signals": [
+        "25 November 2026"
+      ],
+      "name": "North Somerset Community Transport Grant",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": true
+    },
+    {
+      "id": "matthew-good-grants-for-good",
+      "first_seen": "2026-11-20T15:30:37+00:00",
+      "runs": 2,
+      "dates": [],
+      "money": [],
+      "signals": [
+        "Fuse Youth Services is a grassroots charity in Bridlington, East Yorkshire. It offers early support to children and young people aged 8 - 25, so problems do not reach crisis point. Fuse began in 2021 after a local youth organisation closed, and young people chose its name them\u2026"
+      ],
+      "name": "Grants for Good",
+      "funder": "Matthew Good Foundation",
+      "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": true
+    },
+    {
+      "id": "key-fund",
+      "first_seen": "2026-11-18T12:55:33+00:00",
+      "runs": 2,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "name": "Key Fund social investment",
+      "funder": "Key Fund",
+      "url": "https://thekeyfund.co.uk/funding/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "norfolk-breckland",
+      "first_seen": "2026-11-29T15:37:48+00:00",
+      "runs": 1,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "name": "Breckland Council Communities Grants",
+      "funder": "Norfolk Community Foundation",
+      "url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
+      "last_seen": "2026-11-29T15:37:48+00:00",
+      "title_changed": true
     },
     {
       "id": "dogger-bank-operators-fund",
@@ -80,68 +183,6 @@
       "funder": "The Leathersellers",
       "url": "https://leathersellers.org/grant/small-grants-programme/",
       "last_seen": "2026-11-26T16:58:05+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "quartet-express",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 3,
-      "dates": [
-        "2 November 2026",
-        "28 October 2026",
-        "24 November 2026",
-        "25 November 2026"
-      ],
-      "money": [
-        "\u00a34,000"
-      ],
-      "signals": [
-        "25 November 2026"
-      ],
-      "name": "Express Grant Programme",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
-      "last_seen": "2026-11-25T17:17:15+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "bath-west-community-energy-fund",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 3,
-      "dates": [
-        "2 November 2026",
-        "28 October 2026",
-        "24 November 2026",
-        "25 November 2026"
-      ],
-      "money": [],
-      "signals": [
-        "25 November 2026"
-      ],
-      "name": "Bath & West Community Energy Fund",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
-      "last_seen": "2026-11-25T17:17:15+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "north-somerset-community-transport-grant",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 3,
-      "dates": [
-        "2 November 2026",
-        "28 October 2026",
-        "24 November 2026",
-        "25 November 2026"
-      ],
-      "money": [],
-      "signals": [
-        "25 November 2026"
-      ],
-      "name": "North Somerset Community Transport Grant",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
-      "last_seen": "2026-11-25T17:17:15+00:00",
       "title_changed": false
     },
     {
@@ -244,21 +285,6 @@
       "title_changed": false
     },
     {
-      "id": "matthew-good-grants-for-good",
-      "first_seen": "2026-11-20T15:30:37+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [],
-      "signals": [
-        "Fuse Youth Services is a grassroots charity in Bridlington, East Yorkshire. It offers early support to children and young people aged 8 - 25, so problems do not reach crisis point. Fuse began in 2021 after a local youth organisation closed, and young people chose its name them\u2026"
-      ],
-      "name": "Grants for Good",
-      "funder": "Matthew Good Foundation",
-      "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
-      "last_seen": "2026-11-20T15:30:37+00:00",
-      "title_changed": false
-    },
-    {
       "id": "acw-major-productions",
       "first_seen": "2026-11-19T15:49:31+00:00",
       "runs": 1,
@@ -318,19 +344,6 @@
       "name": "The Foyle Foundation Fund",
       "funder": "Community Foundation Northern Ireland",
       "url": "https://communityfoundationni.org/achieving-impact/available-grants/",
-      "last_seen": "2026-11-18T12:55:33+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "key-fund",
-      "first_seen": "2026-11-18T12:55:33+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "name": "Key Fund social investment",
-      "funder": "Key Fund",
-      "url": "https://thekeyfund.co.uk/funding/",
       "last_seen": "2026-11-18T12:55:33+00:00",
       "title_changed": false
     },
@@ -595,6 +608,29 @@
       "removed": []
     },
     {
+      "id": "matthew-good-grants-for-good",
+      "name": "Grants for Good",
+      "funder": "Matthew Good Foundation",
+      "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Grants for Good",
+        "Funding for small charities and non-profits",
+        "Grants for Good provides unrestricted funding to small and growing local charities, voluntary groups or social enterprises. We support those making a big impact on people, communities or the environment. Non-profits apply to us, and if successful, flexible grants of \u00a32,000 \u2013 \u00a35,000 are funded by our business partners. To be eligible for our small charity funding, applicants must:",
+        "\ue052Be a UK-based community group, charity, voluntary group or social enterprise"
+      ]
+    },
+    {
       "id": "unltd-climate-action",
       "name": "Community Climate Action",
       "funder": "UnLtd",
@@ -609,13 +645,13 @@
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (38 days)"
+        "Next round on 6 January 2027 at 10:00 (37 days)"
       ],
       "added": [
-        "Next round on 6 January 2027 at 10:00 (38 days)"
+        "Next round on 6 January 2027 at 10:00 (37 days)"
       ],
       "removed": [
-        "Next round on 6 January 2027 at 10:00 (39 days)"
+        "Next round on 6 January 2027 at 10:00 (38 days)"
       ]
     },
     {
@@ -633,13 +669,128 @@
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (39 days)"
+        "Next round on 6 January 2027 at 10:00 (38 days)"
       ],
       "added": [
-        "Next round on 6 January 2027 at 10:00 (39 days)"
+        "Next round on 6 January 2027 at 10:00 (38 days)"
       ],
       "removed": [
-        "Next round on 6 January 2027 at 10:00 (40 days)"
+        "Next round on 6 January 2027 at 10:00 (39 days)"
+      ]
+    },
+    {
+      "id": "key-fund",
+      "name": "Key Fund social investment",
+      "funder": "Key Fund",
+      "url": "https://thekeyfund.co.uk/funding/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": false,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Stuart, Investing in Children",
+        "Getting the support you need",
+        "We can provide investments from \u00a35k to \u00a3300k to community and social enterprises.",
+        "Apply"
+      ]
+    },
+    {
+      "id": "quartet-express",
+      "name": "Express Grant Programme",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to content",
+        "Home > Apply for funding > Apply for a grant >",
+        "Express Grant Programme",
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
+      ]
+    },
+    {
+      "id": "norfolk-breckland",
+      "name": "Breckland Council Communities Grants",
+      "funder": "Norfolk Community Foundation",
+      "url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Breckland Council Communities Grants 2026/27",
+        "Breckland Council Communities Grants is a funding scheme providing grants of up to \u00a35,000 for groups working in Breckland District.",
+        "Fund details",
+        "The funding is for community projects that can demonstrate their alignment to the priorities of the Breckland Council Communities Grants programme and the Breckland Health and Wellbeing Partnership (see below):"
+      ]
+    },
+    {
+      "id": "bath-west-community-energy-fund",
+      "name": "Bath & West Community Energy Fund",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to content",
+        "Home > Apply for funding > Apply for a grant >",
+        "Bath & West Community Energy Fund",
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
+      ]
+    },
+    {
+      "id": "north-somerset-community-transport-grant",
+      "name": "North Somerset Community Transport Grant",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to content",
+        "Home > Apply for funding > Apply for a grant >",
+        "North Somerset Community Transport Grant",
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
       ]
     },
     {
@@ -663,10 +814,10 @@
       "name": "Community Wellbeing & Health Fund",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/to-improve-wellbeing-and-health-outcomes-through-community-based-support/",
-      "change": "unreachable",
-      "status": 404,
-      "error": "HTTP 404 Not Found",
-      "note": "",
+      "change": "baseline",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
       "title_changed": false,
       "dates": [],
       "money": [],
@@ -680,91 +831,91 @@
       "id": "acw-major-productions",
       "name": "Major Productions",
       "closes": "2026-11-18",
-      "problem": "deadline passed 10 days ago"
+      "problem": "deadline passed 11 days ago"
     },
     {
       "id": "forest-of-dean-startup",
       "name": "Business Start Up Grant",
       "closes": "2026-11-19",
-      "problem": "deadline passed 9 days ago"
+      "problem": "deadline passed 10 days ago"
     },
     {
       "id": "city-bridge-economic-change",
       "name": "Communities Building Economic Change",
       "closes": "2026-11-03",
-      "problem": "deadline passed 25 days ago"
+      "problem": "deadline passed 26 days ago"
     },
     {
       "id": "acni-small-capital",
       "name": "Arts Council of Northern Ireland \u2014 Small Capital Grants",
       "closes": "2026-11-16",
-      "problem": "deadline passed 12 days ago"
+      "problem": "deadline passed 13 days ago"
     },
     {
       "id": "rosa-voices-frontline",
       "name": "Rosa \u2014 Voices from the Frontline",
       "closes": "2026-11-16",
-      "problem": "deadline passed 12 days ago"
+      "problem": "deadline passed 13 days ago"
     },
     {
       "id": "heritage-grants-large",
       "name": "National Lottery Heritage Grants \u00a3250,000\u2013\u00a310m",
       "closes": "2026-11-12",
-      "problem": "deadline passed 16 days ago"
+      "problem": "deadline passed 17 days ago"
     },
     {
       "id": "cfni-foyle",
       "name": "The Foyle Foundation Fund",
       "closes": "2026-11-16",
-      "problem": "deadline passed 12 days ago"
+      "problem": "deadline passed 13 days ago"
     },
     {
       "id": "essex-nhs-community-health",
       "name": "NHS Essex Community Health Partnership Fund",
       "closes": "2026-11-25",
-      "problem": "deadline passed 3 days ago"
+      "problem": "deadline passed 4 days ago"
     },
     {
       "id": "spen-community-benefit",
       "name": "SP Energy Networks Community Benefit Programme",
       "closes": "2026-11-06",
-      "problem": "deadline passed 22 days ago"
+      "problem": "deadline passed 23 days ago"
     },
     {
       "id": "oglesby-climate-action",
       "name": "Spotlight: Local Climate Action",
       "closes": "2026-11-03",
-      "problem": "deadline passed 25 days ago"
+      "problem": "deadline passed 26 days ago"
     },
     {
       "id": "sylvia-waddilove",
       "name": "Sylvia Waddilove Foundation UK Grants",
       "closes": "2026-10-30",
-      "problem": "deadline passed 29 days ago"
+      "problem": "deadline passed 30 days ago"
     },
     {
       "id": "voices-from-the-frontline",
       "name": "Voices from the Frontline",
       "closes": "2026-11-16",
-      "problem": "deadline passed 12 days ago"
+      "problem": "deadline passed 13 days ago"
     },
     {
       "id": "bath-west-community-energy-fund",
       "name": "Bath & West Community Energy Fund",
       "closes": "2026-10-29",
-      "problem": "deadline passed 30 days ago"
+      "problem": "deadline passed 31 days ago"
     },
     {
       "id": "brockaghboy-community-benefit-fund",
       "name": "Brockaghboy Community Benefit Fund",
       "closes": "2026-11-05",
-      "problem": "deadline passed 23 days ago"
+      "problem": "deadline passed 24 days ago"
     },
     {
       "id": "community-wellbeing-health-fund",
       "name": "Community Wellbeing & Health Fund",
       "closes": "2026-11-02",
-      "problem": "deadline passed 26 days ago"
+      "problem": "deadline passed 27 days ago"
     }
   ]
 }
