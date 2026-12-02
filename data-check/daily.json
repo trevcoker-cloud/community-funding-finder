@@ -1,30 +1,22 @@
 {
-  "run_at": "2026-11-30T19:20:14+00:00",
-  "date": "2026-11-30",
-  "duration_s": 47.6,
-  "added": [
-    {
-      "id": "crighshane-and-churchill-community-benefit-fund",
-      "name": "Crighshane and Churchill Community Benefit Fund",
-      "funder": "Community Foundation Northern Ireland",
-      "reason": "open programme on communityfoundationni.org, closes 2027-01-07, \u00a35,000\u2013\u00a310,000 as published on the funder's page",
-      "seed": "https://communityfoundationni.org/achieving-impact/available-grants/"
-    }
-  ],
+  "run_at": "2026-12-02T02:42:48+00:00",
+  "date": "2026-12-02",
+  "duration_s": 34.7,
+  "added": [],
   "queued": [],
   "queued_total": 0,
   "auto_total": 26,
   "check": {
     "total": 87,
     "counts": {
-      "changed": 11,
-      "baseline": 1,
-      "unchanged": 72,
+      "changed": 6,
+      "baseline": 0,
+      "unchanged": 78,
       "blocked": 1,
       "unreachable": 2
     },
-    "report": "report-2026-11-30.md",
-    "run_at": "2026-11-30T19:20:37+00:00",
+    "report": "report-2026-12-02.md",
+    "run_at": "2026-12-02T02:43:04+00:00",
     "verified": "2026-10-23"
   },
   "notes": []
