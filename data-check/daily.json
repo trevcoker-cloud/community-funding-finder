@@ -1,37 +1,22 @@
 {
-  "run_at": "2026-12-03T07:31:29+00:00",
-  "date": "2026-12-03",
-  "duration_s": 71.2,
-  "added": [
-    {
-      "id": "pink-ribbon-foundation",
-      "name": "Pink Ribbon Foundation",
-      "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
-      "reason": "open programme on nottinghamcvs.co.uk, closes 2027-05-28, up to \u00a36,000 as published on the funder's page",
-      "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0"
-    },
-    {
-      "id": "ellerman-foundation",
-      "name": "Ellerman Foundation",
-      "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
-      "reason": "open programme on nottinghamcvs.co.uk, rolling, \u00a360,000\u2013\u00a3180,000 as published on the funder's page",
-      "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0"
-    }
-  ],
+  "run_at": "2026-12-04T14:55:10+00:00",
+  "date": "2026-12-04",
+  "duration_s": 40.5,
+  "added": [],
   "queued": [],
   "queued_total": 0,
   "auto_total": 28,
   "check": {
     "total": 89,
     "counts": {
-      "changed": 2,
+      "changed": 6,
       "baseline": 2,
-      "unchanged": 80,
-      "blocked": 1,
-      "unreachable": 4
+      "unchanged": 74,
+      "blocked": 4,
+      "unreachable": 3
     },
-    "report": "report-2026-12-03.md",
-    "run_at": "2026-12-03T07:32:03+00:00",
+    "report": "report-2026-12-04.md",
+    "run_at": "2026-12-04T14:55:29+00:00",
     "verified": "2026-10-23"
   },
   "notes": []
