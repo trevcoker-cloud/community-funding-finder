@@ -1,24 +1,41 @@
 {
-  "run_at": "2026-12-06T15:43:56+00:00",
-  "date": "2026-12-06",
+  "run_at": "2026-12-07T19:43:09+00:00",
+  "date": "2026-12-07",
   "verified": "2026-10-23",
-  "verified_age_days": 44,
+  "verified_age_days": 45,
   "partial": false,
-  "report": "report-2026-12-06.md",
-  "total": 89,
+  "report": "report-2026-12-07.md",
+  "total": 90,
   "counts": {
-    "changed": 2,
-    "baseline": 0,
-    "unchanged": 80,
+    "changed": 3,
+    "baseline": 1,
+    "unchanged": 79,
     "blocked": 4,
     "unreachable": 3
   },
-  "pending_total": 36,
+  "pending_total": 23,
   "pending": [
     {
       "id": "unltd-climate-action",
       "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 13,
+      "runs": 14,
+      "dates": [
+        "6 January 2027"
+      ],
+      "money": [],
+      "signals": [
+        "Next round on 6 January 2027 at 10:00 (29 days)"
+      ],
+      "name": "Community Climate Action",
+      "funder": "UnLtd",
+      "url": "https://unltd.org.uk/community-climate-action/",
+      "last_seen": "2026-12-07T19:43:09+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "unltd-awards",
+      "first_seen": "2026-11-23T18:16:48+00:00",
+      "runs": 14,
       "dates": [
         "6 January 2027"
       ],
@@ -26,27 +43,23 @@
       "signals": [
         "Next round on 6 January 2027 at 10:00 (30 days)"
       ],
-      "name": "Community Climate Action",
-      "funder": "UnLtd",
-      "url": "https://unltd.org.uk/community-climate-action/",
-      "last_seen": "2026-12-06T15:43:56+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "unltd-awards",
-      "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 13,
-      "dates": [
-        "6 January 2027"
-      ],
-      "money": [],
-      "signals": [
-        "Next round on 6 January 2027 at 10:00 (31 days)"
-      ],
       "name": "Starting Up and Scaling Up Awards",
       "funder": "UnLtd",
       "url": "https://unltd.org.uk/awards/eligibility-criteria/",
-      "last_seen": "2026-12-06T15:43:56+00:00",
+      "last_seen": "2026-12-07T19:43:09+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "warwick-climate-nature",
+      "first_seen": "2026-11-24T17:50:36+00:00",
+      "runs": 3,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "name": "Community Climate and Nature Fund",
+      "funder": "Warwick District Council",
+      "url": "https://www.warwickdc.gov.uk/info/20468/sustainability_and_climate_change/2111/community_climate_and_nature_fund",
+      "last_seen": "2026-12-07T19:43:09+00:00",
       "title_changed": false
     },
     {
@@ -66,27 +79,6 @@
       "funder": "Dogger Bank Wind Farm operators",
       "url": "https://redcarfundseekers.org.uk/funding/dogger-bank-operators-fund/",
       "last_seen": "2026-12-05T15:41:43+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "cfni-foyle",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 4,
-      "dates": [],
-      "money": [
-        "\u00a35,000",
-        "\u00a31,000",
-        "\u00a33,000",
-        "\u00a39,000"
-      ],
-      "signals": [
-        "Closing Date: Jan 7, 2027 13:00",
-        "Closing Date:"
-      ],
-      "name": "The Foyle Foundation Fund",
-      "funder": "Community Foundation Northern Ireland",
-      "url": "https://communityfoundationni.org/achieving-impact/available-grants/",
-      "last_seen": "2026-12-04T14:55:29+00:00",
       "title_changed": false
     },
     {
@@ -126,80 +118,6 @@
       "funder": "The Fore",
       "url": "https://thefore.org/who-we-fund/",
       "last_seen": "2026-12-04T14:55:29+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "quartet-express",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 6,
-      "dates": [
-        "2 November 2026",
-        "28 October 2026",
-        "24 November 2026",
-        "25 November 2026",
-        "1 May 2026",
-        "1 December 2026"
-      ],
-      "money": [
-        "\u00a34,000",
-        "\u00a35,000",
-        "\u00a31 million",
-        "\u00a30.5 million"
-      ],
-      "signals": [
-        "1 December 2026"
-      ],
-      "name": "Express Grant Programme",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
-      "last_seen": "2026-12-02T02:43:04+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "bath-west-community-energy-fund",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 6,
-      "dates": [
-        "2 November 2026",
-        "28 October 2026",
-        "24 November 2026",
-        "25 November 2026",
-        "1 December 2026"
-      ],
-      "money": [
-        "\u00a35,000"
-      ],
-      "signals": [
-        "1 December 2026"
-      ],
-      "name": "Bath & West Community Energy Fund",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
-      "last_seen": "2026-12-02T02:43:04+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "north-somerset-community-transport-grant",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 6,
-      "dates": [
-        "2 November 2026",
-        "28 October 2026",
-        "24 November 2026",
-        "25 November 2026",
-        "1 December 2026"
-      ],
-      "money": [
-        "\u00a320",
-        "\u00a3500"
-      ],
-      "signals": [
-        "1 December 2026"
-      ],
-      "name": "North Somerset Community Transport Grant",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
-      "last_seen": "2026-12-02T02:43:04+00:00",
       "title_changed": false
     },
     {
@@ -299,39 +217,6 @@
       "title_changed": false
     },
     {
-      "id": "heritage-grants",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 2,
-      "dates": [
-        "30 November 2026"
-      ],
-      "money": [
-        "\u00a310,000",
-        "\u00a3250,000"
-      ],
-      "signals": [
-        "Page last updated: 30 November 2026"
-      ],
-      "name": "National Lottery Heritage Grants \u00a310,000\u2013\u00a3250,000",
-      "funder": "The National Lottery Heritage Fund",
-      "url": "https://www.heritagefund.org.uk/funding/national-lottery-heritage-grants-10k-250k-0",
-      "last_seen": "2026-11-30T19:20:37+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "warwick-climate-nature",
-      "first_seen": "2026-11-24T17:50:36+00:00",
-      "runs": 2,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "name": "Community Climate and Nature Fund",
-      "funder": "Warwick District Council",
-      "url": "https://www.warwickdc.gov.uk/info/20468/sustainability_and_climate_change/2111/community_climate_and_nature_fund",
-      "last_seen": "2026-11-25T17:17:15+00:00",
-      "title_changed": false
-    },
-    {
       "id": "doyly-carte",
       "first_seen": "2026-11-24T17:50:36+00:00",
       "runs": 2,
@@ -428,31 +313,6 @@
       "funder": "Arts Council of Wales",
       "url": "https://arts.wales/funding/organisations/major-productions",
       "last_seen": "2026-11-19T15:49:31+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "city-bridge-economic-change",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 2,
-      "dates": [
-        "22 September 2026",
-        "3 November 2026",
-        "11 January 2027",
-        "28 February 2027",
-        "16 March 2027"
-      ],
-      "money": [
-        "\u00a3450,000",
-        "\u00a350,000",
-        "\u00a31.5 million"
-      ],
-      "signals": [
-        "To develop the first round of Economic Justice funding, we combined research with engagement across the sector. This included conversations with more than 20 key sector organisations, in-depth discussions with more than eight funders and a staff workshop with Partners for a Ne\u2026"
-      ],
-      "name": "Communities Building Economic Change",
-      "funder": "City Bridge Foundation",
-      "url": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
-      "last_seen": "2026-11-18T12:55:33+00:00",
       "title_changed": false
     },
     {
@@ -569,120 +429,6 @@
       "url": "https://rosauk.org/our-programmes/voices-from-the-frontline/",
       "last_seen": "2026-11-18T12:55:33+00:00",
       "title_changed": false
-    },
-    {
-      "id": "coop-green-opportunities",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [
-        "\u00a32.4m"
-      ],
-      "signals": [
-        "This fund isn't currently open to applications. We'll be opening round two in 2027, sign up to our blog below to be the first to hear",
-        "Round one",
-        "The first round launched in 2026, funding seven organisations across the UK. You can find out more about the work we\u2019ll be supporting through round one here.",
-        "In 2027 we will be launching the second round of our Green Opportunities Fund."
-      ],
-      "name": "Green Opportunities Fund",
-      "funder": "Co-op Foundation",
-      "url": "https://www.coopfoundation.org.uk/how-we-fund/green-opportunities-fund/",
-      "last_seen": "2026-11-07T14:13:14+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "heritage-grants-large",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "name": "National Lottery Heritage Grants \u00a3250,000\u2013\u00a310m",
-      "funder": "The National Lottery Heritage Fund",
-      "url": "https://www.heritagefund.org.uk/funding/national-lottery-heritage-grants-250k-10m/deadlines",
-      "last_seen": "2026-11-07T14:13:14+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "pilgrim-historic-buildings",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [
-        "\u00a35,000"
-      ],
-      "signals": [
-        "You may apply for a grant anytime throughout the year after taking our eligibility quiz. There is a two-stage application process. We aim to give a response to the stage one application within four weeks of submission. If you are invited to make a stage two application it will\u2026"
-      ],
-      "name": "Historic Buildings and Structures",
-      "funder": "The Pilgrim Trust",
-      "url": "https://www.thepilgrimtrust.org.uk/preservation-and-conservation-grants/historic-buildings-and-structures/",
-      "last_seen": "2026-11-07T14:13:14+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "sylvia-waddilove",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [],
-      "signals": [
-        "The Autumn 2026 application round is now CLOSED. The next application round will open in January 2027"
-      ],
-      "name": "Sylvia Waddilove Foundation UK Grants",
-      "funder": "The Sylvia Waddilove Foundation UK",
-      "url": "https://pwwsolicitors.co.uk/charity-grants/waddilove-foundation-uk/",
-      "last_seen": "2026-11-07T14:13:14+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "toy-trust",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 1,
-      "dates": [
-        "5 February 2027",
-        "28 May 2027",
-        "27 August 2027",
-        "29 October 2027"
-      ],
-      "money": [],
-      "signals": [
-        "4 January \u2013 5 February 2027: March meeting",
-        "3 \u2013 28 May 2027: July meeting",
-        "2 \u2013 27 August 2027: October meeting",
-        "4 \u2013 29 October 2027: December meeting"
-      ],
-      "name": "Toy Trust Grants",
-      "funder": "The Toy Trust",
-      "url": "https://www.toytrust.co.uk/apply/",
-      "last_seen": "2026-11-07T14:13:14+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "swef-enterprise-fund-start-up-grant",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "name": "SWEF Enterprise Fund Start-Up Grant",
-      "funder": "Community Foundation Northern Ireland",
-      "url": "https://communityfoundationni.org/grants/swef-enterprise-fund-start-up-grant/",
-      "last_seen": "2026-11-07T14:13:14+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "swef-enterprise-fund-business-grant",
-      "first_seen": "2026-11-07T14:13:14+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "name": "SWEF Enterprise Fund Business Grant",
-      "funder": "Community Foundation Northern Ireland",
-      "url": "https://communityfoundationni.org/grants/swef-enterprise-fund-business-grant/",
-      "last_seen": "2026-11-07T14:13:14+00:00",
-      "title_changed": false
     }
   ],
   "items": [
@@ -703,6 +449,25 @@
       "removed": []
     },
     {
+      "id": "warwick-climate-nature",
+      "name": "Community Climate and Nature Fund",
+      "funder": "Warwick District Council",
+      "url": "https://www.warwickdc.gov.uk/info/20468/sustainability_and_climate_change/2111/community_climate_and_nature_fund",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Website maintenance",
+        "We\u2019re carrying out essential maintenance on our website on the morning of Tuesday 8th December. The website may be temporarily unavailable until midday. Apologies for any inconvenience."
+      ],
+      "removed": []
+    },
+    {
       "id": "unltd-climate-action",
       "name": "Community Climate Action",
       "funder": "UnLtd",
@@ -717,13 +482,13 @@
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (30 days)"
+        "Next round on 6 January 2027 at 10:00 (29 days)"
       ],
       "added": [
-        "Next round on 6 January 2027 at 10:00 (30 days)"
+        "Next round on 6 January 2027 at 10:00 (29 days)"
       ],
       "removed": [
-        "Next round on 6 January 2027 at 10:00 (31 days)"
+        "Next round on 6 January 2027 at 10:00 (30 days)"
       ]
     },
     {
@@ -741,13 +506,13 @@
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (31 days)"
+        "Next round on 6 January 2027 at 10:00 (30 days)"
       ],
       "added": [
-        "Next round on 6 January 2027 at 10:00 (31 days)"
+        "Next round on 6 January 2027 at 10:00 (30 days)"
       ],
       "removed": [
-        "Next round on 6 January 2027 at 10:00 (32 days)"
+        "Next round on 6 January 2027 at 10:00 (31 days)"
       ]
     },
     {
@@ -845,6 +610,22 @@
       "signals": [],
       "added": [],
       "removed": []
+    },
+    {
+      "id": "active-travel-innovation-fund-year-2",
+      "name": "Active Travel Innovation Fund, Year 2",
+      "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
+      "url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/active-travel-innovation-fund-year-2",
+      "change": "baseline",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [],
+      "removed": []
     }
   ],
   "stale": [
@@ -852,121 +633,121 @@
       "id": "acw-major-productions",
       "name": "Major Productions",
       "closes": "2026-11-18",
-      "problem": "deadline passed 18 days ago"
+      "problem": "deadline passed 19 days ago"
     },
     {
       "id": "unltd-awards",
       "name": "Starting Up and Scaling Up Awards",
       "closes": "2026-11-30",
-      "problem": "deadline passed 6 days ago"
+      "problem": "deadline passed 7 days ago"
     },
     {
       "id": "forest-of-dean-startup",
       "name": "Business Start Up Grant",
       "closes": "2026-11-19",
-      "problem": "deadline passed 17 days ago"
+      "problem": "deadline passed 18 days ago"
     },
     {
       "id": "city-bridge-economic-change",
       "name": "Communities Building Economic Change",
       "closes": "2026-11-03",
-      "problem": "deadline passed 33 days ago"
+      "problem": "deadline passed 34 days ago"
     },
     {
       "id": "acni-small-capital",
       "name": "Arts Council of Northern Ireland \u2014 Small Capital Grants",
       "closes": "2026-11-16",
-      "problem": "deadline passed 20 days ago"
+      "problem": "deadline passed 21 days ago"
     },
     {
       "id": "rosa-voices-frontline",
       "name": "Rosa \u2014 Voices from the Frontline",
       "closes": "2026-11-16",
-      "problem": "deadline passed 20 days ago"
+      "problem": "deadline passed 21 days ago"
     },
     {
       "id": "heritage-grants-large",
       "name": "National Lottery Heritage Grants \u00a3250,000\u2013\u00a310m",
       "closes": "2026-11-12",
-      "problem": "deadline passed 24 days ago"
+      "problem": "deadline passed 25 days ago"
     },
     {
       "id": "cfni-foyle",
       "name": "The Foyle Foundation Fund",
       "closes": "2026-11-16",
-      "problem": "deadline passed 20 days ago"
+      "problem": "deadline passed 21 days ago"
     },
     {
       "id": "essex-nhs-community-health",
       "name": "NHS Essex Community Health Partnership Fund",
       "closes": "2026-11-25",
-      "problem": "deadline passed 11 days ago"
+      "problem": "deadline passed 12 days ago"
     },
     {
       "id": "spen-community-benefit",
       "name": "SP Energy Networks Community Benefit Programme",
       "closes": "2026-11-06",
-      "problem": "deadline passed 30 days ago"
+      "problem": "deadline passed 31 days ago"
     },
     {
       "id": "oglesby-climate-action",
       "name": "Spotlight: Local Climate Action",
       "closes": "2026-11-03",
-      "problem": "deadline passed 33 days ago"
+      "problem": "deadline passed 34 days ago"
     },
     {
       "id": "sylvia-waddilove",
       "name": "Sylvia Waddilove Foundation UK Grants",
       "closes": "2026-10-30",
-      "problem": "deadline passed 37 days ago"
+      "problem": "deadline passed 38 days ago"
     },
     {
       "id": "voices-from-the-frontline",
       "name": "Voices from the Frontline",
       "closes": "2026-11-16",
-      "problem": "deadline passed 20 days ago"
+      "problem": "deadline passed 21 days ago"
     },
     {
       "id": "bath-west-community-energy-fund",
       "name": "Bath & West Community Energy Fund",
       "closes": "2026-10-29",
-      "problem": "deadline passed 38 days ago"
+      "problem": "deadline passed 39 days ago"
     },
     {
       "id": "brockaghboy-community-benefit-fund",
       "name": "Brockaghboy Community Benefit Fund",
       "closes": "2026-11-05",
-      "problem": "deadline passed 31 days ago"
+      "problem": "deadline passed 32 days ago"
     },
     {
       "id": "community-wellbeing-health-fund",
       "name": "Community Wellbeing & Health Fund",
       "closes": "2026-11-02",
-      "problem": "deadline passed 34 days ago"
+      "problem": "deadline passed 35 days ago"
     },
     {
       "id": "rathsherry-community-benefit-fund",
       "name": "Rathsherry Community Benefit Fund",
       "closes": "2026-12-03",
-      "problem": "deadline passed 3 days ago"
+      "problem": "deadline passed 4 days ago"
     },
     {
       "id": "jean-sainsbury-animal-welfare-trust",
       "name": "Jean Sainsbury Animal Welfare Trust",
       "closes": "2026-12-01",
-      "problem": "deadline passed 5 days ago"
+      "problem": "deadline passed 6 days ago"
     },
     {
       "id": "severn-trent-core-funding",
       "name": "Severn Trent: Core funding",
       "closes": "2026-11-30",
-      "problem": "deadline passed 6 days ago"
+      "problem": "deadline passed 7 days ago"
     },
     {
       "id": "funding-for-local-charities-from-boots-charitabl",
       "name": "Funding for local charities from Boots Charitable Trust",
       "closes": "2026-11-30",
-      "problem": "deadline passed 6 days ago"
+      "problem": "deadline passed 7 days ago"
     }
   ]
 }
