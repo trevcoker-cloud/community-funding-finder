@@ -1,65 +1,136 @@
 {
-  "run_at": "2026-12-07T19:43:09+00:00",
-  "date": "2026-12-07",
+  "run_at": "2026-12-08T18:35:18+00:00",
+  "date": "2026-12-08",
   "verified": "2026-10-23",
-  "verified_age_days": 45,
+  "verified_age_days": 46,
   "partial": false,
-  "report": "report-2026-12-07.md",
+  "report": "report-2026-12-08.md",
   "total": 90,
   "counts": {
-    "changed": 3,
-    "baseline": 1,
-    "unchanged": 79,
+    "changed": 7,
+    "baseline": 0,
+    "unchanged": 76,
     "blocked": 4,
     "unreachable": 3
   },
-  "pending_total": 23,
+  "pending_total": 27,
   "pending": [
     {
       "id": "unltd-climate-action",
       "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 14,
+      "runs": 15,
       "dates": [
         "6 January 2027"
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (29 days)"
+        "Next round on 6 January 2027 at 10:00 (28 days)"
       ],
       "name": "Community Climate Action",
       "funder": "UnLtd",
       "url": "https://unltd.org.uk/community-climate-action/",
-      "last_seen": "2026-12-07T19:43:09+00:00",
+      "last_seen": "2026-12-08T18:35:18+00:00",
       "title_changed": false
     },
     {
       "id": "unltd-awards",
       "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 14,
+      "runs": 15,
       "dates": [
         "6 January 2027"
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (30 days)"
+        "Next round on 6 January 2027 at 10:00 (28 days)"
       ],
       "name": "Starting Up and Scaling Up Awards",
       "funder": "UnLtd",
       "url": "https://unltd.org.uk/awards/eligibility-criteria/",
-      "last_seen": "2026-12-07T19:43:09+00:00",
+      "last_seen": "2026-12-08T18:35:18+00:00",
       "title_changed": false
     },
     {
       "id": "warwick-climate-nature",
       "first_seen": "2026-11-24T17:50:36+00:00",
-      "runs": 3,
+      "runs": 4,
       "dates": [],
       "money": [],
       "signals": [],
       "name": "Community Climate and Nature Fund",
       "funder": "Warwick District Council",
       "url": "https://www.warwickdc.gov.uk/info/20468/sustainability_and_climate_change/2111/community_climate_and_nature_fund",
-      "last_seen": "2026-12-07T19:43:09+00:00",
+      "last_seen": "2026-12-08T18:35:18+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "clothworkers-open",
+      "first_seen": "2026-12-08T18:35:18+00:00",
+      "runs": 1,
+      "dates": [
+        "28 January 2027"
+      ],
+      "money": [],
+      "signals": [
+        "Digital Infrastruction Funding: Applications Closing on 28 January",
+        "We will pause new applications for Digital Infrastructure projects from 17.00 on 28 January 2027.",
+        "Applications received before this deadline will be assessed against our usual criteria, with funding prioritised according to our Impact Framework and available budget.",
+        "Other eligible projects within our Open Grants Programme are unaffected."
+      ],
+      "name": "Open Grants Programme",
+      "funder": "The Clothworkers' Foundation",
+      "url": "https://www.clothworkersfoundation.org.uk/apply-for-a-grant",
+      "last_seen": "2026-12-08T18:35:18+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "quartet-express",
+      "first_seen": "2026-12-08T18:35:18+00:00",
+      "runs": 1,
+      "dates": [
+        "8 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "8 December 2026"
+      ],
+      "name": "Express Grant Programme",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
+      "last_seen": "2026-12-08T18:35:18+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "bath-west-community-energy-fund",
+      "first_seen": "2026-12-08T18:35:18+00:00",
+      "runs": 1,
+      "dates": [
+        "8 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "8 December 2026"
+      ],
+      "name": "Bath & West Community Energy Fund",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
+      "last_seen": "2026-12-08T18:35:18+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "north-somerset-community-transport-grant",
+      "first_seen": "2026-12-08T18:35:18+00:00",
+      "runs": 1,
+      "dates": [
+        "8 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "8 December 2026"
+      ],
+      "name": "North Somerset Community Transport Grant",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
+      "last_seen": "2026-12-08T18:35:18+00:00",
       "title_changed": false
     },
     {
@@ -461,11 +532,11 @@
       "dates": [],
       "money": [],
       "signals": [],
-      "added": [
+      "added": [],
+      "removed": [
         "Website maintenance",
         "We\u2019re carrying out essential maintenance on our website on the morning of Tuesday 8th December. The website may be temporarily unavailable until midday. Apologies for any inconvenience."
-      ],
-      "removed": []
+      ]
     },
     {
       "id": "unltd-climate-action",
@@ -482,13 +553,13 @@
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (29 days)"
+        "Next round on 6 January 2027 at 10:00 (28 days)"
       ],
       "added": [
-        "Next round on 6 January 2027 at 10:00 (29 days)"
+        "Next round on 6 January 2027 at 10:00 (28 days)"
       ],
       "removed": [
-        "Next round on 6 January 2027 at 10:00 (30 days)"
+        "Next round on 6 January 2027 at 10:00 (29 days)"
       ]
     },
     {
@@ -499,20 +570,143 @@
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "",
+      "note": "redirected",
       "title_changed": false,
       "dates": [
         "6 January 2027"
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (30 days)"
+        "Next round on 6 January 2027 at 10:00 (28 days)"
       ],
       "added": [
-        "Next round on 6 January 2027 at 10:00 (30 days)"
+        "Next round on 6 January 2027 at 10:00 (28 days)",
+        "Your social venture's turnover (including grants and donations) in the last financial year",
+        "Your social venture's traded income (not including grants or donations) in the last 12 months"
       ],
       "removed": [
-        "Next round on 6 January 2027 at 10:00 (31 days)"
+        "Next round on 6 January 2027 at 10:00 (30 days)",
+        "Your social venture's turnover in the last financial year",
+        "Your social venture's earnings in the last 12 months"
+      ]
+    },
+    {
+      "id": "clothworkers-open",
+      "name": "Open Grants Programme",
+      "funder": "The Clothworkers' Foundation",
+      "url": "https://www.clothworkersfoundation.org.uk/apply-for-a-grant",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [
+        "28 January 2027"
+      ],
+      "money": [],
+      "signals": [
+        "Digital Infrastruction Funding: Applications Closing on 28 January",
+        "We will pause new applications for Digital Infrastructure projects from 17.00 on 28 January 2027.",
+        "Applications received before this deadline will be assessed against our usual criteria, with funding prioritised according to our Impact Framework and available budget.",
+        "Other eligible projects within our Open Grants Programme are unaffected."
+      ],
+      "added": [
+        "Digital Infrastruction Funding: Applications Closing on 28 January",
+        "We will pause new applications for Digital Infrastructure projects from 17.00 on 28 January 2027.",
+        "Applications received before this deadline will be assessed against our usual criteria, with funding prioritised according to our Impact Framework and available budget.",
+        "Other eligible projects within our Open Grants Programme are unaffected.",
+        "Read more about this decision and our future approach to technology funding."
+      ],
+      "removed": []
+    },
+    {
+      "id": "quartet-express",
+      "name": "Express Grant Programme",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [
+        "8 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "8 December 2026"
+      ],
+      "added": [
+        "Behind the Scenes Bath: Supporting people in crisis",
+        "Find out about our latest Behind the Scenes event for fund holders.",
+        "More",
+        "8 December 2026"
+      ],
+      "removed": [
+        "Funding in action: Nailsea and District Community Transport",
+        "Find out how local funding is helping this accessible transport service in North Somerset.",
+        "More",
+        "24 November 2026"
+      ]
+    },
+    {
+      "id": "bath-west-community-energy-fund",
+      "name": "Bath & West Community Energy Fund",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [
+        "8 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "8 December 2026"
+      ],
+      "added": [
+        "Behind the Scenes Bath: Supporting people in crisis",
+        "Find out about our latest Behind the Scenes event for fund holders.",
+        "More",
+        "8 December 2026"
+      ],
+      "removed": [
+        "Funding in action: Nailsea and District Community Transport",
+        "Find out how local funding is helping this accessible transport service in North Somerset.",
+        "More",
+        "24 November 2026"
+      ]
+    },
+    {
+      "id": "north-somerset-community-transport-grant",
+      "name": "North Somerset Community Transport Grant",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [
+        "8 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "8 December 2026"
+      ],
+      "added": [
+        "Behind the Scenes Bath: Supporting people in crisis",
+        "Find out about our latest Behind the Scenes event for fund holders.",
+        "More",
+        "8 December 2026"
+      ],
+      "removed": [
+        "Funding in action: Nailsea and District Community Transport",
+        "Find out how local funding is helping this accessible transport service in North Somerset.",
+        "More",
+        "24 November 2026"
       ]
     },
     {
@@ -610,22 +804,6 @@
       "signals": [],
       "added": [],
       "removed": []
-    },
-    {
-      "id": "active-travel-innovation-fund-year-2",
-      "name": "Active Travel Innovation Fund, Year 2",
-      "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
-      "url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/active-travel-innovation-fund-year-2",
-      "change": "baseline",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": false,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [],
-      "removed": []
     }
   ],
   "stale": [
@@ -633,121 +811,121 @@
       "id": "acw-major-productions",
       "name": "Major Productions",
       "closes": "2026-11-18",
-      "problem": "deadline passed 19 days ago"
+      "problem": "deadline passed 20 days ago"
     },
     {
       "id": "unltd-awards",
       "name": "Starting Up and Scaling Up Awards",
       "closes": "2026-11-30",
-      "problem": "deadline passed 7 days ago"
+      "problem": "deadline passed 8 days ago"
     },
     {
       "id": "forest-of-dean-startup",
       "name": "Business Start Up Grant",
       "closes": "2026-11-19",
-      "problem": "deadline passed 18 days ago"
+      "problem": "deadline passed 19 days ago"
     },
     {
       "id": "city-bridge-economic-change",
       "name": "Communities Building Economic Change",
       "closes": "2026-11-03",
-      "problem": "deadline passed 34 days ago"
+      "problem": "deadline passed 35 days ago"
     },
     {
       "id": "acni-small-capital",
       "name": "Arts Council of Northern Ireland \u2014 Small Capital Grants",
       "closes": "2026-11-16",
-      "problem": "deadline passed 21 days ago"
+      "problem": "deadline passed 22 days ago"
     },
     {
       "id": "rosa-voices-frontline",
       "name": "Rosa \u2014 Voices from the Frontline",
       "closes": "2026-11-16",
-      "problem": "deadline passed 21 days ago"
+      "problem": "deadline passed 22 days ago"
     },
     {
       "id": "heritage-grants-large",
       "name": "National Lottery Heritage Grants \u00a3250,000\u2013\u00a310m",
       "closes": "2026-11-12",
-      "problem": "deadline passed 25 days ago"
+      "problem": "deadline passed 26 days ago"
     },
     {
       "id": "cfni-foyle",
       "name": "The Foyle Foundation Fund",
       "closes": "2026-11-16",
-      "problem": "deadline passed 21 days ago"
+      "problem": "deadline passed 22 days ago"
     },
     {
       "id": "essex-nhs-community-health",
       "name": "NHS Essex Community Health Partnership Fund",
       "closes": "2026-11-25",
-      "problem": "deadline passed 12 days ago"
+      "problem": "deadline passed 13 days ago"
     },
     {
       "id": "spen-community-benefit",
       "name": "SP Energy Networks Community Benefit Programme",
       "closes": "2026-11-06",
-      "problem": "deadline passed 31 days ago"
+      "problem": "deadline passed 32 days ago"
     },
     {
       "id": "oglesby-climate-action",
       "name": "Spotlight: Local Climate Action",
       "closes": "2026-11-03",
-      "problem": "deadline passed 34 days ago"
+      "problem": "deadline passed 35 days ago"
     },
     {
       "id": "sylvia-waddilove",
       "name": "Sylvia Waddilove Foundation UK Grants",
       "closes": "2026-10-30",
-      "problem": "deadline passed 38 days ago"
+      "problem": "deadline passed 39 days ago"
     },
     {
       "id": "voices-from-the-frontline",
       "name": "Voices from the Frontline",
       "closes": "2026-11-16",
-      "problem": "deadline passed 21 days ago"
+      "problem": "deadline passed 22 days ago"
     },
     {
       "id": "bath-west-community-energy-fund",
       "name": "Bath & West Community Energy Fund",
       "closes": "2026-10-29",
-      "problem": "deadline passed 39 days ago"
+      "problem": "deadline passed 40 days ago"
     },
     {
       "id": "brockaghboy-community-benefit-fund",
       "name": "Brockaghboy Community Benefit Fund",
       "closes": "2026-11-05",
-      "problem": "deadline passed 32 days ago"
+      "problem": "deadline passed 33 days ago"
     },
     {
       "id": "community-wellbeing-health-fund",
       "name": "Community Wellbeing & Health Fund",
       "closes": "2026-11-02",
-      "problem": "deadline passed 35 days ago"
+      "problem": "deadline passed 36 days ago"
     },
     {
       "id": "rathsherry-community-benefit-fund",
       "name": "Rathsherry Community Benefit Fund",
       "closes": "2026-12-03",
-      "problem": "deadline passed 4 days ago"
+      "problem": "deadline passed 5 days ago"
     },
     {
       "id": "jean-sainsbury-animal-welfare-trust",
       "name": "Jean Sainsbury Animal Welfare Trust",
       "closes": "2026-12-01",
-      "problem": "deadline passed 6 days ago"
+      "problem": "deadline passed 7 days ago"
     },
     {
       "id": "severn-trent-core-funding",
       "name": "Severn Trent: Core funding",
       "closes": "2026-11-30",
-      "problem": "deadline passed 7 days ago"
+      "problem": "deadline passed 8 days ago"
     },
     {
       "id": "funding-for-local-charities-from-boots-charitabl",
       "name": "Funding for local charities from Boots Charitable Trust",
       "closes": "2026-11-30",
-      "problem": "deadline passed 7 days ago"
+      "problem": "deadline passed 8 days ago"
     }
   ]
 }
