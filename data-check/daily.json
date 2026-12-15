@@ -1,22 +1,44 @@
 {
-  "run_at": "2026-12-13T21:44:35+00:00",
-  "date": "2026-12-13",
-  "duration_s": 33.1,
-  "added": [],
+  "run_at": "2026-12-15T01:54:36+00:00",
+  "date": "2026-12-15",
+  "duration_s": 42.8,
+  "added": [
+    {
+      "id": "thomas-wall-trust",
+      "name": "Thomas Wall Trust",
+      "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
+      "reason": "open programme on nottinghamcvs.co.uk, closes 2027-01-22, \u00a35,000\u2013\u00a325,000 as published on the funder's page",
+      "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0"
+    },
+    {
+      "id": "warburtons-foundation-rise-together-fund",
+      "name": "Warburtons Foundation: Rise together fund",
+      "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
+      "reason": "open programme on nottinghamcvs.co.uk, closes 2026-12-18, \u00a34,000\u2013\u00a325,000 as published on the funder's page",
+      "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0"
+    },
+    {
+      "id": "gambling-community-funding",
+      "name": "Gambling community funding",
+      "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
+      "reason": "open programme on nottinghamcvs.co.uk, closes 2026-12-20, \u00a31,000\u2013\u00a320,000 as published on the funder's page",
+      "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0"
+    }
+  ],
   "queued": [],
   "queued_total": 0,
-  "auto_total": 29,
+  "auto_total": 32,
   "check": {
-    "total": 90,
+    "total": 93,
     "counts": {
-      "changed": 2,
-      "baseline": 0,
-      "unchanged": 81,
+      "changed": 5,
+      "baseline": 3,
+      "unchanged": 78,
       "blocked": 4,
       "unreachable": 3
     },
-    "report": "report-2026-12-13.md",
-    "run_at": "2026-12-13T21:44:50+00:00",
+    "report": "report-2026-12-15.md",
+    "run_at": "2026-12-15T01:54:56+00:00",
     "verified": "2026-10-23"
   },
   "notes": []
