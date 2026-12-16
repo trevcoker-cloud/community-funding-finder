@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T02:23:44+00:00",
+  "run_at": "2026-12-16T17:18:37+00:00",
   "date": "2026-12-16",
   "verified": "2026-10-23",
   "verified_age_days": 54,
@@ -7,18 +7,18 @@
   "report": "report-2026-12-16.md",
   "total": 95,
   "counts": {
-    "changed": 4,
-    "baseline": 2,
-    "unchanged": 82,
+    "changed": 8,
+    "baseline": 0,
+    "unchanged": 80,
     "blocked": 4,
     "unreachable": 3
   },
-  "pending_total": 32,
+  "pending_total": 34,
   "pending": [
     {
       "id": "unltd-climate-action",
       "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 22,
+      "runs": 23,
       "dates": [
         "6 January 2027"
       ],
@@ -26,29 +26,145 @@
         "\u00a38,000"
       ],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (21 days)"
+        "Next round on 6 January 2027 at 10:00 (20 days)"
       ],
       "name": "Community Climate Action",
       "funder": "UnLtd",
       "url": "https://unltd.org.uk/community-climate-action/",
-      "last_seen": "2026-12-16T02:23:44+00:00",
+      "last_seen": "2026-12-16T17:18:37+00:00",
       "title_changed": false
     },
     {
       "id": "unltd-awards",
       "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 22,
+      "runs": 23,
       "dates": [
         "6 January 2027"
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (21 days)"
+        "Next round on 6 January 2027 at 10:00 (20 days)"
       ],
       "name": "Starting Up and Scaling Up Awards",
       "funder": "UnLtd",
       "url": "https://unltd.org.uk/awards/eligibility-criteria/",
-      "last_seen": "2026-12-16T02:23:44+00:00",
+      "last_seen": "2026-12-16T17:18:37+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "pilgrim-historic-buildings",
+      "first_seen": "2026-12-16T02:23:44+00:00",
+      "runs": 2,
+      "dates": [],
+      "money": [
+        "\u00a31,000",
+        "\u00a330,000",
+        "\u00a320,000",
+        "\u00a350,000",
+        "\u00a310,000",
+        "\u00a35,000"
+      ],
+      "signals": [],
+      "name": "Historic Buildings and Structures",
+      "funder": "The Pilgrim Trust",
+      "url": "https://www.thepilgrimtrust.org.uk/preservation-and-conservation-grants/historic-buildings-and-structures/",
+      "last_seen": "2026-12-16T17:18:37+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "quartet-express",
+      "first_seen": "2026-12-08T18:35:18+00:00",
+      "runs": 2,
+      "dates": [
+        "8 December 2026",
+        "16 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "16 December 2026"
+      ],
+      "name": "Express Grant Programme",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
+      "last_seen": "2026-12-16T17:18:37+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "bath-west-community-energy-fund",
+      "first_seen": "2026-12-08T18:35:18+00:00",
+      "runs": 2,
+      "dates": [
+        "8 December 2026",
+        "16 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "16 December 2026"
+      ],
+      "name": "Bath & West Community Energy Fund",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
+      "last_seen": "2026-12-16T17:18:37+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "north-somerset-community-transport-grant",
+      "first_seen": "2026-12-08T18:35:18+00:00",
+      "runs": 2,
+      "dates": [
+        "8 December 2026",
+        "16 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "16 December 2026"
+      ],
+      "name": "North Somerset Community Transport Grant",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
+      "last_seen": "2026-12-16T17:18:37+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "mk-community-roots",
+      "first_seen": "2026-12-16T17:18:37+00:00",
+      "runs": 1,
+      "dates": [],
+      "money": [
+        "\u00a3750",
+        "\u00a3751",
+        "\u00a35,000",
+        "\u00a35,001",
+        "\u00a315,000"
+      ],
+      "signals": [
+        "Next application deadline:"
+      ],
+      "name": "Community Roots",
+      "funder": "Milton Keynes Community Foundation",
+      "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/",
+      "last_seen": "2026-12-16T17:18:37+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "mk-sapling",
+      "first_seen": "2026-12-16T17:18:37+00:00",
+      "runs": 1,
+      "dates": [],
+      "money": [
+        "\u00a3750",
+        "\u00a3751",
+        "\u00a35,000",
+        "\u00a35,001",
+        "\u00a315,000"
+      ],
+      "signals": [
+        "Next application deadline:"
+      ],
+      "name": "Sapling Grants",
+      "funder": "Milton Keynes Community Foundation",
+      "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/",
+      "last_seen": "2026-12-16T17:18:37+00:00",
       "title_changed": false
     },
     {
@@ -61,25 +177,6 @@
       "name": "The Fore \u2014 Spring 2027 Funding Round",
       "funder": "The Fore",
       "url": "https://thefore.org/who-we-fund/",
-      "last_seen": "2026-12-16T02:23:44+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "pilgrim-historic-buildings",
-      "first_seen": "2026-12-16T02:23:44+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [
-        "\u00a31,000",
-        "\u00a330,000",
-        "\u00a320,000",
-        "\u00a350,000",
-        "\u00a310,000"
-      ],
-      "signals": [],
-      "name": "Historic Buildings and Structures",
-      "funder": "The Pilgrim Trust",
-      "url": "https://www.thepilgrimtrust.org.uk/preservation-and-conservation-grants/historic-buildings-and-structures/",
       "last_seen": "2026-12-16T02:23:44+00:00",
       "title_changed": false
     },
@@ -208,57 +305,6 @@
       "funder": "The Clothworkers' Foundation",
       "url": "https://www.clothworkersfoundation.org.uk/apply-for-a-grant",
       "last_seen": "2026-12-09T21:09:25+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "quartet-express",
-      "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 1,
-      "dates": [
-        "8 December 2026"
-      ],
-      "money": [],
-      "signals": [
-        "8 December 2026"
-      ],
-      "name": "Express Grant Programme",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
-      "last_seen": "2026-12-08T18:35:18+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "bath-west-community-energy-fund",
-      "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 1,
-      "dates": [
-        "8 December 2026"
-      ],
-      "money": [],
-      "signals": [
-        "8 December 2026"
-      ],
-      "name": "Bath & West Community Energy Fund",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
-      "last_seen": "2026-12-08T18:35:18+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "north-somerset-community-transport-grant",
-      "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 1,
-      "dates": [
-        "8 December 2026"
-      ],
-      "money": [],
-      "signals": [
-        "8 December 2026"
-      ],
-      "name": "North Somerset Community Transport Grant",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
-      "last_seen": "2026-12-08T18:35:18+00:00",
       "title_changed": false
     },
     {
@@ -600,24 +646,17 @@
       "dates": [
         "6 January 2027"
       ],
-      "money": [
-        "\u00a38,000"
-      ],
+      "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (21 days)"
+        "Next round on 6 January 2027 at 10:00 (20 days)"
       ],
       "added": [
-        "Next round on 6 January 2027 at 10:00 (21 days)",
-        "Award accelerator",
-        "Awards of up to \u00a38,000 and support for early-stage social entrepreneurs taking practical climate action in their communities.",
-        "Partners",
-        "Funded by The National Lottery Community Fund and Millennium Awards Trust"
+        "Next round on 6 January 2027 at 10:00 (20 days)",
+        "Award programme"
       ],
       "removed": [
-        "Next round on 6 January 2027 at 10:00 (22 days)",
-        "Awards of up to \u00a38,000 and support for early-stage social entrepreneurs taking practical action on climate change within their communities",
-        "Last updated: 5 November 2026 at 14:41",
-        "Applications for this programme are currently closed but will reopen in January 2027."
+        "Next round on 6 January 2027 at 10:00 (21 days)",
+        "Award accelerator"
       ]
     },
     {
@@ -635,33 +674,117 @@
       ],
       "money": [],
       "signals": [
-        "Next round on 6 January 2027 at 10:00 (21 days)"
+        "Next round on 6 January 2027 at 10:00 (20 days)"
       ],
       "added": [
-        "Next round on 6 January 2027 at 10:00 (21 days)"
+        "Next round on 6 January 2027 at 10:00 (20 days)"
       ],
       "removed": [
-        "Next round on 6 January 2027 at 10:00 (22 days)",
-        "Community Climate ActionA new programme offering awards of up to \u00a38,000 and support for early-stage social entrepreneurs taking practical action on climate change within their communitiesLearn more"
+        "Next round on 6 January 2027 at 10:00 (21 days)"
       ]
     },
     {
-      "id": "the-fore-spring-2027",
-      "name": "The Fore \u2014 Spring 2027 Funding Round",
-      "funder": "The Fore",
-      "url": "https://thefore.org/who-we-fund/",
+      "id": "quartet-express",
+      "name": "Express Grant Programme",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [
+        "16 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "16 December 2026"
+      ],
+      "added": [
+        "We aim to tell you the decision within 8 weeks of receiving your application. Please be aware that due to the holiday period there is a chance the turnaround time for your application could increase from 8 weeks to 12 weeks. You can find out why we take some time to decide here.",
+        "Funding in action: Age UK Somerset",
+        "Read about Age UK\u2019s Chat and Map advice service in North Somerset.",
+        "More",
+        "16 December 2026"
+      ],
+      "removed": [
+        "We aim to tell you the decision within 8 weeks of receiving your application. We are currently receiving a large number of applications and so it may take up to 10 weeks for us to return a decision. You can find out why we take some time to decide here.",
+        "Funding in action: West of England Rural Network",
+        "Discover how the West of England Rural Network (WERN) is addressing the needs of rural communities.",
+        "More"
+      ]
+    },
+    {
+      "id": "mk-community-roots",
+      "name": "Community Roots",
+      "funder": "Milton Keynes Community Foundation",
+      "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/",
       "change": "changed",
       "status": 200,
       "error": "",
       "note": "",
       "title_changed": false,
       "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [
-        "We use cookies to ensure that we give you the best experience on our website. If you continue to use this site we will assume that you accept this."
+      "money": [
+        "\u00a3750",
+        "\u00a3751",
+        "\u00a35,000",
+        "\u00a35,001",
+        "\u00a315,000"
       ],
-      "removed": []
+      "signals": [
+        "Next application deadline:"
+      ],
+      "added": [
+        "up to \u00a3750",
+        "Next application deadline:",
+        "Friday 18th December",
+        "Deadlines are usually the last Friday of the month.",
+        "\u00a3751 to \u00a35,000",
+        "\u00a35,001 to \u00a315,000"
+      ],
+      "removed": [
+        "Up to \u00a3750",
+        "Apply by last Friday of each month",
+        "Up to \u00a35,000",
+        "Up to \u00a315,000"
+      ]
+    },
+    {
+      "id": "mk-sapling",
+      "name": "Sapling Grants",
+      "funder": "Milton Keynes Community Foundation",
+      "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [],
+      "money": [
+        "\u00a3750",
+        "\u00a3751",
+        "\u00a35,000",
+        "\u00a35,001",
+        "\u00a315,000"
+      ],
+      "signals": [
+        "Next application deadline:"
+      ],
+      "added": [
+        "up to \u00a3750",
+        "Next application deadline:",
+        "Friday 18th December",
+        "Deadlines are usually the last Friday of the month.",
+        "\u00a3751 to \u00a35,000",
+        "\u00a35,001 to \u00a315,000"
+      ],
+      "removed": [
+        "Up to \u00a3750",
+        "Apply by last Friday of each month",
+        "Up to \u00a35,000",
+        "Up to \u00a315,000"
+      ]
     },
     {
       "id": "pilgrim-historic-buildings",
@@ -675,26 +798,77 @@
       "title_changed": false,
       "dates": [],
       "money": [
-        "\u00a31,000",
-        "\u00a330,000",
-        "\u00a320,000",
-        "\u00a350,000",
-        "\u00a310,000"
+        "\u00a310,000",
+        "\u00a35,000"
       ],
       "signals": [],
       "added": [
-        "Generally, \u00a31,000 to \u00a330,000 (average approx. \u00a320,000). Larger grants up to \u00a350,000 can be awarded where a particularly strong case has been made. There is a quicker process for applicants requesting \u00a310,000 or less \u2013 please see below.",
-        "Grants for \u00a310,000 and under / deadlines:",
-        "Grants above \u00a310,000 / deadlines:",
-        "You may apply for a grant anytime throughout the year after taking our eligibility quiz. There is a two-stage application process. We aim to give a response to the stage one application within four weeks of submission. If you are invited to make a stage two application it will be considered at one of our quarterly Board meetings in March, June, September or November. Deadlines for each Board meeting in 2027 are as follows: 8 January, 9 April, 23 July, 1 October.",
-        "If you are applying for \u00a310,000 or less, you should receive a response within four weeks.",
-        "If you are applying for over \u00a310,000 our Trustees make final stage two decisions at their quarterly meetings in March, June, September and November. Cut off dates in 2027 are 8 January, 9 April, 23 July, 1 October."
+        "Grants for \u00a310,000 and under (average grant c\u00a35,000):",
+        "If you are applying for \u00a310,000 or less, you should receive a response within four weeks. (Please note average grants are circa \u00a35,000.)"
       ],
       "removed": [
-        "Generally, \u00a31,000 to \u00a330,000 (average approx. \u00a315,000). Sometimes larger sums are considered.",
-        "Grants for \u00a35,000 and under / deadlines:",
-        "Grants above \u00a35,000 / deadlines:",
-        "You may apply for a grant anytime throughout the year after taking our eligibility quiz. There is a two-stage application process. We aim to give a response to the stage one application within four weeks of submission. If you are invited to make a stage two application it will be considered at one of our quarterly Board meetings in March, June, September or November. The stage two application deadline for the November Board meeting this year has now passed. Deadlines for each Board meeting in 2027 are as follows: 8 January, 9 April, 23 July, 1 October."
+        "Grants for \u00a310,000 and under / deadlines:",
+        "If you are applying for \u00a310,000 or less, you should receive a response within four weeks."
+      ]
+    },
+    {
+      "id": "bath-west-community-energy-fund",
+      "name": "Bath & West Community Energy Fund",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [
+        "16 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "16 December 2026"
+      ],
+      "added": [
+        "Funding in action: Age UK Somerset",
+        "Read about Age UK\u2019s Chat and Map advice service in North Somerset.",
+        "More",
+        "16 December 2026"
+      ],
+      "removed": [
+        "Funding in action: West of England Rural Network",
+        "Discover how the West of England Rural Network (WERN) is addressing the needs of rural communities.",
+        "More",
+        "25 November 2026"
+      ]
+    },
+    {
+      "id": "north-somerset-community-transport-grant",
+      "name": "North Somerset Community Transport Grant",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [
+        "16 December 2026"
+      ],
+      "money": [],
+      "signals": [
+        "16 December 2026"
+      ],
+      "added": [
+        "Funding in action: Age UK Somerset",
+        "Read about Age UK\u2019s Chat and Map advice service in North Somerset.",
+        "More",
+        "16 December 2026"
+      ],
+      "removed": [
+        "Funding in action: West of England Rural Network",
+        "Discover how the West of England Rural Network (WERN) is addressing the needs of rural communities.",
+        "More",
+        "25 November 2026"
       ]
     },
     {
@@ -785,38 +959,6 @@
       "change": "blocked",
       "status": 403,
       "error": "HTTP 403 Forbidden",
-      "note": "",
-      "title_changed": false,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [],
-      "removed": []
-    },
-    {
-      "id": "national-lottery-heritage-grants-from-10-000-to",
-      "name": "National Lottery Heritage Grants from \u00a310,000 to \u00a310million",
-      "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
-      "url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/national-lottery-heritage-grants-10k-to-10million",
-      "change": "baseline",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": false,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [],
-      "removed": []
-    },
-    {
-      "id": "the-paul-hamlyn-foundation-migration-fund",
-      "name": "The Paul Hamlyn Foundation - Migration Fund",
-      "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
-      "url": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/paul-hamlyn-foundation-migration-fund",
-      "change": "baseline",
-      "status": 200,
-      "error": "",
       "note": "",
       "title_changed": false,
       "dates": [],
