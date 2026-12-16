@@ -3864,7 +3864,7 @@ const FUNDS = [
   {
     id: 'support-for-victims-and-survivors-of-child-sexua',
     name: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
+    funder: 'Home Office',
     fundingType: 'Grant',
     summary: 'Community groups with charitable purposes and a governing body of at least three members.',
     description:
@@ -4005,7 +4005,7 @@ const FUNDS = [
   {
     id: 'flexible-finance-fund',
     name: 'Flexible Finance Fund',
-    funder: 'Flexible Finance Fund',
+    funder: 'Social Investment Business',
     fundingType: 'Grant',
     summary:
       'A package of loan and grant funding for Black and Racially Minoritised-led charities and social enterprises in England. The fund aims to help organisations grow, invest in assets and become more financially resilient.',
@@ -4095,7 +4095,7 @@ const FUNDS = [
   {
     id: 'funding-for-local-charities-from-boots-charitabl',
     name: 'Funding for local charities from Boots Charitable Trust',
-    funder: 'Funding for local charities from Boots Charitable Trust',
+    funder: 'Boots Charitable Trust',
     fundingType: 'Grant',
     summary: 'Funding for local charities from Boots Charitable Trust',
     description:
@@ -4195,7 +4195,7 @@ const FUNDS = [
   {
     id: 'pink-ribbon-foundation',
     name: 'Pink Ribbon Foundation',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
+    funder: 'The Pink Ribbon Foundation',
     fundingType: 'Grant',
     summary:
       'The Pink Ribbon Foundation provides grants to charities supporting people living with or recovering from breast cancer.',
@@ -4207,7 +4207,7 @@ const FUNDS = [
     ],
     scope: 'UK-wide',
     scopeDetail:
-      'Same reach as the other Support for Victims and Survivors of Child Sexual Abuse Fund programme in this list.',
+      'No geographic restriction is stated on the page.',
     awardMin: 6000,
     awardMax: 6000,
     awardNote: 'Up to £6,000 as published on the funder\'s page',
@@ -4241,7 +4241,7 @@ const FUNDS = [
   {
     id: 'ellerman-foundation',
     name: 'Ellerman Foundation',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
+    funder: 'The Ellerman Foundation',
     fundingType: 'Grant',
     summary:
       'The Ellerman Foundation provides multi-year funding to UK charities working towards social and environmental change. It supports organisations seeking to tackle the root causes of inequality and environmental challenges, influe…',
@@ -4288,7 +4288,7 @@ const FUNDS = [
   {
     id: 'active-travel-innovation-fund-year-2',
     name: 'Active Travel Innovation Fund, Year 2',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
+    funder: 'Active Travel England',
     fundingType: 'Grant',
     summary:
       'Be an eligible organisation, such as a charity, CIC, limited company, registered society or partnership',
@@ -4338,7 +4338,7 @@ const FUNDS = [
   {
     id: 'thomas-wall-trust',
     name: 'Thomas Wall Trust',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
+    funder: 'Thomas Wall Trust',
     fundingType: 'Grant',
     summary:
       'Charities in the UK can ask for up to £5,000 to run special projects that help adults (aged 18 or older) improve their communication skills. These projects should help people get ready for work and earn a proper qualification b…',
@@ -4349,7 +4349,7 @@ const FUNDS = [
     ],
     scope: 'UK-wide',
     scopeDetail:
-      'Same reach as the other Support for Victims and Survivors of Child Sexual Abuse Fund programme in this list.',
+      'No geographic restriction is stated on the page.',
     awardMin: 5000,
     awardMax: 25000,
     awardNote: '£5,000–£25,000 as published on the funder\'s page',
@@ -4383,7 +4383,7 @@ const FUNDS = [
   {
     id: 'warburtons-foundation-rise-together-fund',
     name: 'Warburtons Foundation: Rise together fund',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
+    funder: 'Warburtons Foundation',
     fundingType: 'Grant',
     summary:
       'Warburtons Foundation\'s Rise Together programme supports local charitable and not-for-profit organisations using food to improve the lives of children, young people and families.',
@@ -4397,7 +4397,7 @@ const FUNDS = [
     ],
     scope: 'UK-wide',
     scopeDetail:
-      'Same reach as the other Support for Victims and Survivors of Child Sexual Abuse Fund programme in this list.',
+      'No geographic restriction is stated on the page.',
     awardMin: 4000,
     awardMax: 25000,
     awardNote: '£4,000–£25,000 as published on the funder\'s page',
@@ -4434,7 +4434,7 @@ const FUNDS = [
   {
     id: 'gambling-community-funding',
     name: 'Gambling community funding',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
+    funder: 'Nottingham City Council',
     fundingType: 'Grant',
     summary:
       'Nottingham City Council\'s Gambling Harms Prevention Community Grants Programme supports local voluntary, community and not-for-profit organisations to deliver projects that prevent and reduce gambling-related harm across Nottin…',
@@ -4443,9 +4443,9 @@ const FUNDS = [
     categories: [
       'Community',
     ],
-    scope: 'UK-wide',
+    scope: 'Regional / local',
     scopeDetail:
-      'Same reach as the other Support for Victims and Survivors of Child Sexual Abuse Fund programme in this list.',
+      'Area named on the page: Nottingham.',
     awardMin: 1000,
     awardMax: 20000,
     awardNote: '£1,000–£20,000 as published on the funder\'s page',
@@ -4479,7 +4479,7 @@ const FUNDS = [
   {
     id: 'national-lottery-heritage-grants-from-10-000-to',
     name: 'National Lottery Heritage Grants from £10,000 to £10million',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
+    funder: 'The National Lottery Heritage Fund',
     fundingType: 'Grant',
     summary:
       'If you’re a not-for-profit organisation, a private owner of a heritage asset, or a partnership and have a project that will run for no longer than five years that also considers Heritage Grant’s four investment principles, thes…',
@@ -4492,7 +4492,7 @@ const FUNDS = [
     ],
     scope: 'UK-wide',
     scopeDetail:
-      'Same reach as the other Support for Victims and Survivors of Child Sexual Abuse Fund programme in this list.',
+      'No geographic restriction is stated on the page.',
     awardMin: 10000,
     awardMax: 10000,
     awardNote: 'Up to £10,000 as published on the funder\'s page',
@@ -4528,7 +4528,7 @@ const FUNDS = [
   {
     id: 'the-paul-hamlyn-foundation-migration-fund',
     name: 'The Paul Hamlyn Foundation - Migration Fund',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
+    funder: 'Paul Hamlyn Foundation',
     fundingType: 'Grant',
     summary:
       'Funding of up to £60,000 per year (for three to four years) or up to £50,000 per year (for five years) is available to support not-for-profit organisations that are working towards dismantling hostile environments, tackling the…',
@@ -4540,7 +4540,7 @@ const FUNDS = [
     ],
     scope: 'UK-wide',
     scopeDetail:
-      'Same reach as the other Support for Victims and Survivors of Child Sexual Abuse Fund programme in this list.',
+      'No geographic restriction is stated on the page.',
     awardMin: 50000,
     awardMax: 60000,
     awardNote: '£50,000–£60,000 as published on the funder\'s page',
@@ -4567,6 +4567,946 @@ const FUNDS = [
       'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/paul-hamlyn-foundation-migration-fund',
     sourceUrl:
       'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/paul-hamlyn-foundation-migration-fund',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'help-the-homeless',
+    name: 'Help the Homeless',
+    funder: 'Help the Homeless',
+    fundingType: 'Grant',
+    summary:
+      'Grants of up to £5,000 are available to small charities working wholly or mostly with people experiencing homelessness.',
+    description:
+      'Grants of up to £5,000 are available to small charities working wholly or mostly with people experiencing homelessness. Funding is for capital projects only - running costs, salaries and computers/IT equipment are not eligible. The fund does not support general community work, foodbanks or projects where homelessness is not the main focus. Applications are for single-year grants, with at least two years required between receiving a decision/grant and making another application.',
+    categories: [
+      'Community',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 5000,
+    awardMax: 5000,
+    awardNote: 'Up to £5,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'yes', nonprofit: 'check' },
+    eligibility: [
+      'Funding is for capital projects only - running costs, salaries and computers/IT equipment are not eligible.',
+      'Who can apply? Registered charities in England, Wales, Northern Ireland or Scotland with an annual turnover of less than £500,000.',
+    ],
+    priorities: [
+      'Grants from Help the Homeless — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'The deadline for applications is Sunday 20 December 2026',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: '2026-12-20',
+    deadlineType: 'fixed',
+    dateNote: 'The funder\'s page shows 20 December 2026 as the closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/help-for-homeless',
+    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/help-for-homeless',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'the-true-colours-trust-small-grants',
+    name: 'The True Colours Trust small grants',
+    funder: 'The True Colours Trust',
+    fundingType: 'Grant',
+    summary:
+      'Charities across the UK with an annual income of less than £350,000 can now apply for grants of up to £10,000 through the True Colours Trust Small Grants Programme.',
+    description:
+      'The True Colours Trust small grants Charities across the UK with an annual income of less than £350,000 can now apply for grants of up to £10,000 through the True Colours Trust Small Grants Programme. The fund is designed to improve the lives of:',
+    categories: [
+      'Children & young people',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'The page describes UK-wide reach.',
+    awardMin: 10000,
+    awardMax: 10000,
+    awardNote: 'Up to £10,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'yes', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from The True Colours Trust — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'Read the funder\'s guidance, then apply through the route on their page.',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/true-colours-trust-small-grants',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/true-colours-trust-small-grants',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'stop-loan-sharks-poca-grants',
+    name: 'Stop Loan Sharks POCA Grants',
+    funder: 'Stop Loan Sharks',
+    fundingType: 'Grant',
+    summary:
+      'Local residents, charities, community and voluntary groups, schools and statutory organisations.',
+    description:
+      'Grants for community projects that raise awareness of the dangers of loan sharks and help prevent illegal money lending. The funding comes from money seized from convicted loan sharks under the Proceeds of Crime Act (POCA). Applications for 2026/27 funding are currently open.',
+    categories: [
+      'Community',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 5000,
+    awardMax: 5000,
+    awardNote: 'Up to £5,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'yes', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from Stop Loan Sharks — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'There is no stated deadline, applicants are advised to apply ASAP',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/stop-loan-sharks-poca-grants',
+    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/stop-loan-sharks-poca-grants',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'the-morrisons-foundation',
+    name: 'The Morrisons Foundation',
+    funder: 'The Morrisons Foundation',
+    fundingType: 'Grant',
+    summary:
+      'Grants of up to £10,000 are available for registered charities making a positive difference in local communities across England, Scotland, and Wales.',
+    description:
+      'The Morrisons Foundation - grant funding Grants of up to £10,000 are available for registered charities making a positive difference in local communities across England, Scotland, and Wales. The Morrisons Fund prioritises applications from small charities—those with an income of less than £1 million—but applications from larger charities are welcome.',
+    categories: [
+      'Poverty & disadvantage',
+      'Sport',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'More than one UK nation is named on the funder\'s page.',
+    awardMin: 10000,
+    awardMax: 10000,
+    awardNote: 'Up to £10,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from The Morrisons Foundation — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'Click here for more information, which includes the application form.',
+      'Click here for more information on the types of questions asked in the application form.',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/morrisons-foundation-grant-funding',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/morrisons-foundation-grant-funding',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'allen-lane-foundation',
+    name: 'Allen Lane Foundation',
+    funder: 'Allen Lane Foundation',
+    fundingType: 'Grant',
+    summary:
+      'The Allen Lane Foundation provides grants to small organisations working with people experiencing marginalisation, discrimination, or social exclusion. Funding supports projects and core costs that make a lasting difference by…',
+    description:
+      'The Allen Lane Foundation provides grants to small organisations working with people experiencing marginalisation, discrimination, or social exclusion. Funding supports projects and core costs that make a lasting difference by reducing isolation, stigma, and inequality. Funding can be awarded over one, two or three years Most grants awarded are between £5,000 and £6,000.',
+    categories: [
+      'Children & young people',
+      'Health & wellbeing',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'The page describes UK-wide reach.',
+    awardMin: 5000,
+    awardMax: 15000,
+    awardNote: '£5,000–£15,000 as published on the funder\'s page',
+    orgTypes: { cic: 'yes', charity: 'yes', nonprofit: 'yes' },
+    eligibility: [
+      'Registered charities or other charitable not-for-profit organisations, including some constituted voluntary groups and eligible CICs',
+    ],
+    priorities: [
+      'The Allen Lane Foundation provides grants to small organisations working with people experiencing marginalisation, discrimination, or social exclusion. Funding supports projects and core costs that make a lasting difference by reducing iso…',
+      'The Foundation particularly supports established organisations, as demand for funding is high.',
+    ],
+    applicationSteps: [
+      'Read the funder\'s guidance, then apply through the route on their page.',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/allen-lane-foundation',
+    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/allen-lane-foundation',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'the-yapp-charitable-trust-core-funding',
+    name: 'The Yapp Charitable Trust: Core funding',
+    funder: 'The Yapp Charitable Trust',
+    fundingType: 'Grant',
+    summary:
+      'This programme provides core funding to small registered charities in England and Wales to help sustain ongoing services that support disadvantaged and marginalised people.',
+    description:
+      'The Yapp Charitable Trust: Core funding This programme provides core funding to small registered charities in England and Wales to help sustain ongoing services that support disadvantaged and marginalised people. The fund focuses on essential running costs, helping established charities continue delivering frontline support to priority groups.',
+    categories: [
+      'Poverty & disadvantage',
+      'Children & young people',
+      'Health & wellbeing',
+      'Skills & employment',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'More than one UK nation is named on the funder\'s page.',
+    awardMin: 3000,
+    awardMax: 3000,
+    awardNote: 'Up to £3,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'yes', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from The Yapp Charitable Trust — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'Read the funder\'s guidance, then apply through the route on their page.',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/the-yapp-charitable-trust-core-funding',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/the-yapp-charitable-trust-core-funding',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'b-q-foundation',
+    name: 'B&Q Foundation',
+    funder: 'B&Q Foundation',
+    fundingType: 'Grant',
+    summary:
+      'The B&Q Foundation provides funding to UK charities helping people in need create safe, secure, and comfortable homes. The Foundation supports projects that improve living environments for people affected by homelessness, domes…',
+    description:
+      'The B&Q Foundation provides funding to UK charities helping people in need create safe, secure, and comfortable homes. The Foundation supports projects that improve living environments for people affected by homelessness, domestic abuse, disability, illness, or financial hardship. Funding is available through two programmes: the Home Improvement Fund and the Home-Starter Kits Fund. Projects must be completed within 12 months of receiving funding',
+    categories: [
+      'Poverty & disadvantage',
+      'Children & young people',
+      'Health & wellbeing',
+      'Environment',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 10000,
+    awardMax: 10000,
+    awardNote: 'Up to £10,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'yes', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'The B&Q Foundation provides funding to UK charities helping people in need create safe, secure, and comfortable homes. The Foundation supports projects that improve living environments for people affected by homelessness, domestic abuse, d…',
+      'The Foundation supports projects that directly improve homes and living spaces, helping people feel more settled, safe, and supported.',
+    ],
+    applicationSteps: [
+      'There is no stated deadline, applicants are advised to apply ASAP',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/b-and-q-foundation-grants',
+    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/b-and-q-foundation-grants',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'esmee-fairbairn-foundation-main-fund',
+    name: 'Esmée Fairbairn Foundation – Main fund',
+    funder: 'Esmée Fairbairn Foundation',
+    fundingType: 'Grant',
+    summary: 'The majority of organisations supported have an annual turnover of over £100,000.',
+    description:
+      'Esmée Fairbairn Foundation – Main fund The Main Fund provides grants for both core and project costs, including staff salaries and overheads. Most grants are awarded over 3–5 years',
+    categories: [
+      'Arts & culture',
+      'Social enterprise',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'The page describes UK-wide reach.',
+    awardMin: 30000,
+    awardMax: 30000,
+    awardNote: 'Up to £30,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'The Main Fund is structured around four funding themes:',
+    ],
+    applicationSteps: [
+      'Applications are accepted on a rolling basis, with no fixed deadlines unless otherwise specified.',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/esmee-fairbairn-foundation-main-fund',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/esmee-fairbairn-foundation-main-fund',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'wooden-spoon-pass-the-plate-appeal',
+    name: 'Wooden Spoon – Pass the Plate Appeal',
+    funder: 'Wooden Spoon',
+    fundingType: 'Grant',
+    summary:
+      'Wooden Spoon, the children’s charity of Rugby, offers funding for projects that improve the lives of disabled or disadvantaged children and young people (with a cognitive age under 25) across the UK and Ireland.',
+    description:
+      'Wooden Spoon, the children’s charity of Rugby, offers funding for projects that improve the lives of disabled or disadvantaged children and young people (with a cognitive age under 25) across the UK and Ireland. They have grants of at least £2,000 to fund both capital projects (like sensory rooms, playgrounds, accessible facilities and equipment) and revenue projects (such as inclusive sport, wellbeing activities or educational programmes). Projects must benefit groups rather than individuals and show clear, positive impact. There’s no set grant amount, and Wooden Spoon can fund up to 100% of costs, though matched funding is encouraged.',
+    categories: [
+      'Poverty & disadvantage',
+      'Children & young people',
+      'Health & wellbeing',
+      'Skills & employment',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'The page describes UK-wide reach.',
+    awardMin: 2000,
+    awardMax: 2000,
+    awardNote: 'Up to £2,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'yes', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from Wooden Spoon — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'Read the funder\'s guidance, then apply through the route on their page.',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Light',
+    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/wooden-spoons-charity',
+    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/wooden-spoons-charity',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'trusthouse-charitable-foundation-small-grants',
+    name: 'Trusthouse Charitable Foundation small grants',
+    funder: 'Trusthouse Charitable Foundation',
+    fundingType: 'Grant',
+    summary: 'Trusthouse Charitable Foundation small grants',
+    description:
+      'Trusthouse Charitable Foundation small grants This is a rolling programme and there are no deadlines The Trusthouse Charitable Foundation has small grants of between £2,000 and £10,000 to be used for core costs, salaries, running costs, and project costs. You can apply for a maximum of 50% of the total cost of the project. They do not fund capital projects.',
+    categories: [
+      'Arts & culture',
+      'Community',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 2000,
+    awardMax: 10000,
+    awardNote: '£2,000–£10,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'yes', nonprofit: 'check' },
+    eligibility: [
+      'Your organisation’s postcode falls within the following on the Indices of Multiple Deprivation:',
+      'if you are located in an urban area, you must be in the bottom 15% of the most deprived areas.',
+      'if you are located in a rural area, you must be in the bottom 50% of the most deprived areas.',
+    ],
+    priorities: [
+      'Grants from Trusthouse Charitable Foundation — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'This is a rolling programme and there are no deadlines',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/trusthouse-charitable-foundation-small-grants',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/trusthouse-charitable-foundation-small-grants',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'lionesses-here-to-play-funding',
+    name: 'Lionesses Here to Play funding',
+    funder: 'Football Foundation',
+    fundingType: 'Grant',
+    summary: 'There is no stated deadline, organisations are advised to apply ASAP',
+    description:
+      'Lionesses Here to Play funding The Football Foundation has grants of up to £25,000 to support making facilities more inclusive, safe and welcoming for women and girls - covering up to 75% of total project costs. Applicants will need to contribute the remaining 25% from other sources. The minimum grant available is £1,500, making this opportunity accessible to a wide range of groups and initiatives.',
+    categories: [
+      'Health & wellbeing',
+      'Sport',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 25000,
+    awardMax: 25000,
+    awardNote: 'Up to £25,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'check' },
+    eligibility: [
+      'Funding can only be used for a specific list of eligible items, which applicants are encouraged to review carefully before submitting their proposal. The full list of eligible costs:',
+    ],
+    priorities: [
+      'Whether supporting a new idea or expanding an existing project, this funding aims to help organisations make a real difference in their communities.',
+    ],
+    applicationSteps: [
+      'There is no stated deadline, organisations are advised to apply ASAP',
+      'Funding can only be used for a specific list of eligible items, which applicants are encouraged to review carefully before submitting their proposal. The full list of eligible costs:',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/lionesses-here-to-play-funding',
+    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/lionesses-here-to-play-funding',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'parkinson-s-uk-physical-activity-grants-programm',
+    name: 'Parkinson\'s UK Physical Activity Grants programme',
+    funder: 'Parkinson\'s UK',
+    fundingType: 'Grant',
+    summary:
+      'The Parkinson’s UK Physical Activity Grants Programme is offering grants of £500 to £3,000 to help organisations create new physical activity opportunities for people living with Parkinson’s.',
+    description:
+      'Parkinson\'s UK Physical Activity Grants programme There is no deadline - applications will be accepted until all funding has been used up The Parkinson’s UK Physical Activity Grants Programme is offering grants of £500 to £3,000 to help organisations create new physical activity opportunities for people living with Parkinson’s.',
+    categories: [
+      'Health & wellbeing',
+      'Arts & culture',
+      'Sport',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 500,
+    awardMax: 3000,
+    awardNote: '£500–£3,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from Parkinson\'s UK — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'There is no deadline - applications will be accepted until all funding has been used up',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/parkinsons-uk-physical-activity-grants-programme',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/parkinsons-uk-physical-activity-grants-programme',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'bernard-sunley-foundation',
+    name: 'Bernard Sunley Foundation',
+    funder: 'Bernard Sunley Foundation',
+    fundingType: 'Grant',
+    summary:
+      'The Bernard Sunley Foundation is a family grant-making foundation that supports registered charities and Charitable Incorporated Organisations (CIOs) in England and Wales working to raise the quality of life and provide greater…',
+    description:
+      'The Bernard Sunley Foundation is a family grant-making foundation that supports registered charities and Charitable Incorporated Organisations (CIOs) in England and Wales working to raise the quality of life and provide greater opportunities for the young, the elderly, the disabled and the disadvantaged. There is a particular focus on community, education, health and social welfare.',
+    categories: [
+      'Poverty & disadvantage',
+      'Health & wellbeing',
+      'Skills & employment',
+      'Community',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'More than one UK nation is named on the funder\'s page.',
+    awardMin: 5000,
+    awardMax: 20000,
+    awardNote: '£5,000–£20,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'yes', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'The Bernard Sunley Foundation is a family grant-making foundation that supports registered charities and Charitable Incorporated Organisations (CIOs) in England and Wales working to raise the quality of life and provide greater opportuniti…',
+    ],
+    applicationSteps: [
+      'There is no deadline; applications are accepted year round',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/bernard-sunley-foundation',
+    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/bernard-sunley-foundation',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'freemasons-charity-children-and-young-people-pro',
+    name: 'Freemasons’ Charity: Children and Young People programme',
+    funder: 'Freemasons’ Charity',
+    fundingType: 'Grant',
+    summary: 'Freemasons’ Charity: Children and Young People programme',
+    description:
+      'Freemasons’ Charity: Children and Young People programme The Masonic Charitable Foundation has opened its small and large grant programmes for charitable organisations working with early years (up to five years of age), children affected by domestic abuse, children with special educational needs and disabilities, and people with dementia and their carers. Large grants provide funding of between £10,000 and £60,000 per year for up to three years and is aimed at larger charities with an annual income of between £500,000 and £5 million. These grants are restricted for specific projects with defined goals and budgets, it may be spent on things like salaries, equipment, training, monitoring and administration.',
+    categories: [
+      'Children & young people',
+      'Health & wellbeing',
+      'Skills & employment',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 1000,
+    awardMax: 60000,
+    awardNote: '£1,000–£60,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from Freemasons’ Charity — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'Read the funder\'s guidance, then apply through the route on their page.',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/masonic-charity-children-and-young-people-programme',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/masonic-charity-children-and-young-people-programme',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'groundwork-social-investment-programmes',
+    name: 'Groundwork - Social Investment programmes',
+    funder: 'Groundwork',
+    fundingType: 'Grant',
+    summary:
+      'The Community Builders Fund provides loans of between £100k and £1.5m to UK charities and social enterprises based in England, Wales and Scotland who are improving people’s lives or the environment they live in.',
+    description:
+      'Groundwork - Social Investment programmes The Community Builders Fund provides loans of between £100k and £1.5m to UK charities and social enterprises based in England, Wales and Scotland who are improving people’s lives or the environment they live in. Not sure if this fund is for you? Want to talk about your eligibility or any questions you have about the application process? Contact the investment team at loans@sibgroup.org.uk.',
+    categories: [
+      'Environment',
+      'Social enterprise',
+      'Community',
+    ],
+    scope: 'England',
+    scopeDetail: 'Projects in England',
+    awardMin: 5000,
+    awardMax: 15000,
+    awardNote: '£5,000–£15,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'yes', nonprofit: 'yes' },
+    eligibility: [
+      'Not sure if this fund is for you? Want to talk about your eligibility or any questions you have about the application process? Contact the investment team at loans@sibgroup.org.uk.',
+      'Legally constituted and a registered charity or social enterprise.',
+      'Primarily constituted for social benefit, improving people’s lives or the environments they live in',
+      'The Energy Resilience Fund (ERF) provides a blended funding package of loan (60%) and grant (40%) to bolster the energy resilience of eligible charities and social enterprises in England.',
+    ],
+    priorities: [
+      'Grants from Groundwork — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'There is no set deadline for the following funds, applicants are advised to apply as soon as possible',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/groundworks-social-investment-programmes',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/groundworks-social-investment-programmes',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'the-vinehill-trust-funding-for-music-heritage-an',
+    name: 'The Vinehill Trust funding for music, heritage and health',
+    funder: 'Vinehill Trust',
+    fundingType: 'Grant',
+    summary:
+      'The Vinehill Trust makes grants to charitable, educational, and ecclesiastical organisations across the United Kingdom in music, heritage, and health.',
+    description:
+      'The Vinehill Trust funding for music, heritage and health The Vinehill Trust makes grants to charitable, educational, and ecclesiastical organisations across the United Kingdom in music, heritage, and health. One-off grants of between £10,000 and £100,000 are available per year for up to three years. Grant size will be assessed relative to the applicants\' overall turnover and the Trust\'s available resources. Funding must go towards specific initiatives and projects.',
+    categories: [
+      'Children & young people',
+      'Health & wellbeing',
+      'Skills & employment',
+      'Environment',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 10000,
+    awardMax: 100000,
+    awardNote: '£10,000–£100,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from Vinehill Trust — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'Read the funder\'s guidance, then apply through the route on their page.',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/vinehill-trust-funding',
+    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/vinehill-trust-funding',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'football-foundation-goalposts-fund',
+    name: 'Football Foundation: Goalposts fund',
+    funder: 'Football Foundation',
+    fundingType: 'Grant',
+    summary:
+      'A not-for-profit football club or voluntary group (if you’re a football club, only the chair, secretary, or treasurer of that club can submit an application form).',
+    description:
+      'Football Foundation: Goalposts fund The Football Foundation has grants of up to £25,000 available for the purchase of new goal posts. The fund cannot be used to purchase individual goal posts, goal posts that have already been purchased, or goalposts that are for the sole use of educational establishments.',
+    categories: [
+      'Skills & employment',
+      'Sport',
+      'Social enterprise',
+      'Community',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 25000,
+    awardMax: 25000,
+    awardNote: 'Up to £25,000 as published on the funder\'s page',
+    orgTypes: { cic: 'yes', charity: 'yes', nonprofit: 'yes' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from Football Foundation — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'There is no deadline for applications',
+      'A not-for-profit football club or voluntary group (if you’re a football club, only the chair, secretary, or treasurer of that club can submit an application form).',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/football-foundation-goalposts-fund',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/football-foundation-goalposts-fund',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'children-in-need-core-costs-funding',
+    name: 'Children in Need: Core costs funding',
+    funder: 'Children in Need',
+    fundingType: 'Grant',
+    summary: 'There is no application deadline, organisations can apply at any time',
+    description:
+      'Children in Need: Core costs funding Charities and not-for-profit organisations can now apply for the Children in Need Core Costs Funding Stream, which supports day-to-day operational expenses such as management, HR, office expenses, accountancy, communications, and governance. Eligible organisations can receive up to £120,000 over three years (£40,000 annually). Quicker decisions are available for grants of £15,000 or less per year. Click here to read more and apply (please note, there are separate forms for grants under £15,000 per year and grants over £15,000 per year)',
+    categories: [
+      'Children & young people',
+      'Arts & culture',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 15000,
+    awardMax: 120000,
+    awardNote: '£15,000–£120,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'yes', nonprofit: 'yes' },
+    eligibility: [
+      'Charities and not-for-profit organisations can now apply for the Children in Need Core Costs Funding Stream, which supports day-to-day operational expenses such as management, HR, office expenses, accountancy, communications, and governanc…',
+    ],
+    priorities: [
+      'Charities and not-for-profit organisations can now apply for the Children in Need Core Costs Funding Stream, which supports day-to-day operational expenses such as management, HR, office expenses, accountancy, communications, and governanc…',
+    ],
+    applicationSteps: [
+      'There is no application deadline, organisations can apply at any time',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/children-in-need-core-cost-funding',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/children-in-need-core-cost-funding',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'the-albert-hunt-trust',
+    name: 'The Albert Hunt Trust',
+    funder: 'Albert Hunt Trust',
+    fundingType: 'Grant',
+    summary:
+      'The Albert Hunt Trust provides core funding to registered charities that are working in the health and welfare sector, specifically:',
+    description:
+      'There is no deadline. however, the trust does want to use up all of its available funding before January 2029 The Albert Hunt Trust provides core funding to registered charities that are working in the health and welfare sector, specifically: Hospice care—grants to support the running costs of hospices are typically in the range of £10,000 to £30,000.',
+    categories: [
+      'Health & wellbeing',
+      'Community',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 10000,
+    awardMax: 30000,
+    awardNote: '£10,000–£30,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from Albert Hunt Trust — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'There is no deadline. however, the trust does want to use up all of its available funding before January 2029',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/albert-hunt-trust',
+    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/albert-hunt-trust',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'climate-action-fund-food-systems',
+    name: 'Climate Action Fund - Food Systems',
+    funder: 'National Lottery Community Fund',
+    fundingType: 'Grant',
+    summary: 'community organisations grow and produce food – using agroecological methods',
+    description:
+      'Climate Action Fund - Food Systems The National Lottery Community Fund has minimum funding of £2.5 million over three years to support initiatives that strengthen food systems and work to reduce insecurity in communities.',
+    categories: [
+      'Poverty & disadvantage',
+      'Health & wellbeing',
+      'Environment',
+      'Community',
+    ],
+    scope: 'UK-wide',
+    scopeDetail: 'No geographic restriction is stated on the page.',
+    awardMin: 2500000,
+    awardMax: 2500000,
+    awardNote: 'Up to £2,500,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'check' },
+    eligibility: [
+      'The funder\'s page lists who can apply — read it before you start.',
+    ],
+    priorities: [
+      'Grants from National Lottery Community Fund — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'There is no stated deadline, people are advised to apply ASAP',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/climate-action-fund-food-systems',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/climate-action-fund-food-systems',
     origin: 'auto',
     discovered: '2026-12-16',
     discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',

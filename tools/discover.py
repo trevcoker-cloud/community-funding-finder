@@ -35,7 +35,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -58,6 +58,7 @@ LEDGER_DAYS = 120
 RETRY_DAYS = {"rejected": 60, "queued": 7}
 MAX_NEW_PER_RUN = 8
 MAX_CANDIDATES = 60
+MAX_LISTING_PAGES = 8  # numbered pages read from a news-style listing per run
 MIN_TEXT = 600
 BACKUPS_KEPT = 5
 
@@ -79,6 +80,7 @@ DIRECTORY_SEEDS = [
 # There the article heading and slug name the fund, so links are accepted even
 # though their URLs live under /news/ and carry no grant word.
 NEWS_LISTINGS = [("nottinghamcvs.co.uk", "/news-and-events/")]
+
 
 # Hosts that never host a funder's own programme page.
 HOST_SKIP = {
@@ -157,9 +159,9 @@ BAD_PATH = re.compile(
 BAD_EXT = re.compile(r"\.(pdf|docx?|xlsx?|pptx?|zip|rar|jpe?g|png|gif|svg|mp4|mp3|ics|csv)$", re.I)
 BAD_QUERY = re.compile(r"(^|&)(page|p|s|q|search|sort|order|filter|offset|start)=", re.I)
 ORG_CUE = re.compile(
-    r"\b(charit(?:y|ies|able)|organis|organization|community group|not[- ]for[- ]profit|"
+    r"\b(charit(?:y|ies|able)|organis(?:ation|ations)?|community group|not[- ]for[- ]profit|"
     r"non[- ]profit|social enterprise|CIC|CICs|constituted|voluntary sector|third sector|"
-    r"trustees?|community interest compan)\b",
+    r"trustees?|community interest compan(?:y|ies))\b",
     re.I,
 )
 DEADLINE_CUE = re.compile(
@@ -210,8 +212,8 @@ ELIG_CUE = re.compile(
 )
 INDIVIDUAL_CUE = re.compile(
     r"(individuals? (?:only|and families)|personal grants|grants to individuals|"
-    r"applications? from individuals|for individuals|students?\b|scholarships?|"
-    r"undergraduates?|pupils?|families in need)",
+    r"applications? from individuals|for individuals|open to any\b|aimed at individuals\b|"
+    r"students?\b|scholarships?|undergraduates?|pupils?|families in need)",
     re.I,
 )
 NAV_LINE = re.compile(
@@ -245,9 +247,42 @@ DECISION_CUE = re.compile(r"(decision|outcome|hear|notified|notification|let you
 FUNDER_SENTENCE = re.compile(
     r"(?:^|[.;]\s|\n)\s*(?:The\s+)?"
     r"((?:[A-Z][\w&'’.\-]*|\b(?:of|the|and|for|&)\b)"
-    r"(?:[ \t]+(?:[A-Z][\w&'’.\-]*|\b(?:of|the|and|for|&)\b)){0,5})\s+"
-    r"(?:supports|provides|offers|funds|awards|gives|has funding of|makes grants)",
+    r"(?:[ \t]+(?:[A-Z][\w&'’.\-]*|\b(?:of|the|and|for|&)\b)){0,8})\s+"
+    r"(?:supports|provides|offers|funds|awards|gives|makes grants|"
+    r"has (?:minimum )?(?:funding|(?:small |large )?grants?) of)",
 )
+FUNDER_POSSESSIVE = re.compile(
+    r"(?:^|\n|[.;:]\s+)[ \t]*(?:The[ \t]+)?"
+    r"((?:[A-Z][\w&'’.\-]*)(?:[ \t]+(?:of|the|and|for|&|[A-Z][\w&'’.\-]*)){0,5})['’]s[ \t]+\w"
+)
+GENERIC_NAME_WORDS = {
+    "the", "a", "an", "small", "large", "grant", "grants", "fund", "funding",
+    "community", "general", "core", "main", "open", "seed", "programme", "scheme",
+    "for", "and", "of", "in", "to",
+}
+GENERIC_FUNDER = re.compile(
+    r"^(?:the\s+)?(?:foundation|trust|fund|charity|society|council|company|office|"
+    r"organisation|organization|programme|program|scheme|panel|board|group|team|"
+    r"government|department|authority|partnership|network|association|funder)$",
+    re.I,
+)
+FUNDER_QUESTION = re.compile(r"^(?:what|who|how|when|where|why|which|it|there|here|this|that|they|we|you)\b", re.I)
+FUNDER_NAME_TAIL = re.compile(
+    r"\s+(?:small grants?(?: programme)?|community grants?(?: programme)?|"
+    r"grants? funding|grant funding|"
+    r"funding for\b.*|grants? for\b.*|core funding|funding)$",
+    re.I,
+)
+FUNDER_ORG_END = re.compile(
+    r"\b(?:trust|foundation|society|council|charity|association|institute|college|"
+    r"university|federation|network|partnership|forum|agency|board|office|authority|"
+    r"committee|company|group|england|scotland|wales|ni|uk|business|ltd|limited)$",
+    re.I,
+)
+FUNDER_PROGRAMME_END = re.compile(
+    r"\b(?:fund|programme|program|scheme|initiative|appeal)$", re.I
+)
+FUNDER_JUNK_SITE = {"my site", "home", "welcome", "untitled", "website", "index", "homepage"}
 CHARITY_NO_RE = re.compile(r"(?:registered )?charity (?:number|no\.?|reg(?:istration)?\.?)\s*:?\s*(\d{6,8})", re.I)
 
 CATEGORY_WORDS = [
@@ -333,6 +368,21 @@ def similar_to_known(index: dict, host: str, name: str) -> str:
             # so a long shared opening is the same programme on another site.
             if len(slug) >= 15 and (known_slug.startswith(slug) or slug.startswith(known_slug)):
                 return known_name
+            # "Sport England Movement Fund" is the existing "The Movement Fund":
+            # a fund named with its funder in front is still the same programme.
+            known_short = known_slug[4:] if known_slug.startswith("the-") else known_slug
+            words = [word for word in known_short.split("-") if word]
+            if (
+                len(words) >= 2
+                and len(known_short) >= 5
+                and any(word not in GENERIC_NAME_WORDS for word in words)
+                and (
+                    slug == known_short
+                    or slug.endswith("-" + known_short)
+                    or slug.startswith(known_short + "-")
+                )
+            ):
+                return known_name
             continue
         if not known_slug or not slug:
             continue
@@ -413,6 +463,16 @@ def slug_is_name(segment: str) -> bool:
     return len("".join(distinctive)) >= 5
 
 
+def is_news_listing(url: str) -> bool:
+    parts = urlsplit(url)
+    host = registrable(parts.netloc)
+    return any(host == site and parts.path.startswith(prefix) for site, prefix in NEWS_LISTINGS)
+
+
+def is_news_host(host: str) -> bool:
+    return any(host == site for site, _ in NEWS_LISTINGS)
+
+
 def programme_link(raw_url: str, label: str, base: str) -> str:
     """Return a normalised programme URL, or '' when the link is not one."""
     if not raw_url or raw_url.startswith(("mailto:", "tel:", "javascript:", "#")):
@@ -428,9 +488,7 @@ def programme_link(raw_url: str, label: str, base: str) -> str:
     if not host or host in HOST_SKIP or any(host.endswith("." + skip) for skip in HOST_SKIP):
         return ""
     seed_host = registrable(urlsplit(base).netloc)
-    article = host == seed_host and any(
-        host == site and parts.path.startswith(prefix) for site, prefix in NEWS_LISTINGS
-    )
+    article = host == seed_host and is_news_listing(absolute)
     if BAD_EXT.search(parts.path) or parts.path in ("", "/"):
         return ""
     if not article and (BAD_QUERY.search(parts.query) or BAD_PATH.search(parts.path)):
@@ -459,6 +517,54 @@ def seed_pages(funds: list[dict]) -> list[dict]:
         seen.add(key)
         seeds.append({"url": url, "fund": fund})
     return seeds
+
+
+def news_page_url(url: str) -> str:
+    """Next numbered page of a news-style listing URL, or '' when it has none."""
+    if not is_news_listing(url):
+        return ""
+    parts = urlsplit(url)
+    query = parse_qsl(parts.query, keep_blank_values=True)
+    for index, (key, value) in enumerate(query):
+        if key == "page":
+            try:
+                number = int(value)
+            except ValueError:
+                return ""
+            query[index] = ("page", str(number + 1))
+            return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), ""))
+    return ""
+
+
+def expand_news_listing(seed: dict, pages: dict[str, dict], timeout: float) -> list[dict]:
+    """Read the older numbered pages of a news-style listing seed.
+
+    Older items sit on ``page=1``, ``page=2`` and so on, so only the first page
+    would ever be seen. Each extra page is stored in ``pages`` and returned as a
+    seed record; reading stops at the first page that adds no new programme link.
+    """
+    first = pages.get(seed["url"])
+    if not first or not first["ok"]:
+        return []
+    seen = {programme_link(href, label, first["final_url"]) for href, label in first["links"]}
+    seen.discard("")
+    extra: list[dict] = []
+    url = seed["url"]
+    for _ in range(MAX_LISTING_PAGES - 1):
+        url = news_page_url(url)
+        if not url or url in pages:
+            break
+        page = fetch(url, timeout)
+        pages[url] = page
+        if not page["ok"]:
+            break
+        found = {programme_link(href, label, page["final_url"]) for href, label in page["links"]}
+        found.discard("")
+        if not found - seen:
+            break
+        seen |= found
+        extra.append({"url": url, "fund": None, "seed": seed["url"]})
+    return extra
 
 
 def still_decided(record: dict, today: date) -> bool:
@@ -506,7 +612,7 @@ def collect_candidates(seeds: list[dict], pages: dict[str, dict], index: dict,
             candidate = {
                 "url": url,
                 "label": clean_title(label)[:120],
-                "seed": seed["url"],
+                "seed": seed.get("seed") or seed["url"],
                 "seed_host": seed_host,
                 "seed_fund": (seed["fund"] or {}).get("id", ""),
                 "funder": (seed["fund"] or {}).get("funder", "") if same_site else "",
@@ -656,14 +762,123 @@ def clean_name(page: dict, candidate: dict) -> str:
     if not re.match(r"(?:for|from|to|of|in|on|and|with)\b", trimmed, re.I):
         name = trimmed  # "Funding for local charities from …" keeps its opening word
     name = re.sub(r"\s+(?:grant funding|grant application|funding programme|funding application|application form)$", "", name, flags=re.I)
-    return name[:110].strip()
+    return name[:110].strip(" -–—|:")
 
 
-def guess_funder(page: dict, candidate: dict, host: str, sibling: dict | None = None) -> str:
+def name_key(value: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", value.lower().replace("’", "'").replace("\u2019", "'"))
+
+
+def funder_from_name(name: str) -> str:
+    """A funder named inside the fund's own title, when the page text is quiet."""
+    parts = re.split(r"\s*[:–—]\s*|\s+-\s+", name, maxsplit=1)
+    head = parts[0].strip() if len(parts) == 2 else ""
+    if (
+        3 <= len(head) <= 60
+        and not GENERIC_FUNDER.match(head)
+        and not FUNDER_PROGRAMME_END.search(head)
+    ):
+        return head
+    match = re.search(
+        r"\bfrom\s+((?:[A-Z][\w&'’.-]*)(?:\s+(?:of|the|for|and|&|[A-Z][\w&'’.-]*)){0,5})\s*$",
+        name,
+    )
+    if match and not GENERIC_FUNDER.match(match.group(1)):
+        return match.group(1).strip()
+    return ""
+
+
+def funder_from_target(page: dict, host: str, timeout: float) -> str:
+    """Organisation named on the funder's own page that a news article links to."""
+    for href, _label in page["links"]:
+        if not href.startswith(("http://", "https://")):
+            continue
+        target_host = registrable(urlsplit(href).netloc)
+        if not target_host or target_host == host or target_host in HOST_SKIP:
+            continue
+        target = fetch(href, timeout)
+        if not target["ok"]:
+            continue
+        site = clean_title(target["site_name"].split("|")[0])
+        if (
+            3 <= len(site) <= 70
+            and site.lower() not in FUNDER_JUNK_SITE
+            and not GRANT_WORDS.fullmatch(site)
+            and not GENERIC_FUNDER.match(site)
+        ):
+            return site
+        title = target["title"]
+        for separator in (" | ", " – ", " — ", " - "):
+            if separator in title:
+                tail = clean_title(title.split(separator)[-1])
+                if (
+                    3 <= len(tail) <= 60
+                    and " " in tail
+                    and "." not in tail
+                    and tail.lower() not in FUNDER_JUNK_SITE
+                    and not GENERIC_FUNDER.match(tail)
+                ):
+                    return tail
+    return ""
+
+
+def funder_from_news(page: dict, host: str, timeout: float = 20.0) -> str:
+    """Find the organisation that runs a fund described in a news-style write-up.
+
+    The news host is not the funder, so the name comes from the write-up itself
+    ("The Home Office's … Fund"), a sentence whose subject runs the fund, the
+    fund's own title, or the funder's page that the write-up links to.
+    """
+    name = clean_name(page, {"label": page["h1"] or page["title"]})
+    text = page["text"]
+    lookup = name_key(name)
+    for match in FUNDER_POSSESSIVE.finditer(text):
+        guess = clean_title(match.group(1))
+        if GENERIC_FUNDER.match(guess) or FUNDER_QUESTION.match(guess):
+            continue
+        if name_key(guess + "'s") in lookup:
+            continue  # the possessive belongs to the fund's own name
+        if 3 <= len(guess) <= 70 and guess.lower() not in ("the", "a", "an"):
+            return guess
+    guess = funder_from_name(name)
+    if guess:
+        return guess
+    for named in FUNDER_SENTENCE.finditer(text):
+        guess = clean_title(named.group(1))
+        head = re.split(r"['’]s\s", guess, maxsplit=1)[0].strip()
+        if head != guess:
+            if name_key(head + "'s") in lookup:
+                continue  # the possessive belongs to the fund's own name ("Children’s Society")
+            if not GENERIC_FUNDER.match(head):
+                guess = head
+        if not (3 <= len(guess) <= 70) or GENERIC_FUNDER.match(guess) or FUNDER_QUESTION.match(guess):
+            continue
+        if guess.lower() in ("the", "a", "an"):
+            continue
+        if (
+            name_key(guess) in lookup
+            and lookup.endswith(name_key(guess))
+            and not FUNDER_ORG_END.search(guess)
+        ):
+            continue  # it is a programme at the end of the fund's own name ("UK Fund")
+        return guess
+    trimmed = FUNDER_NAME_TAIL.sub("", name).strip(" -–—:")
+    if trimmed != name and 3 <= len(trimmed) <= 70 and not GENERIC_FUNDER.match(trimmed):
+        return trimmed
+    guess = funder_from_target(page, host, timeout)
+    if guess:
+        return guess
+    return name[:80]
+
+
+def guess_funder(page: dict, candidate: dict, host: str, sibling: dict | None = None,
+                 timeout: float = 20.0) -> str:
     if candidate.get("funder"):
         return candidate["funder"]
     if sibling and sibling.get("funder"):
         return sibling["funder"]
+    if is_news_host(host):
+        return funder_from_news(page, host, timeout)
     site_name = clean_title(page["site_name"].split("|")[0])
     if site_name and not GRANT_WORDS.fullmatch(site_name):
         return site_name[:80]
@@ -735,14 +950,19 @@ def decision_time(text: str) -> str:
     return "Not published"
 
 
-def build_entry(page: dict, candidate: dict, index: dict, today: date) -> tuple[dict | None, str, dict]:
+def build_entry(page: dict, candidate: dict, index: dict, today: date,
+                timeout: float = 20.0) -> tuple[dict | None, str, dict]:
     """Turn a fetched candidate page into a fund entry. Returns (entry, reason, evidence)."""
     text = page["text"]
     host = registrable(urlsplit(page["final_url"]).netloc)
-    siblings = [item for item in index["hosts"].get(host, []) if item.get("scope")]
+    # A news host carries many unrelated funds, so another entry on the same host
+    # is not a sibling programme of the same funder.
+    siblings = [] if is_news_host(host) else [
+        item for item in index["hosts"].get(host, []) if item.get("scope")
+    ]
     sibling = siblings[0] if siblings else None
     name = clean_name(page, candidate)
-    funder = guess_funder(page, candidate, host, sibling)
+    funder = guess_funder(page, candidate, host, sibling, timeout)
     evidence = {
         "dates": [], "money": [], "lines": [],
         "fetched": page["final_url"], "title": page["title"],
@@ -1096,6 +1316,10 @@ def main() -> int:
             if not page["ok"]:
                 seed_failures.append(f"{seed['url']} — {page['error']}")
 
+    # News-style listings keep older items on numbered pages: read them too.
+    for seed in list(seeds):
+        seeds.extend(expand_news_listing(seed, pages, args.timeout))
+
     candidates = collect_candidates(seeds, pages, index, ledger["candidates"], today)
     total_candidates = len(candidates)
     candidates = spread_candidates(candidates, args.max_candidates)
@@ -1130,7 +1354,7 @@ def main() -> int:
                 "last_checked": now.isoformat(timespec="seconds"),
             }
             continue
-        entry, reason, evidence = build_entry(page, candidate, index, today)
+        entry, reason, evidence = build_entry(page, candidate, index, today, args.timeout)
         stamp = ledger["candidates"].get(url, {}).get("first_seen") or now.isoformat(timespec="seconds")
         if entry:
             entries.append({**entry, "_reason": reason, "_evidence": evidence})
