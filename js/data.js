@@ -4216,7 +4216,7 @@ const FUNDS = [
       'The funder\'s page lists who can apply — read it before you start.',
     ],
     priorities: [
-      'Grants from Support for Victims and Survivors of Child Sexual Abuse Fund — see the funder\'s page for themes.',
+      'Grants from The Pink Ribbon Foundation — see the funder\'s page for themes.',
     ],
     applicationSteps: [
       'The deadline for applications is Friday 28 May 2027',
@@ -4358,7 +4358,7 @@ const FUNDS = [
       'The funder\'s page lists who can apply — read it before you start.',
     ],
     priorities: [
-      'Grants from Support for Victims and Survivors of Child Sexual Abuse Fund — see the funder\'s page for themes.',
+      'Grants from Thomas Wall Trust — see the funder\'s page for themes.',
     ],
     applicationSteps: [
       'The deadline for applications is Friday 22 January 2027,5pm',
@@ -4501,7 +4501,7 @@ const FUNDS = [
       'Reduced the length and complexity of their application guidance and the number of questions you must answer.',
     ],
     priorities: [
-      'Grants from Support for Victims and Survivors of Child Sexual Abuse Fund — see the funder\'s page for themes.',
+      'Grants from The National Lottery Heritage Fund — see the funder\'s page for themes.',
     ],
     applicationSteps: [
       'You can get advice on your project before you apply by submitting an optional Project Enquiry.',
@@ -4519,54 +4519,6 @@ const FUNDS = [
       'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/national-lottery-heritage-grants-10k-to-10million',
     sourceUrl:
       'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/national-lottery-heritage-grants-10k-to-10million',
-    origin: 'auto',
-    discovered: '2026-12-16',
-    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
-    verified: '2026-12-16',
-    confidence: 'check',
-  },
-  {
-    id: 'the-paul-hamlyn-foundation-migration-fund',
-    name: 'The Paul Hamlyn Foundation - Migration Fund',
-    funder: 'Paul Hamlyn Foundation',
-    fundingType: 'Grant',
-    summary:
-      'Funding of up to £60,000 per year (for three to four years) or up to £50,000 per year (for five years) is available to support not-for-profit organisations that are working towards dismantling hostile environments, tackling the…',
-    description:
-      'The Paul Hamlyn Foundation - Migration Fund Funding of up to £60,000 per year (for three to four years) or up to £50,000 per year (for five years) is available to support not-for-profit organisations that are working towards dismantling hostile environments, tackling the root causes of injustice and fostering solidarity between communities. The funding can be used to cover:',
-    categories: [
-      'Environment',
-      'Heritage',
-    ],
-    scope: 'UK-wide',
-    scopeDetail:
-      'No geographic restriction is stated on the page.',
-    awardMin: 50000,
-    awardMax: 60000,
-    awardNote: '£50,000–£60,000 as published on the funder\'s page',
-    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'yes' },
-    eligibility: [
-      'The funder\'s page lists who can apply — read it before you start.',
-    ],
-    priorities: [
-      'Grants from Support for Victims and Survivors of Child Sexual Abuse Fund — see the funder\'s page for themes.',
-    ],
-    applicationSteps: [
-      'There is no deadline, applications are accepted on a rolling basis',
-    ],
-    tips: [
-      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
-    ],
-    opens: null,
-    closes: null,
-    deadlineType: 'rolling',
-    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
-    decisionTime: 'Not published',
-    effort: 'Medium',
-    applyUrl:
-      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/paul-hamlyn-foundation-migration-fund',
-    sourceUrl:
-      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/paul-hamlyn-foundation-migration-fund',
     origin: 'auto',
     discovered: '2026-12-16',
     discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
@@ -4654,9 +4606,10 @@ const FUNDS = [
     dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
     decisionTime: 'Not published',
     effort: 'Medium',
-    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/true-colours-trust-small-grants',
+    applyUrl: 'https://truecolourstrust.org.uk/uk-small-grants',
     sourceUrl:
       'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/true-colours-trust-small-grants',
+    charityNo: '1089893',
     origin: 'auto',
     discovered: '2026-12-16',
     discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
@@ -5510,60 +5463,6 @@ const FUNDS = [
     origin: 'auto',
     discovered: '2026-12-16',
     discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
-    verified: '2026-12-16',
-    confidence: 'check',
-  },
-  {
-    id: 'uk-small-grants',
-    name: 'UK Small Grants',
-    funder: 'UK small grants',
-    fundingType: 'Grant',
-    summary:
-      'Our UK grants support local organisations and projects that work withmdisabled children and young people, children and young people with life-limiting conditions, and their families.',
-    description:
-      'Thank you for your interest in our UK Small Grants programme. This programme is designed to support excellent local organisations and projects that work with: It provides grants of up to £10,000, although many grants are smaller than this.',
-    categories: [
-      'Children & young people',
-      'Arts & culture',
-      'Sport',
-    ],
-    scope: 'UK-wide',
-    scopeDetail: 'No geographic restriction is stated on the page.',
-    awardMin: 10000,
-    awardMax: 10000,
-    awardNote: 'Up to £10,000 as published on the funder\'s page',
-    orgTypes: { cic: 'yes', charity: 'yes', nonprofit: 'check' },
-    eligibility: [
-      'The programme is open to applications at any time. We aim to respond to your application with a final decision within twelve weeks. During peak times, this can take longer but we will keep you informed of timelines.',
-      'The programme is open to applications at any time. We aim to respond to your application with a final decision within six weeks.',
-      'What sort of organisation do we fund?',
-      '• We fund UK registered charitable organisations and CICs delivering projects in the UK.',
-    ],
-    priorities: [
-      '• Respite which supports the whole family.',
-      'What sort of organisation do we fund?',
-      '• We fund UK registered charitable organisations and CICs delivering projects in the UK.',
-      '• We fund organisations whose annual income is less than £350,000.',
-    ],
-    applicationSteps: [
-      'If you have any further questions or experience any technical problems with submitting your form, please email us at info@truecolourstrust.org.uk. We can also provide a Microsoft Word form for anyone who may need one.',
-    ],
-    tips: [
-      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
-    ],
-    opens: null,
-    closes: null,
-    deadlineType: 'rolling',
-    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
-    decisionTime: 'Not published',
-    effort: 'Medium',
-    applyUrl: 'https://truecolourstrust.org.uk/uk-small-grants',
-    sourceUrl: 'https://truecolourstrust.org.uk/uk-small-grants',
-    charityNo: '1089893',
-    origin: 'auto',
-    discovered: '2026-12-16',
-    discoveredVia:
-      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/true-colours-trust-small-grants',
     verified: '2026-12-16',
     confidence: 'check',
   },

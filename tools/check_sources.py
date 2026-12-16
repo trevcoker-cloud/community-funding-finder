@@ -154,6 +154,9 @@ def load_funds() -> tuple[str, list[dict]]:
             )
             if match:
                 fund[field] = unescape_js(match.group(1))
+        match = re.search(r"\n    awardMax:\s*(\d+)", body)
+        if match:
+            fund["awardMax"] = int(match.group(1))
         if fund.get("id") and fund.get("sourceUrl"):
             funds.append(fund)
     return verified, funds

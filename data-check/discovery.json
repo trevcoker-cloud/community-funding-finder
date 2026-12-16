@@ -1404,13 +1404,13 @@
     },
     "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/paul-hamlyn-foundation-migration-fund": {
       "status": "added",
-      "id": "the-paul-hamlyn-foundation-migration-fund",
-      "name": "The Paul Hamlyn Foundation - Migration Fund",
+      "id": "paul-hamlyn-migration",
+      "name": "Paul Hamlyn Foundation \u2014 Migration Fund",
       "funder": "Paul Hamlyn Foundation",
       "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0",
-      "reason": "open programme on nottinghamcvs.co.uk, rolling, \u00a350,000\u2013\u00a360,000 as published on the funder's page",
+      "reason": "duplicate of the existing entry \u201cPaul Hamlyn Foundation \u2014 Migration Fund\u201d",
       "first_seen": "2026-12-16T02:23:26+00:00",
-      "last_checked": "2026-12-16T02:23:26+00:00"
+      "last_checked": "2026-12-16T19:12:34+00:00"
     },
     "https://nottinghamcvs.co.uk/news-and-events/news-articles/paul-hamlyn-foundation-arts-based-learning": {
       "status": "rejected",
@@ -1830,11 +1830,11 @@
     },
     "https://truecolourstrust.org.uk/uk-small-grants": {
       "status": "added",
-      "id": "uk-small-grants",
-      "name": "UK Small Grants",
-      "funder": "UK small grants",
+      "id": "the-true-colours-trust-small-grants",
+      "name": "The True Colours Trust small grants",
+      "funder": "The True Colours Trust",
       "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/true-colours-trust-small-grants",
-      "reason": "open programme on truecolourstrust.org.uk, rolling, up to \u00a310,000 as published on the funder's page",
+      "reason": "duplicate of the existing entry \u201cThe True Colours Trust small grants\u201d (same funder and award)",
       "first_seen": "2026-12-16T19:12:34+00:00",
       "last_checked": "2026-12-16T19:12:34+00:00"
     },

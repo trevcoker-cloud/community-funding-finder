@@ -344,7 +344,7 @@ def slugify(value: str, limit: int = 48) -> str:
 
 
 def dataset_index(funds: list[dict]) -> dict:
-    index = {"urls": set(), "hosts": {}, "ids": set(), "names": []}
+    index = {"urls": set(), "hosts": {}, "ids": set(), "names": [], "funders": []}
     for fund in funds:
         for key in ("sourceUrl", "applyUrl"):
             if fund.get(key):
@@ -354,6 +354,14 @@ def dataset_index(funds: list[dict]) -> dict:
             index["hosts"].setdefault(host, []).append(fund)
         index["ids"].add(fund["id"])
         index["names"].append((host, slugify(fund.get("name", "")), fund.get("name", "")))
+        funder = (fund.get("funder") or "").strip().lower()
+        if funder.startswith("the "):
+            funder = funder[4:]
+        if funder:
+            index["funders"].append((
+                funder, fund.get("awardMax") or 0, fund.get("deadlineType") or "",
+                fund.get("name", ""),
+            ))
     return index
 
 
@@ -366,7 +374,10 @@ def similar_to_known(index: dict, host: str, name: str) -> str:
         if known_host and host and known_host != host:
             # An aggregator lists a funder's programme under the funder's own name,
             # so a long shared opening is the same programme on another site.
-            if len(slug) >= 15 and (known_slug.startswith(slug) or slug.startswith(known_slug)):
+            slug_plain = slug[4:] if slug.startswith("the-") else slug
+            if len(slug_plain) >= 15 and (
+                known_slug.startswith(slug_plain) or slug_plain.startswith(known_slug)
+            ):
                 return known_name
             # "Sport England Movement Fund" is the existing "The Movement Fund":
             # a fund named with its funder in front is still the same programme.
@@ -890,8 +901,17 @@ def guess_funder(page: dict, candidate: dict, host: str, sibling: dict | None = 
     title = page["title"]
     for separator in ("|", "–", "—", " - "):
         if separator in title:
-            tail = title.split(separator)[-1].strip()
-            if 3 <= len(tail) <= 60 and " " in tail and "." not in tail:
+            parts = title.split(separator)
+            head, tail = parts[0].strip(), parts[-1].strip()
+            tail_ok = 3 <= len(tail) <= 60 and " " in tail and "." not in tail
+            # "The True Colours Trust | UK small grants": the grant words sit in
+            # the programme half, so the organisation half is the funder.
+            if (
+                tail_ok and 3 <= len(head) <= 60 and "." not in head
+                and GRANT_WORDS.search(tail) and not GRANT_WORDS.search(head)
+            ):
+                return clean_title(head)[:80]
+            if tail_ok:
                 return tail
     if page["h1"] and not BOILERPLATE_HEADING.match(page["h1"]) and len(page["h1"]) <= 80:
         return clean_title(page["h1"])[:80]
@@ -1026,6 +1046,20 @@ def build_entry(page: dict, candidate: dict, index: dict, today: date,
         award_max = int(max(money))
     else:
         award_min = award_max = 0
+
+    # The same programme can carry a different name on the funder's own site:
+    # same funder, same top award and the same round shape means one fund.
+    funder_key = funder.strip().lower()
+    if funder_key.startswith("the "):
+        funder_key = funder_key[4:]
+    if funder_key and award_max:
+        for known_funder, known_max, known_type, known_name in index.get("funders", []):
+            if (
+                known_funder == funder_key
+                and known_max == award_max
+                and (not known_type or known_type == deadline_type)
+            ):
+                return None, f"looks like the existing entry “{known_name}” (same funder and award)", evidence
 
     dates = [value.strftime("%Y-%m-%d") for value, _, _ in find_dates(text)][:8]
     evidence["dates"] = dates
