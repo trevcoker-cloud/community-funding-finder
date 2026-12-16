@@ -1,22 +1,30 @@
 {
-  "run_at": "2026-12-16T17:18:15+00:00",
+  "run_at": "2026-12-16T19:12:34+00:00",
   "date": "2026-12-16",
-  "duration_s": 44.0,
-  "added": [],
+  "duration_s": 40.3,
+  "added": [
+    {
+      "id": "uk-small-grants",
+      "name": "UK Small Grants",
+      "funder": "UK small grants",
+      "reason": "open programme on truecolourstrust.org.uk, rolling, up to \u00a310,000 as published on the funder's page",
+      "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles/true-colours-trust-small-grants"
+    }
+  ],
   "queued": [],
   "queued_total": 0,
-  "auto_total": 34,
+  "auto_total": 55,
   "check": {
-    "total": 95,
+    "total": 116,
     "counts": {
-      "changed": 8,
-      "baseline": 0,
-      "unchanged": 80,
+      "changed": 0,
+      "baseline": 21,
+      "unchanged": 88,
       "blocked": 4,
       "unreachable": 3
     },
     "report": "report-2026-12-16.md",
-    "run_at": "2026-12-16T17:18:37+00:00",
+    "run_at": "2026-12-16T19:12:54+00:00",
     "verified": "2026-10-23"
   },
   "notes": []
