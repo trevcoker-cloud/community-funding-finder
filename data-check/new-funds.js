@@ -1,26 +1,76 @@
 /* Funds found automatically by tools/discover.py — most recent run only.
-   Discovered 2026-12-15. The same entries are in js/data.js. */
+   Discovered 2026-12-16. The same entries are in js/data.js. */
 
 window.FUNDS_AUTO = [
   {
-    id: 'thomas-wall-trust',
-    name: 'Thomas Wall Trust',
+    id: 'national-lottery-heritage-grants-from-10-000-to',
+    name: 'National Lottery Heritage Grants from £10,000 to £10million',
     funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
     fundingType: 'Grant',
     summary:
-      'Charities in the UK can ask for up to £5,000 to run special projects that help adults (aged 18 or older) improve their communication skills. These projects should help people get ready for work and earn a proper qualification b…',
+      'If you’re a not-for-profit organisation, a private owner of a heritage asset, or a partnership and have a project that will run for no longer than five years that also considers Heritage Grant’s four investment principles, thes…',
     description:
-      'The Trust likes projects that have other funding too and that can keep going without needing grant funding later on.',
+      'National Lottery Heritage Grants from £10,000 to £10million Aware of the increased cost of goods and services, as seen in their grant application data, National Lottery Heritage fund has increased their entry level grants to £10,000 and the upper threshold of grants to £10 million (or more in exceptional circumstances). Streamlined the process for grants from £10,000–£250,000.',
     categories: [
-      'Skills & employment',
+      'Environment',
+      'Arts & culture',
+      'Heritage',
     ],
     scope: 'UK-wide',
     scopeDetail:
       'Same reach as the other Support for Victims and Survivors of Child Sexual Abuse Fund programme in this list.',
-    awardMin: 5000,
-    awardMax: 25000,
-    awardNote: '£5,000–£25,000 as published on the funder\'s page',
+    awardMin: 10000,
+    awardMax: 10000,
+    awardNote: 'Up to £10,000 as published on the funder\'s page',
     orgTypes: { cic: 'check', charity: 'check', nonprofit: 'check' },
+    eligibility: [
+      'Reduced the length and complexity of their application guidance and the number of questions you must answer.',
+    ],
+    priorities: [
+      'Grants from Support for Victims and Survivors of Child Sexual Abuse Fund — see the funder\'s page for themes.',
+    ],
+    applicationSteps: [
+      'You can get advice on your project before you apply by submitting an optional Project Enquiry.',
+    ],
+    tips: [
+      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
+    ],
+    opens: null,
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
+    decisionTime: 'Not published',
+    effort: 'Medium',
+    applyUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/national-lottery-heritage-grants-10k-to-10million',
+    sourceUrl:
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/national-lottery-heritage-grants-10k-to-10million',
+    origin: 'auto',
+    discovered: '2026-12-16',
+    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
+    verified: '2026-12-16',
+    confidence: 'check',
+  },
+  {
+    id: 'the-paul-hamlyn-foundation-migration-fund',
+    name: 'The Paul Hamlyn Foundation - Migration Fund',
+    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
+    fundingType: 'Grant',
+    summary:
+      'Funding of up to £60,000 per year (for three to four years) or up to £50,000 per year (for five years) is available to support not-for-profit organisations that are working towards dismantling hostile environments, tackling the…',
+    description:
+      'The Paul Hamlyn Foundation - Migration Fund Funding of up to £60,000 per year (for three to four years) or up to £50,000 per year (for five years) is available to support not-for-profit organisations that are working towards dismantling hostile environments, tackling the root causes of injustice and fostering solidarity between communities. The funding can be used to cover:',
+    categories: [
+      'Environment',
+      'Heritage',
+    ],
+    scope: 'UK-wide',
+    scopeDetail:
+      'Same reach as the other Support for Victims and Survivors of Child Sexual Abuse Fund programme in this list.',
+    awardMin: 50000,
+    awardMax: 60000,
+    awardNote: '£50,000–£60,000 as published on the funder\'s page',
+    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'yes' },
     eligibility: [
       'The funder\'s page lists who can apply — read it before you start.',
     ],
@@ -28,119 +78,25 @@ window.FUNDS_AUTO = [
       'Grants from Support for Victims and Survivors of Child Sexual Abuse Fund — see the funder\'s page for themes.',
     ],
     applicationSteps: [
-      'The deadline for applications is Friday 22 January 2027,5pm',
+      'There is no deadline, applications are accepted on a rolling basis',
     ],
     tips: [
       'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
     ],
     opens: null,
-    closes: '2027-01-22',
-    deadlineType: 'fixed',
-    dateNote: 'The funder\'s page shows 22 January 2027 as the closing date.',
-    decisionTime: 'Not published',
-    effort: 'Medium',
-    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/thomas-wall-trust-funding',
-    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/thomas-wall-trust-funding',
-    origin: 'auto',
-    discovered: '2026-12-15',
-    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
-    verified: '2026-12-15',
-    confidence: 'check',
-  },
-  {
-    id: 'warburtons-foundation-rise-together-fund',
-    name: 'Warburtons Foundation: Rise together fund',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
-    fundingType: 'Grant',
-    summary:
-      'Warburtons Foundation\'s Rise Together programme supports local charitable and not-for-profit organisations using food to improve the lives of children, young people and families.',
-    description:
-      'Warburtons Foundation: Rise together fund Warburtons Foundation\'s Rise Together programme supports local charitable and not-for-profit organisations using food to improve the lives of children, young people and families. The £4,000 grant can be used flexibly towards:',
-    categories: [
-      'Children & young people',
-      'Health & wellbeing',
-      'Skills & employment',
-      'Community',
-    ],
-    scope: 'UK-wide',
-    scopeDetail:
-      'Same reach as the other Support for Victims and Survivors of Child Sexual Abuse Fund programme in this list.',
-    awardMin: 4000,
-    awardMax: 25000,
-    awardNote: '£4,000–£25,000 as published on the funder\'s page',
-    orgTypes: { cic: 'yes', charity: 'yes', nonprofit: 'yes' },
-    eligibility: [
-      'UK registered charities, CIOs, CICs, community benefit organisations and other constituted not-for-profit organisations.',
-      'Organisations with a regional or national focus, or those that are very large, very small or unconstituted, are unlikely to be eligible.',
-    ],
-    priorities: [
-      'Warburtons Foundation\'s Rise Together programme supports local charitable and not-for-profit organisations using food to improve the lives of children, young people and families.',
-    ],
-    applicationSteps: [
-      'The deadline for applications is Friday 18 December 2026',
-    ],
-    tips: [
-      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
-    ],
-    opens: null,
-    closes: '2026-12-18',
-    deadlineType: 'fixed',
-    dateNote: 'The funder\'s page shows 18 December 2026 as the closing date.',
+    closes: null,
+    deadlineType: 'rolling',
+    dateNote: 'The funder\'s page describes an open, rolling programme with no closing date.',
     decisionTime: 'Not published',
     effort: 'Medium',
     applyUrl:
-      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/warburtons-foundation-rise-together-fund',
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/paul-hamlyn-foundation-migration-fund',
     sourceUrl:
-      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/warburtons-foundation-rise-together-fund',
+      'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/paul-hamlyn-foundation-migration-fund',
     origin: 'auto',
-    discovered: '2026-12-15',
+    discovered: '2026-12-16',
     discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
-    verified: '2026-12-15',
-    confidence: 'check',
-  },
-  {
-    id: 'gambling-community-funding',
-    name: 'Gambling community funding',
-    funder: 'Support for Victims and Survivors of Child Sexual Abuse Fund',
-    fundingType: 'Grant',
-    summary:
-      'Nottingham City Council\'s Gambling Harms Prevention Community Grants Programme supports local voluntary, community and not-for-profit organisations to deliver projects that prevent and reduce gambling-related harm across Nottin…',
-    description:
-      'Nottingham City Council\'s Gambling Harms Prevention Community Grants Programme supports local voluntary, community and not-for-profit organisations to deliver projects that prevent and reduce gambling-related harm across Nottingham. Three grant levels are available:',
-    categories: [
-      'Community',
-    ],
-    scope: 'UK-wide',
-    scopeDetail:
-      'Same reach as the other Support for Victims and Survivors of Child Sexual Abuse Fund programme in this list.',
-    awardMin: 1000,
-    awardMax: 20000,
-    awardNote: '£1,000–£20,000 as published on the funder\'s page',
-    orgTypes: { cic: 'check', charity: 'check', nonprofit: 'yes' },
-    eligibility: [
-      'The funder\'s page lists who can apply — read it before you start.',
-    ],
-    priorities: [
-      'Nottingham City Council\'s Gambling Harms Prevention Community Grants Programme supports local voluntary, community and not-for-profit organisations to deliver projects that prevent and reduce gambling-related harm across Nottingham.',
-    ],
-    applicationSteps: [
-      'The deadline for applications is Sunday 20 December 2026, 11.59pm.',
-    ],
-    tips: [
-      'This entry was found automatically by reading the funder\'s page, so the detail is thin: open the source and confirm the round, amounts and criteria before you spend time on it.',
-    ],
-    opens: null,
-    closes: '2026-12-20',
-    deadlineType: 'fixed',
-    dateNote: 'The funder\'s page shows 20 December 2026 as the closing date.',
-    decisionTime: 'Not published',
-    effort: 'Medium',
-    applyUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/gambling-community-funding',
-    sourceUrl: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles/gambling-community-funding',
-    origin: 'auto',
-    discovered: '2026-12-15',
-    discoveredVia: 'https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0',
-    verified: '2026-12-15',
+    verified: '2026-12-16',
     confidence: 'check',
   },
 ];

@@ -1,44 +1,37 @@
 {
-  "run_at": "2026-12-15T01:54:36+00:00",
-  "date": "2026-12-15",
-  "duration_s": 42.8,
+  "run_at": "2026-12-16T02:23:26+00:00",
+  "date": "2026-12-16",
+  "duration_s": 38.1,
   "added": [
     {
-      "id": "thomas-wall-trust",
-      "name": "Thomas Wall Trust",
+      "id": "national-lottery-heritage-grants-from-10-000-to",
+      "name": "National Lottery Heritage Grants from \u00a310,000 to \u00a310million",
       "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
-      "reason": "open programme on nottinghamcvs.co.uk, closes 2027-01-22, \u00a35,000\u2013\u00a325,000 as published on the funder's page",
+      "reason": "open programme on nottinghamcvs.co.uk, rolling, up to \u00a310,000 as published on the funder's page",
       "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0"
     },
     {
-      "id": "warburtons-foundation-rise-together-fund",
-      "name": "Warburtons Foundation: Rise together fund",
+      "id": "the-paul-hamlyn-foundation-migration-fund",
+      "name": "The Paul Hamlyn Foundation - Migration Fund",
       "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
-      "reason": "open programme on nottinghamcvs.co.uk, closes 2026-12-18, \u00a34,000\u2013\u00a325,000 as published on the funder's page",
-      "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0"
-    },
-    {
-      "id": "gambling-community-funding",
-      "name": "Gambling community funding",
-      "funder": "Support for Victims and Survivors of Child Sexual Abuse Fund",
-      "reason": "open programme on nottinghamcvs.co.uk, closes 2026-12-20, \u00a31,000\u2013\u00a320,000 as published on the funder's page",
+      "reason": "open programme on nottinghamcvs.co.uk, rolling, \u00a350,000\u2013\u00a360,000 as published on the funder's page",
       "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0"
     }
   ],
   "queued": [],
   "queued_total": 0,
-  "auto_total": 32,
+  "auto_total": 34,
   "check": {
-    "total": 93,
+    "total": 95,
     "counts": {
-      "changed": 5,
-      "baseline": 3,
-      "unchanged": 78,
+      "changed": 4,
+      "baseline": 2,
+      "unchanged": 82,
       "blocked": 4,
       "unreachable": 3
     },
-    "report": "report-2026-12-15.md",
-    "run_at": "2026-12-15T01:54:56+00:00",
+    "report": "report-2026-12-16.md",
+    "run_at": "2026-12-16T02:23:44+00:00",
     "verified": "2026-10-23"
   },
   "notes": []
