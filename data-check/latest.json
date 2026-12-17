@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-17T13:12:57+00:00",
+  "run_at": "2026-12-17T17:43:26+00:00",
   "date": "2026-12-17",
   "verified": "2026-10-23",
   "verified_age_days": 55,
@@ -7,14 +7,47 @@
   "report": "report-2026-12-17.md",
   "total": 114,
   "counts": {
-    "changed": 18,
-    "baseline": 4,
-    "unchanged": 85,
+    "changed": 2,
+    "baseline": 0,
+    "unchanged": 105,
     "blocked": 4,
     "unreachable": 3
   },
-  "pending_total": 41,
+  "pending_total": 42,
   "pending": [
+    {
+      "id": "essex-nhs-community-health",
+      "first_seen": "2026-11-18T12:55:33+00:00",
+      "runs": 2,
+      "dates": [
+        "4 January 2027"
+      ],
+      "money": [],
+      "signals": [
+        "The Essex Community Foundation offices are now closed for the Christmas break.",
+        "Reopening on 4 January 2027."
+      ],
+      "name": "NHS Essex Community Health Partnership Fund",
+      "funder": "Essex Community Foundation",
+      "url": "https://www.essexcommunityfoundation.org.uk/2026/10/nhs-essex-community-health-partnership-fund-opens-for-applications/",
+      "last_seen": "2026-12-17T17:43:26+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "trust-for-london-disability",
+      "first_seen": "2026-12-17T17:43:26+00:00",
+      "runs": 1,
+      "dates": [],
+      "money": [
+        "\u00a33m"
+      ],
+      "signals": [],
+      "name": "Disability Justice Fund",
+      "funder": "Trust for London",
+      "url": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/",
+      "last_seen": "2026-12-17T17:43:26+00:00",
+      "title_changed": false
+    },
     {
       "id": "quartet-express",
       "first_seen": "2026-12-08T18:35:18+00:00",
@@ -719,19 +752,6 @@
       "title_changed": false
     },
     {
-      "id": "essex-nhs-community-health",
-      "first_seen": "2026-11-18T12:55:33+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "name": "NHS Essex Community Health Partnership Fund",
-      "funder": "Essex Community Foundation",
-      "url": "https://www.essexcommunityfoundation.org.uk/2026/10/nhs-essex-community-health-partnership-fund-opens-for-applications/",
-      "last_seen": "2026-11-18T12:55:33+00:00",
-      "title_changed": false
-    },
-    {
       "id": "spen-community-benefit",
       "first_seen": "2026-11-18T12:55:33+00:00",
       "runs": 1,
@@ -819,102 +839,10 @@
       "removed": []
     },
     {
-      "id": "matthew-good-grants-for-good",
-      "name": "Grants for Good",
-      "funder": "Matthew Good Foundation",
-      "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [],
-      "money": [
-        "\u00a32,000",
-        "\u00a35,000",
-        "\u00a350,000",
-        "\u00a315,000",
-        "\u00a33,500",
-        "\u00a32,500",
-        "\u00a3100,"
-      ],
-      "signals": [
-        "This programme is very competitive, receiving up to 1000 funding applications in each round. To find out more about eligibility and making the best of your application before applying, please read our eligibility guidance.",
-        "Applications are considered on a quarterly cycle. We award a minimum of one round per quarter, sharing \u00a315,000 in small charity funding between five shortlisted projects. As more businesses join the programme, we\u2019re able to run more rounds and support more charities and non-pr\u2026",
-        "You can apply all year round. Your application will be considered in the next available funding round. Our four application windows run as follows:",
-        "Because we receive a lot of applications, our small team can take time to process them. We can\u2019t commit to an exact award date, but we aim to let you know the outcome within three months of your round\u2019s deadline.",
-        "How each funding round works",
-        "We\u2019ll use everything we\u2019ve learned about your project to build a feature page on our website, which we\u2019ll send you for approval. This page is shared with employees at our partner businesses, who vote for their favourite project. Voting takes place internally, and results aren\u2019\u2026",
-        "As soon as the vote closes, we\u2019ll let you know the outcome and transfer your funding award. The Foundation and our partner businesses will also announce the shortlist and winners on their public platforms.",
-        "Applying is quick and easy, but you\u2019ll still want to make your application stand out \u2013 we receive a lot of applications in every round. Here are some tips to help your application shine:",
-        "Fuse Youth Services is a grassroots charity in Bridlington, East Yorkshire. It offers early support to children and young people aged 8 - 25, so problems do not reach crisis point. Fuse began in 2021 after a local youth organisation closed, and young people chose its name them\u2026",
-        "Caithness Seal Rehab & Release is a volunteer-run seal hospital in the far north of Scotland. It rescues sick, injured and abandoned grey and common seal pups, cares for them and returns them to the sea. Since opening in 2022, the team has rescued 130 pups and released 121"
-      ],
-      "added": [
-        "Grants for Good",
-        "Funding for small charities and non-profits",
-        "Grants for Good provides unrestricted funding to small and growing local charities, voluntary groups or social enterprises. We support those making a big impact on people, communities or the environment. Non-profits apply to us, and if successful, flexible grants of \u00a32,000 \u2013 \u00a35,000 are funded by our business partners. To be eligible for our small charity funding, applicants must:",
-        "\ue052Be a UK-based community group, charity, voluntary group or social enterprise",
-        "\ue052Have an annual income of less than \u00a350,000.",
-        "\ue052Have a bank account in the organisation\u2019s name."
-      ],
-      "removed": [
-        "Please wait while your request is being verified..."
-      ]
-    },
-    {
-      "id": "unltd-climate-action",
-      "name": "Community Climate Action",
-      "funder": "UnLtd",
-      "url": "https://unltd.org.uk/community-climate-action/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "redirected",
-      "title_changed": false,
-      "dates": [
-        "6 January 2027"
-      ],
-      "money": [],
-      "signals": [
-        "Next round on 6 January 2027 at 10:00 (19 days)"
-      ],
-      "added": [
-        "Next round on 6 January 2027 at 10:00 (19 days)"
-      ],
-      "removed": [
-        "Next round on 6 January 2027 at 10:00 (20 days)"
-      ]
-    },
-    {
-      "id": "unltd-awards",
-      "name": "Starting Up and Scaling Up Awards",
-      "funder": "UnLtd",
-      "url": "https://unltd.org.uk/awards/eligibility-criteria/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "redirected",
-      "title_changed": false,
-      "dates": [
-        "6 January 2027"
-      ],
-      "money": [],
-      "signals": [
-        "Next round on 6 January 2027 at 10:00 (19 days)"
-      ],
-      "added": [
-        "Next round on 6 January 2027 at 10:00 (19 days)"
-      ],
-      "removed": [
-        "Next round on 6 January 2027 at 10:00 (20 days)"
-      ]
-    },
-    {
-      "id": "key-fund",
-      "name": "Key Fund social investment",
-      "funder": "Key Fund",
-      "url": "https://thekeyfund.co.uk/funding/",
+      "id": "trust-for-london-disability",
+      "name": "Disability Justice Fund",
+      "funder": "Trust for London",
+      "url": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/",
       "change": "changed",
       "status": 200,
       "error": "",
@@ -922,478 +850,49 @@
       "title_changed": false,
       "dates": [],
       "money": [
-        "\u00a35k",
-        "\u00a3300k",
-        "\u00a35,000",
-        "\u00a3150,000",
-        "\u00a3150k",
-        "\u00a3250k",
-        "\u00a3100k"
+        "\u00a33m"
       ],
       "signals": [],
-      "added": [
-        "Stuart, Investing in Children",
-        "Getting the support you need",
-        "We can provide investments from \u00a35k to \u00a3300k to community and social enterprises.",
-        "Apply",
-        "We support social enterprises, charitable organisations and small businesses with varying needs, across a wide range of sectors.",
-        "From Birmingham to the borders of Scotland we support organisations who want to make a real impact across a diverse range of sectors including the Arts, Health and Social care, Education, Health, Digital, Eco and Community Development."
-      ],
-      "removed": [
-        "Please wait while your request is being verified..."
-      ]
-    },
-    {
-      "id": "paul-hamlyn-youth",
-      "name": "Paul Hamlyn Foundation \u2014 Youth Fund",
-      "funder": "Paul Hamlyn Foundation",
-      "url": "https://www.phf.org.uk/funding/youth-fund",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [],
-      "money": [
-        "\u00a3150,000",
-        "\u00a3100,000",
-        "\u00a32 million",
-        "\u00a350,000",
-        "\u00a330,000"
-      ],
-      "signals": [
-        "Deadline: Rolling application cycle"
-      ],
-      "added": [
-        "Our use of cookies",
-        "We use cookies to help our site function and to understand how we can improve our content.",
-        "Before you choose, you can read more about the cookies we use on our cookies page.",
-        "Skip to main content",
-        "English",
-        "Cymraeg"
-      ],
-      "removed": [
-        "Please wait while your request is being verified..."
-      ]
-    },
-    {
-      "id": "paul-hamlyn-migration",
-      "name": "Paul Hamlyn Foundation \u2014 Migration Fund",
-      "funder": "Paul Hamlyn Foundation",
-      "url": "https://www.phf.org.uk/funding/migration",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [],
-      "money": [
-        "\u00a360,000",
-        "\u00a350,000",
-        "\u00a3500,000",
-        "\u00a3120,000,"
-      ],
-      "signals": [
-        "Deadline: Rolling application cycle",
-        "The Migration Fund is open to applications from not-for-profit organisations of any size working anywhere in the UK. Newly established and unincorporated groups are also welcome to apply if they fit our criteria.",
-        "We are committed to addressing historical under-resourcing of smaller community organisations led by and for migrants and diaspora communities. For organisations with an annual turnover of up to \u00a3120,000, we are open to considering grants that cover up to 50% of their annual i\u2026"
-      ],
-      "added": [
-        "Our use of cookies",
-        "We use cookies to help our site function and to understand how we can improve our content.",
-        "Before you choose, you can read more about the cookies we use on our cookies page.",
-        "Skip to main content",
-        "English",
-        "Cymraeg"
-      ],
-      "removed": [
-        "Please wait while your request is being verified..."
-      ]
-    },
-    {
-      "id": "city-bridge-economic-change",
-      "name": "Communities Building Economic Change",
-      "funder": "City Bridge Foundation",
-      "url": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [
-        "22 September 2026",
-        "3 November 2026",
-        "11 January 2027",
-        "28 February 2027",
-        "16 March 2027"
-      ],
-      "money": [
-        "\u00a3450,000",
-        "\u00a350,000",
-        "\u00a31.5 million",
-        "\u00a3500,000",
-        "\u00a31.09m",
-        "\u00a315m",
-        "\u00a33.62m",
-        "\u00a32m"
-      ],
-      "signals": [
-        "Currently closed to new applications",
-        "In London, too many people are struggling financially, forced to make hard choices between essentials such as food and heating, and struggling to cover the costs of rent and bills. Low pay, insecure work, and inadequate social security levels mean that incomes are no longer su\u2026",
-        "Our Economic Justice programme is not currently open to applications.",
-        "The first round of our Economic Justice programme, Communities Building Economic Change, offered core and flexible, five-year grants of up to \u00a3450,000 for organisations with an annual income of \u00a350,000 to \u00a31.5 million.",
-        "This funding was open to small- to medium-sized organisations rooted in communities experiencing economic injustice, who:",
-        "Applications opened on 22 September 2026. They closed at 12 noon on 3 November 2026, with 271 applications received.",
-        "We are operating a two-stage assessment process for this funding. Applicants will be notified by 11 January 2027 whether their application will progress to Stage 2 assessment and visits. These will be completed by 28 February 2027.",
-        "We expect to notify Stage 2 applicants by 16 March 2027.",
-        "To develop the first round of Economic Justice funding, we combined research with engagement across the sector. This included conversations with more than 20 key sector organisations, in-depth discussions with more than eight funders and a staff workshop with Partners for a Ne\u2026",
-        "We publish supporting documents from previous rounds to be transparent about how our programmes operate and to help organisations prepare for future funding opportunities. These documents are programme-specific and may be updated before the next round opens."
-      ],
-      "added": [
-        "Skip to main content",
-        "COOKIE STATUS:",
-        "Cookies on this website",
-        "We've put some small files called cookies on your device to make our site work.",
-        "We\u2019d also like to use analytics cookies. These send information about how our site is used to a service called Google Analytics. We use this information to improve our site.",
-        "Let us know if this is OK. We\u2019ll use a cookie to save your choice. You can read more about our cookies here before you choose."
-      ],
-      "removed": [
-        "Please wait while your request is being verified..."
-      ]
-    },
-    {
-      "id": "doyly-carte",
-      "name": "Small Charity Grants",
-      "funder": "The D'Oyly Carte Charitable Trust",
-      "url": "https://doylycartecharitabletrust.org/",
-      "change": "baseline",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": false,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [],
-      "removed": []
-    },
-    {
-      "id": "cfni-foyle",
-      "name": "The Foyle Foundation Fund",
-      "funder": "Community Foundation Northern Ireland",
-      "url": "https://communityfoundationni.org/achieving-impact/available-grants/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": false,
-      "dates": [],
-      "money": [],
-      "signals": [
-        "Closing Date: Dec 31, 2026 23:59",
-        "SWEF Enterprise Fund Start-Up Grant scheme will close temporarily on 31st December 2026.",
-        "Closing Date:",
-        "SWEF Enterprise Fund Business Grant scheme will close temporarily on 31st December 2026."
-      ],
-      "added": [
-        "Closing Date: Dec 31, 2026 23:59",
-        "SWEF Enterprise Fund Start-Up Grant scheme will close temporarily on 31st December 2026.",
-        "Closing Date:",
-        "Dec 31, 2026 23:59",
-        "SWEF Enterprise Fund Business Grant scheme will close temporarily on 31st December 2026."
-      ],
-      "removed": [
-        "Ongoing - No Deadline"
-      ]
-    },
-    {
-      "id": "quartet-express",
-      "name": "Express Grant Programme",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [
-        "1 May 2026",
-        "17 December 2026",
-        "16 December 2026",
-        "8 December 2026"
-      ],
-      "money": [
-        "\u00a35,000",
-        "\u00a34,000",
-        "\u00a31 million",
-        "\u00a30.5 million"
-      ],
-      "signals": [
-        "This grant programme is open for applications all year.",
-        "Please note that we have updated some of the criteria for the Express programme, effective from 1 May 2026. Please familiarise yourself with the Guide for Applicants before applying.",
-        "17 December 2026",
-        "16 December 2026",
-        "8 December 2026"
-      ],
       "added": [
         "Skip to content",
-        "Home > Apply for funding > Apply for a grant >",
-        "Express Grant Programme",
-        "DOWNLOAD OUR GUIDE FOR APPLICANTS",
-        "This grant programme is open for applications all year.",
-        "Maximum grant awarded:"
+        "About the disability justice fund",
+        "Disabled people and the groups that work with them often lack the resources, connections and skills to create change. Our disability justice fund is changing this.",
+        "The Disability Justice Fund is jointly funded by Trust for London and City Bridge Foundation. Launched in 2022 as a three-year \u00a33m initiative, the fund has grown in size and scope, reflecting the clear value of long-term investment in the disability justice movement. This work is now a core part of Trust for London's 2030 strategy for a fairer London.",
+        "The fund supports Deaf and Disabled People's Organisations (DDPOs) as a contribution to building a stronger, more diverse and sustainable disability justice movement across the capital. Through long-term investment in DDPO-led organising, campaigning and movement building, the disability justice fund aims to strengthen the voices and power of Disabled Londoners most affected by poverty and inequality.",
+        "All of the information you need to know about the disability justice fund can be found on this page."
       ],
       "removed": [
-        "Please wait while your request is being verified..."
+        "Funding for disability justice",
+        "Apply now",
+        "Our vision is for a strong, sustainable and inclusive disability movement in London. One where Disabled people lead lasting change and have the power and resources to shape decisions that affect their lives.",
+        "Disabled people and the groups that work with them often lack the resources, connections and skills to create change. Our Disability justice fund is changing this."
       ]
     },
     {
-      "id": "mk-community-roots",
-      "name": "Community Roots",
-      "funder": "Milton Keynes Community Foundation",
-      "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/",
+      "id": "essex-nhs-community-health",
+      "name": "NHS Essex Community Health Partnership Fund",
+      "funder": "Essex Community Foundation",
+      "url": "https://www.essexcommunityfoundation.org.uk/2026/10/nhs-essex-community-health-partnership-fund-opens-for-applications/",
       "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [],
-      "money": [
-        "\u00a35,000",
-        "\u00a315,000"
-      ],
-      "signals": [
-        "Current round closed."
-      ],
-      "added": [
-        "Up to \u00a35,000",
-        "Up to \u00a315,000",
-        "Current round closed.",
-        "\u00a315,000+"
-      ],
-      "removed": [
-        "Community Roots - now open",
-        "40 grants of \u00a31,000 each for community groups, charities, CICs and sports clubs in Milton Keynes.",
-        "Applications assessed weekly until all 40 are awarded. Apply in five minutes.",
-        "The Community Roots Project"
-      ]
-    },
-    {
-      "id": "mk-sapling",
-      "name": "Sapling Grants",
-      "funder": "Milton Keynes Community Foundation",
-      "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [],
-      "money": [
-        "\u00a35,000",
-        "\u00a315,000"
-      ],
-      "signals": [
-        "Current round closed."
-      ],
-      "added": [
-        "Up to \u00a35,000",
-        "Up to \u00a315,000",
-        "Current round closed.",
-        "\u00a315,000+"
-      ],
-      "removed": [
-        "Community Roots - now open",
-        "40 grants of \u00a31,000 each for community groups, charities, CICs and sports clubs in Milton Keynes.",
-        "Applications assessed weekly until all 40 are awarded. Apply in five minutes.",
-        "The Community Roots Project"
-      ]
-    },
-    {
-      "id": "norfolk-breckland",
-      "name": "Breckland Council Communities Grants",
-      "funder": "Norfolk Community Foundation",
-      "url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [
-        "11 March 2027"
-      ],
-      "money": [
-        "\u00a35,000",
-        "\u00a384,000"
-      ],
-      "signals": [
-        "Please note: match funding is no longer required for this programme; groups can apply for their total project cost, or part of their project cost, up to a maximum of \u00a35,000.",
-        "Deadline: Thursday 16th July (decisions expected September).",
-        "Deadline: Thursday 15th October (decisions expected December).",
-        "Deadline: Thursday 10th December (decisions expected February).",
-        "Deadline: Thursday 11th March (decisions expected May).",
-        "Please ensure that your application is submitted with all of the required supporting information by the deadline. Applications which are incomplete at the closing date will be deferred until they are complete and may not therefore receive a decision in line with the timescale\u2026",
-        "Open",
-        "Deadline",
-        "11 March 2027 \u2013 5:00pm"
-      ],
-      "added": [
-        "Breckland Council Communities Grants 2026/27",
-        "Breckland Council Communities Grants is a funding scheme providing grants of up to \u00a35,000 for groups working in Breckland District.",
-        "Fund details",
-        "The funding is for community projects that can demonstrate their alignment to the priorities of the Breckland Council Communities Grants programme and the Breckland Health and Wellbeing Partnership (see below):",
-        "Breckland Council Communities Grants Priorities:",
-        "To address vulnerability and work with the most disadvantaged members of our communities to improve their life chances, with a focus on:"
-      ],
-      "removed": [
-        "Please wait while your request is being verified..."
-      ]
-    },
-    {
-      "id": "pilgrim-historic-buildings",
-      "name": "Historic Buildings and Structures",
-      "funder": "The Pilgrim Trust",
-      "url": "https://www.thepilgrimtrust.org.uk/preservation-and-conservation-grants/historic-buildings-and-structures/",
-      "change": "baseline",
       "status": 200,
       "error": "",
       "note": "",
       "title_changed": false,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [],
-      "removed": []
-    },
-    {
-      "id": "toy-trust",
-      "name": "Toy Trust Grants",
-      "funder": "The Toy Trust",
-      "url": "https://www.toytrust.co.uk/apply/",
-      "change": "baseline",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": false,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [],
-      "removed": []
-    },
-    {
-      "id": "seed-grants",
-      "name": "Seed Grants",
-      "funder": "Milton Keynes Community Foundation",
-      "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/seed-grants",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [
-        "Contingencies and miscellaneous expenses."
-      ],
-      "removed": [
-        "Contingences and miscellaneous expenses."
-      ]
-    },
-    {
-      "id": "create-and-engage",
-      "name": "Create and Engage",
-      "funder": "Arts Council of Wales",
-      "url": "https://arts.wales/funding/individuals/create-and-engage",
-      "change": "baseline",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": false,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [],
-      "removed": []
-    },
-    {
-      "id": "bath-west-community-energy-fund",
-      "name": "Bath & West Community Energy Fund",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
       "dates": [
-        "17 December 2026",
-        "16 December 2026",
-        "8 December 2026"
+        "4 January 2027"
       ],
-      "money": [
-        "\u00a35,000"
-      ],
+      "money": [],
       "signals": [
-        "This grant programme is currently closed to applications.",
-        "Opening Date:",
-        "Closing Date:",
-        "Please note: The funds available for this programme are limited, so we can\u2019t approve every application. In the previous 2025 round, 25% of the applications received were successful.",
-        "The Bath & West Community Energy Fund Grant Programme is open to groups or projects working in Bath and the surrounding area. It is particularly targeted at small organisations with charitable aims. You do not have to be an energy or environmental group. Applications from proj\u2026",
-        "Apply online using the link below (The link is only visible when the grant programme is open). You can return to your online application form as many times as you like. However, please save the form as you go along. We encourage you to read the guidelines before applying. Also\u2026",
-        "We will email you the panel\u2019s decision within 8 weeks of the closing date.",
-        "17 December 2026",
-        "16 December 2026",
-        "8 December 2026"
+        "The Essex Community Foundation offices are now closed for the Christmas break.",
+        "Reopening on 4 January 2027."
       ],
       "added": [
-        "Skip to content",
-        "Home > Apply for funding > Apply for a grant >",
-        "Bath & West Community Energy Fund",
-        "DOWNLOAD OUR GUIDE FOR APPLICANTS",
-        "This grant programme is currently closed to applications.",
-        "Opening Date:"
+        "The Essex Community Foundation offices are now closed for the Christmas break.",
+        "Reopening on 4 January 2027."
       ],
       "removed": [
-        "Please wait while your request is being verified..."
-      ]
-    },
-    {
-      "id": "north-somerset-community-transport-grant",
-      "name": "North Somerset Community Transport Grant",
-      "funder": "Quartet Community Foundation",
-      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [
-        "17 December 2026",
-        "16 December 2026",
-        "8 December 2026"
-      ],
-      "money": [
-        "\u00a320",
-        "\u00a3500"
-      ],
-      "signals": [
-        "This grant programme is open for applications all year.",
-        "17 December 2026",
-        "16 December 2026",
-        "8 December 2026"
-      ],
-      "added": [
-        "Skip to content",
-        "Home > Apply for funding > Apply for a grant >",
-        "North Somerset Community Transport Grant",
-        "DOWNLOAD OUR GUIDE FOR APPLICANTS",
-        "This grant programme is open for applications all year.",
-        "Maximum grant awarded:"
-      ],
-      "removed": [
-        "Please wait while your request is being verified..."
+        "Our 2026 Annual Review is Available!",
+        "Click here to read the 30th edition of our Annual Review."
       ]
     },
     {
@@ -1427,86 +926,6 @@
       "signals": [],
       "added": [],
       "removed": []
-    },
-    {
-      "id": "swef-enterprise-fund-start-up-grant",
-      "name": "SWEF Enterprise Fund Start-Up Grant",
-      "funder": "Community Foundation Northern Ireland",
-      "url": "https://communityfoundationni.org/grants/swef-enterprise-fund-start-up-grant/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": false,
-      "dates": [],
-      "money": [],
-      "signals": [
-        "Community Foundation Northern Ireland > Open Calls > SWEF Enterprise Fund Start-Up Grant",
-        "SWEF Enterprise Fund Start-Up Grant scheme will close temporarily on 31st December 2026.",
-        "Closing Date: Dec 31, 2026 23:59"
-      ],
-      "added": [
-        "Community Foundation Northern Ireland > Open Calls > SWEF Enterprise Fund Start-Up Grant",
-        "SWEF Enterprise Fund Start-Up Grant scheme will close temporarily on 31st December 2026.",
-        "Closing Date: Dec 31, 2026 23:59",
-        "Dec 31, 2026 23:59"
-      ],
-      "removed": [
-        "Community Foundation Northern Ireland > Ongoing > SWEF Enterprise Fund Start-Up Grant",
-        "Ongoing - No Deadline"
-      ]
-    },
-    {
-      "id": "swef-enterprise-fund-business-grant",
-      "name": "SWEF Enterprise Fund Business Grant",
-      "funder": "Community Foundation Northern Ireland",
-      "url": "https://communityfoundationni.org/grants/swef-enterprise-fund-business-grant/",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": false,
-      "dates": [],
-      "money": [],
-      "signals": [
-        "Community Foundation Northern Ireland > Open Calls > SWEF Enterprise Fund Business Grant",
-        "SWEF Enterprise Fund Business Grant scheme will close temporarily on 31st December 2026.",
-        "Closing Date: Dec 31, 2026 23:59"
-      ],
-      "added": [
-        "Community Foundation Northern Ireland > Open Calls > SWEF Enterprise Fund Business Grant",
-        "SWEF Enterprise Fund Business Grant scheme will close temporarily on 31st December 2026.",
-        "Closing Date: Dec 31, 2026 23:59",
-        "Dec 31, 2026 23:59"
-      ],
-      "removed": [
-        "Community Foundation Northern Ireland > Ongoing > SWEF Enterprise Fund Business Grant",
-        "Ongoing - No Deadline"
-      ]
-    },
-    {
-      "id": "oak-grants",
-      "name": "Oak Grants",
-      "funder": "Milton Keynes Community Foundation",
-      "url": "https://mkcommunityfoundation.co.uk/apply-for-a-grant/oak-grants",
-      "change": "changed",
-      "status": 200,
-      "error": "",
-      "note": "",
-      "title_changed": true,
-      "dates": [],
-      "money": [],
-      "signals": [
-        "Grant deadline: The next deadline for Oak Grants is 12th March, 2027"
-      ],
-      "added": [
-        "Grant deadline: The next deadline for Oak Grants is 12th March, 2027",
-        "Contingencies and miscellaneous expenses."
-      ],
-      "removed": [
-        "Grant deadline: The next deadline for Oak Grants is 12/03/2027",
-        "Contingences and miscellaneous expenses."
-      ]
     },
     {
       "id": "rathsherry-community-benefit-fund",
