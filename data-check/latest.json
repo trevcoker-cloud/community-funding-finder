@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-17T17:43:26+00:00",
+  "run_at": "2026-12-17T17:45:59+00:00",
   "date": "2026-12-17",
   "verified": "2026-10-23",
   "verified_age_days": 55,
@@ -7,51 +7,18 @@
   "report": "report-2026-12-17.md",
   "total": 114,
   "counts": {
-    "changed": 2,
-    "baseline": 0,
-    "unchanged": 105,
+    "changed": 9,
+    "baseline": 1,
+    "unchanged": 98,
     "blocked": 4,
-    "unreachable": 3
+    "unreachable": 2
   },
   "pending_total": 42,
   "pending": [
     {
-      "id": "essex-nhs-community-health",
-      "first_seen": "2026-11-18T12:55:33+00:00",
-      "runs": 2,
-      "dates": [
-        "4 January 2027"
-      ],
-      "money": [],
-      "signals": [
-        "The Essex Community Foundation offices are now closed for the Christmas break.",
-        "Reopening on 4 January 2027."
-      ],
-      "name": "NHS Essex Community Health Partnership Fund",
-      "funder": "Essex Community Foundation",
-      "url": "https://www.essexcommunityfoundation.org.uk/2026/10/nhs-essex-community-health-partnership-fund-opens-for-applications/",
-      "last_seen": "2026-12-17T17:43:26+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "trust-for-london-disability",
-      "first_seen": "2026-12-17T17:43:26+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [
-        "\u00a33m"
-      ],
-      "signals": [],
-      "name": "Disability Justice Fund",
-      "funder": "Trust for London",
-      "url": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/",
-      "last_seen": "2026-12-17T17:43:26+00:00",
-      "title_changed": false
-    },
-    {
       "id": "quartet-express",
       "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 4,
+      "runs": 5,
       "dates": [
         "8 December 2026",
         "16 December 2026",
@@ -74,13 +41,13 @@
       "name": "Express Grant Programme",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
-      "last_seen": "2026-12-17T13:12:57+00:00",
+      "last_seen": "2026-12-17T17:45:59+00:00",
       "title_changed": true
     },
     {
       "id": "bath-west-community-energy-fund",
       "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 4,
+      "runs": 5,
       "dates": [
         "8 December 2026",
         "16 December 2026",
@@ -104,13 +71,13 @@
       "name": "Bath & West Community Energy Fund",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
-      "last_seen": "2026-12-17T13:12:57+00:00",
+      "last_seen": "2026-12-17T17:45:59+00:00",
       "title_changed": true
     },
     {
       "id": "north-somerset-community-transport-grant",
       "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 4,
+      "runs": 5,
       "dates": [
         "8 December 2026",
         "16 December 2026",
@@ -129,13 +96,13 @@
       "name": "North Somerset Community Transport Grant",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
-      "last_seen": "2026-12-17T13:12:57+00:00",
+      "last_seen": "2026-12-17T17:45:59+00:00",
       "title_changed": true
     },
     {
       "id": "norfolk-breckland",
       "first_seen": "2026-11-29T15:37:48+00:00",
-      "runs": 5,
+      "runs": 6,
       "dates": [
         "10 December 2026",
         "11 March 2027"
@@ -158,13 +125,13 @@
       "name": "Breckland Council Communities Grants",
       "funder": "Norfolk Community Foundation",
       "url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
-      "last_seen": "2026-12-17T13:12:57+00:00",
+      "last_seen": "2026-12-17T17:45:59+00:00",
       "title_changed": true
     },
     {
       "id": "matthew-good-grants-for-good",
       "first_seen": "2026-11-20T15:30:37+00:00",
-      "runs": 5,
+      "runs": 6,
       "dates": [],
       "money": [
         "\u00a32,000",
@@ -190,13 +157,13 @@
       "name": "Grants for Good",
       "funder": "Matthew Good Foundation",
       "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
-      "last_seen": "2026-12-17T13:12:57+00:00",
+      "last_seen": "2026-12-17T17:45:59+00:00",
       "title_changed": true
     },
     {
       "id": "key-fund",
       "first_seen": "2026-11-18T12:55:33+00:00",
-      "runs": 5,
+      "runs": 6,
       "dates": [],
       "money": [
         "\u00a35k",
@@ -211,13 +178,13 @@
       "name": "Key Fund social investment",
       "funder": "Key Fund",
       "url": "https://thekeyfund.co.uk/funding/",
-      "last_seen": "2026-12-17T13:12:57+00:00",
+      "last_seen": "2026-12-17T17:45:59+00:00",
       "title_changed": false
     },
     {
       "id": "paul-hamlyn-youth",
       "first_seen": "2026-12-16T19:42:09+00:00",
-      "runs": 2,
+      "runs": 3,
       "dates": [],
       "money": [
         "\u00a3150,000",
@@ -232,13 +199,13 @@
       "name": "Paul Hamlyn Foundation \u2014 Youth Fund",
       "funder": "Paul Hamlyn Foundation",
       "url": "https://www.phf.org.uk/funding/youth-fund",
-      "last_seen": "2026-12-17T13:12:57+00:00",
+      "last_seen": "2026-12-17T17:45:59+00:00",
       "title_changed": true
     },
     {
       "id": "paul-hamlyn-migration",
       "first_seen": "2026-12-16T19:42:09+00:00",
-      "runs": 2,
+      "runs": 3,
       "dates": [],
       "money": [
         "\u00a360,000",
@@ -254,13 +221,13 @@
       "name": "Paul Hamlyn Foundation \u2014 Migration Fund",
       "funder": "Paul Hamlyn Foundation",
       "url": "https://www.phf.org.uk/funding/migration",
-      "last_seen": "2026-12-17T13:12:57+00:00",
+      "last_seen": "2026-12-17T17:45:59+00:00",
       "title_changed": true
     },
     {
       "id": "city-bridge-economic-change",
       "first_seen": "2026-12-16T19:42:09+00:00",
-      "runs": 2,
+      "runs": 3,
       "dates": [
         "22 September 2026",
         "3 November 2026",
@@ -293,8 +260,41 @@
       "name": "Communities Building Economic Change",
       "funder": "City Bridge Foundation",
       "url": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
-      "last_seen": "2026-12-17T13:12:57+00:00",
+      "last_seen": "2026-12-17T17:45:59+00:00",
       "title_changed": true
+    },
+    {
+      "id": "essex-nhs-community-health",
+      "first_seen": "2026-11-18T12:55:33+00:00",
+      "runs": 2,
+      "dates": [
+        "4 January 2027"
+      ],
+      "money": [],
+      "signals": [
+        "The Essex Community Foundation offices are now closed for the Christmas break.",
+        "Reopening on 4 January 2027."
+      ],
+      "name": "NHS Essex Community Health Partnership Fund",
+      "funder": "Essex Community Foundation",
+      "url": "https://www.essexcommunityfoundation.org.uk/2026/10/nhs-essex-community-health-partnership-fund-opens-for-applications/",
+      "last_seen": "2026-12-17T17:43:26+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "trust-for-london-disability",
+      "first_seen": "2026-12-17T17:43:26+00:00",
+      "runs": 1,
+      "dates": [],
+      "money": [
+        "\u00a33m"
+      ],
+      "signals": [],
+      "name": "Disability Justice Fund",
+      "funder": "Trust for London",
+      "url": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/",
+      "last_seen": "2026-12-17T17:43:26+00:00",
+      "title_changed": false
     },
     {
       "id": "unltd-climate-action",
@@ -839,60 +839,210 @@
       "removed": []
     },
     {
-      "id": "trust-for-london-disability",
-      "name": "Disability Justice Fund",
-      "funder": "Trust for London",
-      "url": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/",
+      "id": "matthew-good-grants-for-good",
+      "name": "Grants for Good",
+      "funder": "Matthew Good Foundation",
+      "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "",
-      "title_changed": false,
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
       "dates": [],
-      "money": [
-        "\u00a33m"
-      ],
+      "money": [],
       "signals": [],
       "added": [
-        "Skip to content",
-        "About the disability justice fund",
-        "Disabled people and the groups that work with them often lack the resources, connections and skills to create change. Our disability justice fund is changing this.",
-        "The Disability Justice Fund is jointly funded by Trust for London and City Bridge Foundation. Launched in 2022 as a three-year \u00a33m initiative, the fund has grown in size and scope, reflecting the clear value of long-term investment in the disability justice movement. This work is now a core part of Trust for London's 2030 strategy for a fairer London.",
-        "The fund supports Deaf and Disabled People's Organisations (DDPOs) as a contribution to building a stronger, more diverse and sustainable disability justice movement across the capital. Through long-term investment in DDPO-led organising, campaigning and movement building, the disability justice fund aims to strengthen the voices and power of Disabled Londoners most affected by poverty and inequality.",
-        "All of the information you need to know about the disability justice fund can be found on this page."
+        "Please wait while your request is being verified..."
       ],
       "removed": [
-        "Funding for disability justice",
-        "Apply now",
-        "Our vision is for a strong, sustainable and inclusive disability movement in London. One where Disabled people lead lasting change and have the power and resources to shape decisions that affect their lives.",
-        "Disabled people and the groups that work with them often lack the resources, connections and skills to create change. Our Disability justice fund is changing this."
+        "Grants for Good",
+        "Funding for small charities and non-profits",
+        "Grants for Good provides unrestricted funding to small and growing local charities, voluntary groups or social enterprises. We support those making a big impact on people, communities or the environment. Non-profits apply to us, and if successful, flexible grants of \u00a32,000 \u2013 \u00a35,000 are funded by our business partners. To be eligible for our small charity funding, applicants must:",
+        "\ue052Be a UK-based community group, charity, voluntary group or social enterprise"
       ]
     },
     {
-      "id": "essex-nhs-community-health",
-      "name": "NHS Essex Community Health Partnership Fund",
-      "funder": "Essex Community Foundation",
-      "url": "https://www.essexcommunityfoundation.org.uk/2026/10/nhs-essex-community-health-partnership-fund-opens-for-applications/",
+      "id": "key-fund",
+      "name": "Key Fund social investment",
+      "funder": "Key Fund",
+      "url": "https://thekeyfund.co.uk/funding/",
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
       "title_changed": false,
-      "dates": [
-        "4 January 2027"
-      ],
+      "dates": [],
       "money": [],
-      "signals": [
-        "The Essex Community Foundation offices are now closed for the Christmas break.",
-        "Reopening on 4 January 2027."
-      ],
+      "signals": [],
       "added": [
-        "The Essex Community Foundation offices are now closed for the Christmas break.",
-        "Reopening on 4 January 2027."
+        "Please wait while your request is being verified..."
       ],
       "removed": [
-        "Our 2026 Annual Review is Available!",
-        "Click here to read the 30th edition of our Annual Review."
+        "Stuart, Investing in Children",
+        "Getting the support you need",
+        "We can provide investments from \u00a35k to \u00a3300k to community and social enterprises.",
+        "Apply"
+      ]
+    },
+    {
+      "id": "paul-hamlyn-youth",
+      "name": "Paul Hamlyn Foundation \u2014 Youth Fund",
+      "funder": "Paul Hamlyn Foundation",
+      "url": "https://www.phf.org.uk/funding/youth-fund",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Our use of cookies",
+        "We use cookies to help our site function and to understand how we can improve our content.",
+        "Before you choose, you can read more about the cookies we use on our cookies page.",
+        "Skip to main content"
+      ]
+    },
+    {
+      "id": "paul-hamlyn-migration",
+      "name": "Paul Hamlyn Foundation \u2014 Migration Fund",
+      "funder": "Paul Hamlyn Foundation",
+      "url": "https://www.phf.org.uk/funding/migration",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Our use of cookies",
+        "We use cookies to help our site function and to understand how we can improve our content.",
+        "Before you choose, you can read more about the cookies we use on our cookies page.",
+        "Skip to main content"
+      ]
+    },
+    {
+      "id": "city-bridge-economic-change",
+      "name": "Communities Building Economic Change",
+      "funder": "City Bridge Foundation",
+      "url": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to main content",
+        "COOKIE STATUS:",
+        "Cookies on this website",
+        "We've put some small files called cookies on your device to make our site work."
+      ]
+    },
+    {
+      "id": "quartet-express",
+      "name": "Express Grant Programme",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to content",
+        "Home > Apply for funding > Apply for a grant >",
+        "Express Grant Programme",
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
+      ]
+    },
+    {
+      "id": "norfolk-breckland",
+      "name": "Breckland Council Communities Grants",
+      "funder": "Norfolk Community Foundation",
+      "url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Breckland Council Communities Grants 2026/27",
+        "Breckland Council Communities Grants is a funding scheme providing grants of up to \u00a35,000 for groups working in Breckland District.",
+        "Fund details",
+        "The funding is for community projects that can demonstrate their alignment to the priorities of the Breckland Council Communities Grants programme and the Breckland Health and Wellbeing Partnership (see below):"
+      ]
+    },
+    {
+      "id": "bath-west-community-energy-fund",
+      "name": "Bath & West Community Energy Fund",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to content",
+        "Home > Apply for funding > Apply for a grant >",
+        "Bath & West Community Energy Fund",
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
+      ]
+    },
+    {
+      "id": "north-somerset-community-transport-grant",
+      "name": "North Somerset Community Transport Grant",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to content",
+        "Home > Apply for funding > Apply for a grant >",
+        "North Somerset Community Transport Grant",
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
       ]
     },
     {
@@ -916,10 +1066,10 @@
       "name": "Community Wellbeing & Health Fund",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/to-improve-wellbeing-and-health-outcomes-through-community-based-support/",
-      "change": "unreachable",
-      "status": 404,
-      "error": "HTTP 404 Not Found",
-      "note": "",
+      "change": "baseline",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
       "title_changed": false,
       "dates": [],
       "money": [],
