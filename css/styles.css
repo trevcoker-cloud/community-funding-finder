@@ -815,6 +815,7 @@ body.no-scroll { overflow: hidden; }
 @media (max-width: 1080px) {
   .topbar__inner { gap: 14px; }
   .brand__text small { display: none; }
+  .topbar #findFunds, .topbar #checkSources { display: none; }
   .studio__grid { grid-template-columns: 360px minmax(0, 1fr); }
   .studio-teaser { grid-template-columns: 1fr; gap: 30px; padding: 34px; margin-left: 20px; margin-right: 20px; }
 }
@@ -850,6 +851,14 @@ body.no-scroll { overflow: hidden; }
   .studio__controls { border-right: 0; border-bottom: 1px solid var(--line); }
   .studio__output { min-height: 380px; }
   .footer { padding: 22px 20px 28px; }
+}
+
+@media (max-width: 720px) {
+  .topbar__inner { flex-wrap: wrap; }
+  .brand { order: 1; }
+  .topbar .topbar__menu { order: 2; margin-left: auto; }
+  .tabs { order: 3; width: 100%; margin-left: 0; gap: 2px; }
+  .tab { flex: 1; white-space: nowrap; text-align: center; }
 }
 
 @media (max-width: 620px) {
