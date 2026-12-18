@@ -1,24 +1,24 @@
 {
-  "run_at": "2026-12-17T17:45:59+00:00",
-  "date": "2026-12-17",
+  "run_at": "2026-12-18T12:52:46+00:00",
+  "date": "2026-12-18",
   "verified": "2026-10-23",
-  "verified_age_days": 55,
+  "verified_age_days": 56,
   "partial": false,
-  "report": "report-2026-12-17.md",
+  "report": "report-2026-12-18.md",
   "total": 114,
   "counts": {
-    "changed": 9,
-    "baseline": 1,
-    "unchanged": 98,
+    "changed": 12,
+    "baseline": 0,
+    "unchanged": 95,
     "blocked": 4,
-    "unreachable": 2
+    "unreachable": 3
   },
-  "pending_total": 42,
+  "pending_total": 43,
   "pending": [
     {
       "id": "quartet-express",
       "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 5,
+      "runs": 6,
       "dates": [
         "8 December 2026",
         "16 December 2026",
@@ -41,13 +41,13 @@
       "name": "Express Grant Programme",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
-      "last_seen": "2026-12-17T17:45:59+00:00",
+      "last_seen": "2026-12-18T12:52:46+00:00",
       "title_changed": true
     },
     {
       "id": "bath-west-community-energy-fund",
       "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 5,
+      "runs": 6,
       "dates": [
         "8 December 2026",
         "16 December 2026",
@@ -71,13 +71,13 @@
       "name": "Bath & West Community Energy Fund",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
-      "last_seen": "2026-12-17T17:45:59+00:00",
+      "last_seen": "2026-12-18T12:52:46+00:00",
       "title_changed": true
     },
     {
       "id": "north-somerset-community-transport-grant",
       "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 5,
+      "runs": 6,
       "dates": [
         "8 December 2026",
         "16 December 2026",
@@ -96,13 +96,13 @@
       "name": "North Somerset Community Transport Grant",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
-      "last_seen": "2026-12-17T17:45:59+00:00",
+      "last_seen": "2026-12-18T12:52:46+00:00",
       "title_changed": true
     },
     {
       "id": "norfolk-breckland",
       "first_seen": "2026-11-29T15:37:48+00:00",
-      "runs": 6,
+      "runs": 7,
       "dates": [
         "10 December 2026",
         "11 March 2027"
@@ -125,13 +125,13 @@
       "name": "Breckland Council Communities Grants",
       "funder": "Norfolk Community Foundation",
       "url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
-      "last_seen": "2026-12-17T17:45:59+00:00",
+      "last_seen": "2026-12-18T12:52:46+00:00",
       "title_changed": true
     },
     {
       "id": "matthew-good-grants-for-good",
       "first_seen": "2026-11-20T15:30:37+00:00",
-      "runs": 6,
+      "runs": 7,
       "dates": [],
       "money": [
         "\u00a32,000",
@@ -157,13 +157,13 @@
       "name": "Grants for Good",
       "funder": "Matthew Good Foundation",
       "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
-      "last_seen": "2026-12-17T17:45:59+00:00",
+      "last_seen": "2026-12-18T12:52:46+00:00",
       "title_changed": true
     },
     {
       "id": "key-fund",
       "first_seen": "2026-11-18T12:55:33+00:00",
-      "runs": 6,
+      "runs": 7,
       "dates": [],
       "money": [
         "\u00a35k",
@@ -178,13 +178,13 @@
       "name": "Key Fund social investment",
       "funder": "Key Fund",
       "url": "https://thekeyfund.co.uk/funding/",
-      "last_seen": "2026-12-17T17:45:59+00:00",
+      "last_seen": "2026-12-18T12:52:46+00:00",
       "title_changed": false
     },
     {
       "id": "paul-hamlyn-youth",
       "first_seen": "2026-12-16T19:42:09+00:00",
-      "runs": 3,
+      "runs": 4,
       "dates": [],
       "money": [
         "\u00a3150,000",
@@ -199,13 +199,13 @@
       "name": "Paul Hamlyn Foundation \u2014 Youth Fund",
       "funder": "Paul Hamlyn Foundation",
       "url": "https://www.phf.org.uk/funding/youth-fund",
-      "last_seen": "2026-12-17T17:45:59+00:00",
+      "last_seen": "2026-12-18T12:52:46+00:00",
       "title_changed": true
     },
     {
       "id": "paul-hamlyn-migration",
       "first_seen": "2026-12-16T19:42:09+00:00",
-      "runs": 3,
+      "runs": 4,
       "dates": [],
       "money": [
         "\u00a360,000",
@@ -221,13 +221,13 @@
       "name": "Paul Hamlyn Foundation \u2014 Migration Fund",
       "funder": "Paul Hamlyn Foundation",
       "url": "https://www.phf.org.uk/funding/migration",
-      "last_seen": "2026-12-17T17:45:59+00:00",
+      "last_seen": "2026-12-18T12:52:46+00:00",
       "title_changed": true
     },
     {
       "id": "city-bridge-economic-change",
       "first_seen": "2026-12-16T19:42:09+00:00",
-      "runs": 3,
+      "runs": 4,
       "dates": [
         "22 September 2026",
         "3 November 2026",
@@ -260,8 +260,83 @@
       "name": "Communities Building Economic Change",
       "funder": "City Bridge Foundation",
       "url": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
-      "last_seen": "2026-12-17T17:45:59+00:00",
+      "last_seen": "2026-12-18T12:52:46+00:00",
       "title_changed": true
+    },
+    {
+      "id": "unltd-climate-action",
+      "first_seen": "2026-11-23T18:16:48+00:00",
+      "runs": 25,
+      "dates": [
+        "6 January 2027"
+      ],
+      "money": [
+        "\u00a38,000",
+        "\u00a318,000"
+      ],
+      "signals": [
+        "Next round on 6 January 2027 at 10:00 (18 days)",
+        "Submit before deadline",
+        "We assess applications in rounds. Submit before the round closes or capacity is full to be considered.",
+        "Opening Soon"
+      ],
+      "name": "Community Climate Action",
+      "funder": "UnLtd",
+      "url": "https://unltd.org.uk/community-climate-action/",
+      "last_seen": "2026-12-18T12:52:46+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "unltd-awards",
+      "first_seen": "2026-11-23T18:16:48+00:00",
+      "runs": 25,
+      "dates": [
+        "6 January 2027"
+      ],
+      "money": [
+        "\u00a38,000",
+        "\u00a318,000"
+      ],
+      "signals": [
+        "Next round on 6 January 2027 at 10:00 (18 days)",
+        "Submit before deadline",
+        "We assess applications in rounds. Submit before the round closes or capacity is full to be considered.",
+        "Opening Soon"
+      ],
+      "name": "Starting Up and Scaling Up Awards",
+      "funder": "UnLtd",
+      "url": "https://unltd.org.uk/awards/eligibility-criteria/",
+      "last_seen": "2026-12-18T12:52:46+00:00",
+      "title_changed": true
+    },
+    {
+      "id": "cgrf-ni-small",
+      "first_seen": "2026-12-18T12:52:46+00:00",
+      "runs": 1,
+      "dates": [
+        "29 January 2027",
+        "7 January 2027",
+        "12 January 2027",
+        "20 January 2027"
+      ],
+      "money": [
+        "\u00a332 million",
+        "\u00a32,000"
+      ],
+      "signals": [
+        "Applications for the 2027/28 Central Good Relations Fund (CGRF) funding programme are now open. Any awards of funding are subject to the availability of budget.",
+        "Applications for the 2027/28 Central Good Relations Fund (CGRF) funding programme are now open and will close on Friday 29 January 2027 at 4pm.",
+        "Applications to the Central Good Relations Fund 2027/28 for project funding (over \u00a32,000) are now open. Applications for funding should be made using the online application portal.",
+        "The deadline for applications is Friday 29 January 2027 at 4.00pm. However, you must register your organisation by 2pm on Thursday 28 January, to enable access to the online application portal. Any registrations submitted after that time will not be accepted.",
+        "Thursday 7 January 2027 at 10.30am - click here to register: https://events.teams.microsoft.com/event/bee50319-ac45-43cb-b5cf-fd9b2d23d915@e7a13aea-9437-4db7-a22b-cfaa4ce33b6e?source=copyLinkLegacyShareEventDialog",
+        "Tuesday 12 January 2027 at 2pm - click here to register: https://events.teams.microsoft.com/event/1cfe6725-12d6-4ef5-967f-45190ce89e43@e7a13aea-9437-4db7-a22b-cfaa4ce33b6e?source=copyLinkLegacyShareEventDialog",
+        "Wednesday 20 January 2027 at 10.30am - click here to register: https://events.teams.microsoft.com/event/2f3279c8-ae27-47d3-8dc5-1c1ed1814441@e7a13aea-9437-4db7-a22b-cfaa4ce33b6e?source=copyLinkLegacyShareEventDialog"
+      ],
+      "name": "Central Good Relations Fund \u2014 Small Grants",
+      "funder": "The Executive Office (Northern Ireland)",
+      "url": "https://www.executiveoffice-ni.gov.uk/articles/central-good-relations-fund",
+      "last_seen": "2026-12-18T12:52:46+00:00",
+      "title_changed": false
     },
     {
       "id": "essex-nhs-community-health",
@@ -294,42 +369,6 @@
       "funder": "Trust for London",
       "url": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/",
       "last_seen": "2026-12-17T17:43:26+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "unltd-climate-action",
-      "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 24,
-      "dates": [
-        "6 January 2027"
-      ],
-      "money": [
-        "\u00a38,000"
-      ],
-      "signals": [
-        "Next round on 6 January 2027 at 10:00 (19 days)"
-      ],
-      "name": "Community Climate Action",
-      "funder": "UnLtd",
-      "url": "https://unltd.org.uk/community-climate-action/",
-      "last_seen": "2026-12-17T13:12:57+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "unltd-awards",
-      "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 24,
-      "dates": [
-        "6 January 2027"
-      ],
-      "money": [],
-      "signals": [
-        "Next round on 6 January 2027 at 10:00 (19 days)"
-      ],
-      "name": "Starting Up and Scaling Up Awards",
-      "funder": "UnLtd",
-      "url": "https://unltd.org.uk/awards/eligibility-criteria/",
-      "last_seen": "2026-12-17T13:12:57+00:00",
       "title_changed": false
     },
     {
@@ -846,19 +885,116 @@
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "almost no readable text (may be JavaScript-rendered)",
+      "note": "",
       "title_changed": true,
       "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [
-        "Please wait while your request is being verified..."
+      "money": [
+        "\u00a32,000",
+        "\u00a35,000",
+        "\u00a350,000",
+        "\u00a315,000",
+        "\u00a33,500",
+        "\u00a32,500",
+        "\u00a3100,"
       ],
-      "removed": [
+      "signals": [
+        "This programme is very competitive, receiving up to 1000 funding applications in each round. To find out more about eligibility and making the best of your application before applying, please read our eligibility guidance.",
+        "Applications are considered on a quarterly cycle. We award a minimum of one round per quarter, sharing \u00a315,000 in small charity funding between five shortlisted projects. As more businesses join the programme, we\u2019re able to run more rounds and support more charities and non-pr\u2026",
+        "You can apply all year round. Your application will be considered in the next available funding round. Our four application windows run as follows:",
+        "Because we receive a lot of applications, our small team can take time to process them. We can\u2019t commit to an exact award date, but we aim to let you know the outcome within three months of your round\u2019s deadline.",
+        "How each funding round works",
+        "We\u2019ll use everything we\u2019ve learned about your project to build a feature page on our website, which we\u2019ll send you for approval. This page is shared with employees at our partner businesses, who vote for their favourite project. Voting takes place internally, and results aren\u2019\u2026",
+        "As soon as the vote closes, we\u2019ll let you know the outcome and transfer your funding award. The Foundation and our partner businesses will also announce the shortlist and winners on their public platforms.",
+        "Applying is quick and easy, but you\u2019ll still want to make your application stand out \u2013 we receive a lot of applications in every round. Here are some tips to help your application shine:",
+        "Fuse Youth Services is a grassroots charity in Bridlington, East Yorkshire. It offers early support to children and young people aged 8 - 25, so problems do not reach crisis point. Fuse began in 2021 after a local youth organisation closed, and young people chose its name them\u2026",
+        "Caithness Seal Rehab & Release is a volunteer-run seal hospital in the far north of Scotland. It rescues sick, injured and abandoned grey and common seal pups, cares for them and returns them to the sea. Since opening in 2022, the team has rescued 130 pups and released 121"
+      ],
+      "added": [
         "Grants for Good",
         "Funding for small charities and non-profits",
         "Grants for Good provides unrestricted funding to small and growing local charities, voluntary groups or social enterprises. We support those making a big impact on people, communities or the environment. Non-profits apply to us, and if successful, flexible grants of \u00a32,000 \u2013 \u00a35,000 are funded by our business partners. To be eligible for our small charity funding, applicants must:",
-        "\ue052Be a UK-based community group, charity, voluntary group or social enterprise"
+        "\ue052Be a UK-based community group, charity, voluntary group or social enterprise",
+        "\ue052Have an annual income of less than \u00a350,000.",
+        "\ue052Have a bank account in the organisation\u2019s name."
+      ],
+      "removed": [
+        "Please wait while your request is being verified..."
+      ]
+    },
+    {
+      "id": "unltd-climate-action",
+      "name": "Community Climate Action",
+      "funder": "UnLtd",
+      "url": "https://unltd.org.uk/community-climate-action/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "redirected",
+      "title_changed": false,
+      "dates": [
+        "6 January 2027"
+      ],
+      "money": [
+        "\u00a38,000",
+        "\u00a318,000"
+      ],
+      "signals": [
+        "Next round on 6 January 2027 at 10:00 (18 days)",
+        "Submit before deadline",
+        "We assess applications in rounds. Submit before the round closes or capacity is full to be considered.",
+        "Opening Soon"
+      ],
+      "added": [
+        "Next round on 6 January 2027 at 10:00 (18 days)",
+        "Grants and programmes for social entrepreneurs",
+        "Awards",
+        "You have an idea, or you are already creating positive social impact with your venture and are looking to develop. We combine funding and support specifically tailored to you.",
+        "Our Award Winners",
+        "Meet the inspiring entrepreneurs who have received our Awards."
+      ],
+      "removed": [
+        "Next round on 6 January 2027 at 10:00 (19 days)",
+        "Award programme",
+        "Community Climate Action",
+        "Awards of up to \u00a38,000 and support for early-stage social entrepreneurs taking practical climate action in their communities."
+      ]
+    },
+    {
+      "id": "unltd-awards",
+      "name": "Starting Up and Scaling Up Awards",
+      "funder": "UnLtd",
+      "url": "https://unltd.org.uk/awards/eligibility-criteria/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "redirected",
+      "title_changed": true,
+      "dates": [
+        "6 January 2027"
+      ],
+      "money": [
+        "\u00a38,000",
+        "\u00a318,000"
+      ],
+      "signals": [
+        "Next round on 6 January 2027 at 10:00 (18 days)",
+        "Submit before deadline",
+        "We assess applications in rounds. Submit before the round closes or capacity is full to be considered.",
+        "Opening Soon"
+      ],
+      "added": [
+        "Next round on 6 January 2027 at 10:00 (18 days)",
+        "Grants and programmes for social entrepreneurs",
+        "Awards",
+        "You have an idea, or you are already creating positive social impact with your venture and are looking to develop. We combine funding and support specifically tailored to you.",
+        "Our Award Winners",
+        "Meet the inspiring entrepreneurs who have received our Awards."
+      ],
+      "removed": [
+        "Next round on 6 January 2027 at 10:00 (19 days)",
+        "Full Eligibility Criteria",
+        "Want to check through the eligibility criteria before you begin? Here's a detailed breakdown of all eligibility requirements for each Award type.",
+        "Criteria"
       ]
     },
     {
@@ -869,19 +1005,29 @@
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "almost no readable text (may be JavaScript-rendered)",
+      "note": "",
       "title_changed": false,
       "dates": [],
-      "money": [],
+      "money": [
+        "\u00a35k",
+        "\u00a3300k",
+        "\u00a35,000",
+        "\u00a3150,000",
+        "\u00a3150k",
+        "\u00a3250k",
+        "\u00a3100k"
+      ],
       "signals": [],
       "added": [
-        "Please wait while your request is being verified..."
-      ],
-      "removed": [
         "Stuart, Investing in Children",
         "Getting the support you need",
         "We can provide investments from \u00a35k to \u00a3300k to community and social enterprises.",
-        "Apply"
+        "Apply",
+        "We support social enterprises, charitable organisations and small businesses with varying needs, across a wide range of sectors.",
+        "From Birmingham to the borders of Scotland we support organisations who want to make a real impact across a diverse range of sectors including the Arts, Health and Social care, Education, Health, Digital, Eco and Community Development."
+      ],
+      "removed": [
+        "Please wait while your request is being verified..."
       ]
     },
     {
@@ -892,19 +1038,29 @@
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "almost no readable text (may be JavaScript-rendered)",
+      "note": "",
       "title_changed": true,
       "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [
-        "Please wait while your request is being verified..."
+      "money": [
+        "\u00a3150,000",
+        "\u00a3100,000",
+        "\u00a32 million",
+        "\u00a350,000",
+        "\u00a330,000"
       ],
-      "removed": [
+      "signals": [
+        "Deadline: Rolling application cycle"
+      ],
+      "added": [
         "Our use of cookies",
         "We use cookies to help our site function and to understand how we can improve our content.",
         "Before you choose, you can read more about the cookies we use on our cookies page.",
-        "Skip to main content"
+        "Skip to main content",
+        "English",
+        "Cymraeg"
+      ],
+      "removed": [
+        "Please wait while your request is being verified..."
       ]
     },
     {
@@ -915,19 +1071,30 @@
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "almost no readable text (may be JavaScript-rendered)",
+      "note": "",
       "title_changed": true,
       "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [
-        "Please wait while your request is being verified..."
+      "money": [
+        "\u00a360,000",
+        "\u00a350,000",
+        "\u00a3500,000",
+        "\u00a3120,000,"
       ],
-      "removed": [
+      "signals": [
+        "Deadline: Rolling application cycle",
+        "The Migration Fund is open to applications from not-for-profit organisations of any size working anywhere in the UK. Newly established and unincorporated groups are also welcome to apply if they fit our criteria.",
+        "We are committed to addressing historical under-resourcing of smaller community organisations led by and for migrants and diaspora communities. For organisations with an annual turnover of up to \u00a3120,000, we are open to considering grants that cover up to 50% of their annual i\u2026"
+      ],
+      "added": [
         "Our use of cookies",
         "We use cookies to help our site function and to understand how we can improve our content.",
         "Before you choose, you can read more about the cookies we use on our cookies page.",
-        "Skip to main content"
+        "Skip to main content",
+        "English",
+        "Cymraeg"
+      ],
+      "removed": [
+        "Please wait while your request is being verified..."
       ]
     },
     {
@@ -938,19 +1105,90 @@
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "almost no readable text (may be JavaScript-rendered)",
+      "note": "",
       "title_changed": true,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [
-        "Please wait while your request is being verified..."
+      "dates": [
+        "22 September 2026",
+        "3 November 2026",
+        "11 January 2027",
+        "28 February 2027",
+        "16 March 2027"
       ],
-      "removed": [
+      "money": [
+        "\u00a3450,000",
+        "\u00a350,000",
+        "\u00a31.5 million",
+        "\u00a3500,000",
+        "\u00a31.09m",
+        "\u00a315m",
+        "\u00a33.62m",
+        "\u00a32m"
+      ],
+      "signals": [
+        "Currently closed to new applications",
+        "In London, too many people are struggling financially, forced to make hard choices between essentials such as food and heating, and struggling to cover the costs of rent and bills. Low pay, insecure work, and inadequate social security levels mean that incomes are no longer su\u2026",
+        "Our Economic Justice programme is not currently open to applications.",
+        "The first round of our Economic Justice programme, Communities Building Economic Change, offered core and flexible, five-year grants of up to \u00a3450,000 for organisations with an annual income of \u00a350,000 to \u00a31.5 million.",
+        "This funding was open to small- to medium-sized organisations rooted in communities experiencing economic injustice, who:",
+        "Applications opened on 22 September 2026. They closed at 12 noon on 3 November 2026, with 271 applications received.",
+        "We are operating a two-stage assessment process for this funding. Applicants will be notified by 11 January 2027 whether their application will progress to Stage 2 assessment and visits. These will be completed by 28 February 2027.",
+        "We expect to notify Stage 2 applicants by 16 March 2027.",
+        "To develop the first round of Economic Justice funding, we combined research with engagement across the sector. This included conversations with more than 20 key sector organisations, in-depth discussions with more than eight funders and a staff workshop with Partners for a Ne\u2026",
+        "We publish supporting documents from previous rounds to be transparent about how our programmes operate and to help organisations prepare for future funding opportunities. These documents are programme-specific and may be updated before the next round opens."
+      ],
+      "added": [
         "Skip to main content",
         "COOKIE STATUS:",
         "Cookies on this website",
-        "We've put some small files called cookies on your device to make our site work."
+        "We've put some small files called cookies on your device to make our site work.",
+        "We\u2019d also like to use analytics cookies. These send information about how our site is used to a service called Google Analytics. We use this information to improve our site.",
+        "Let us know if this is OK. We\u2019ll use a cookie to save your choice. You can read more about our cookies here before you choose."
+      ],
+      "removed": [
+        "Please wait while your request is being verified..."
+      ]
+    },
+    {
+      "id": "cgrf-ni-small",
+      "name": "Central Good Relations Fund \u2014 Small Grants",
+      "funder": "The Executive Office (Northern Ireland)",
+      "url": "https://www.executiveoffice-ni.gov.uk/articles/central-good-relations-fund",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "",
+      "title_changed": false,
+      "dates": [
+        "29 January 2027",
+        "7 January 2027",
+        "12 January 2027",
+        "20 January 2027"
+      ],
+      "money": [
+        "\u00a332 million",
+        "\u00a32,000"
+      ],
+      "signals": [
+        "Applications for the 2027/28 Central Good Relations Fund (CGRF) funding programme are now open. Any awards of funding are subject to the availability of budget.",
+        "Applications for the 2027/28 Central Good Relations Fund (CGRF) funding programme are now open and will close on Friday 29 January 2027 at 4pm.",
+        "Applications to the Central Good Relations Fund 2027/28 for project funding (over \u00a32,000) are now open. Applications for funding should be made using the online application portal.",
+        "The deadline for applications is Friday 29 January 2027 at 4.00pm. However, you must register your organisation by 2pm on Thursday 28 January, to enable access to the online application portal. Any registrations submitted after that time will not be accepted.",
+        "Thursday 7 January 2027 at 10.30am - click here to register: https://events.teams.microsoft.com/event/bee50319-ac45-43cb-b5cf-fd9b2d23d915@e7a13aea-9437-4db7-a22b-cfaa4ce33b6e?source=copyLinkLegacyShareEventDialog",
+        "Tuesday 12 January 2027 at 2pm - click here to register: https://events.teams.microsoft.com/event/1cfe6725-12d6-4ef5-967f-45190ce89e43@e7a13aea-9437-4db7-a22b-cfaa4ce33b6e?source=copyLinkLegacyShareEventDialog",
+        "Wednesday 20 January 2027 at 10.30am - click here to register: https://events.teams.microsoft.com/event/2f3279c8-ae27-47d3-8dc5-1c1ed1814441@e7a13aea-9437-4db7-a22b-cfaa4ce33b6e?source=copyLinkLegacyShareEventDialog"
+      ],
+      "added": [
+        "Applications for the 2027/28 Central Good Relations Fund (CGRF) funding programme are now open. Any awards of funding are subject to the availability of budget.",
+        "From 2016 to 2026/27, over \u00a332 million has been awarded to support over 1,000 projects across Northern Ireland which has impacted on over 367,000 people. These CGRF projects with a good relations focus also include a wide range of activities such as sport, music, drama, arts and crafts, to engage with and make a difference in local communities whilst contributing to peace building and reconciliation. In addition, these projects provide important opportunities to develop new skills, gain qualifications, build self-confidence, develop new friendships, and to celebrate and embrace cultural diversity.",
+        "2027/28 Central Good Relations Fund \u2013 Project Funding (over \u00a32,000)",
+        "Applications for the 2027/28 Central Good Relations Fund (CGRF) funding programme are now open and will close on Friday 29 January 2027 at 4pm.",
+        "Applications should be made via the online portal.",
+        "To enable you to access the portal, you must firstly register your organisation. However, if you have previously registered, you DO NOT have to register again."
+      ],
+      "removed": [
+        "From 2016 to 2025/26, over \u00a330.5 million has been awarded to support more than 950 projects across Northern Ireland which has impacted on over 320,000 people. These CGRF projects with a good relations focus also include a wide range of activities such as sport, music, drama, arts and crafts, to engage with and make a difference in local communities whilst contributing to peace building and reconciliation. In addition, these projects provide important opportunities to develop new skills, gain qualifications, build self-confidence, develop new friendships, and to celebrate and embrace cultural diversity.",
+        "2026/27 Central Good Relations Fund \u2013 Project Funding (over \u00a32,000)",
+        "Applications for the 2026/27 Central Good Relations Fund (CGRF) funding programme are now closed."
       ]
     },
     {
@@ -961,19 +1199,37 @@
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "almost no readable text (may be JavaScript-rendered)",
+      "note": "",
       "title_changed": true,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [
-        "Please wait while your request is being verified..."
+      "dates": [
+        "1 May 2026",
+        "17 December 2026",
+        "16 December 2026",
+        "8 December 2026"
       ],
-      "removed": [
+      "money": [
+        "\u00a35,000",
+        "\u00a34,000",
+        "\u00a31 million",
+        "\u00a30.5 million"
+      ],
+      "signals": [
+        "This grant programme is open for applications all year.",
+        "Please note that we have updated some of the criteria for the Express programme, effective from 1 May 2026. Please familiarise yourself with the Guide for Applicants before applying.",
+        "17 December 2026",
+        "16 December 2026",
+        "8 December 2026"
+      ],
+      "added": [
         "Skip to content",
         "Home > Apply for funding > Apply for a grant >",
         "Express Grant Programme",
-        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS",
+        "This grant programme is open for applications all year.",
+        "Maximum grant awarded:"
+      ],
+      "removed": [
+        "Please wait while your request is being verified..."
       ]
     },
     {
@@ -984,19 +1240,36 @@
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "almost no readable text (may be JavaScript-rendered)",
+      "note": "",
       "title_changed": true,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [
-        "Please wait while your request is being verified..."
+      "dates": [
+        "11 March 2027"
       ],
-      "removed": [
+      "money": [
+        "\u00a35,000",
+        "\u00a384,000"
+      ],
+      "signals": [
+        "Please note: match funding is no longer required for this programme; groups can apply for their total project cost, or part of their project cost, up to a maximum of \u00a35,000.",
+        "Deadline: Thursday 16th July (decisions expected September).",
+        "Deadline: Thursday 15th October (decisions expected December).",
+        "Deadline: Thursday 10th December (decisions expected February).",
+        "Deadline: Thursday 11th March (decisions expected May).",
+        "Please ensure that your application is submitted with all of the required supporting information by the deadline. Applications which are incomplete at the closing date will be deferred until they are complete and may not therefore receive a decision in line with the timescale\u2026",
+        "Open",
+        "Deadline",
+        "11 March 2027 \u2013 5:00pm"
+      ],
+      "added": [
         "Breckland Council Communities Grants 2026/27",
         "Breckland Council Communities Grants is a funding scheme providing grants of up to \u00a35,000 for groups working in Breckland District.",
         "Fund details",
-        "The funding is for community projects that can demonstrate their alignment to the priorities of the Breckland Council Communities Grants programme and the Breckland Health and Wellbeing Partnership (see below):"
+        "The funding is for community projects that can demonstrate their alignment to the priorities of the Breckland Council Communities Grants programme and the Breckland Health and Wellbeing Partnership (see below):",
+        "Breckland Council Communities Grants Priorities:",
+        "To address vulnerability and work with the most disadvantaged members of our communities to improve their life chances, with a focus on:"
+      ],
+      "removed": [
+        "Please wait while your request is being verified..."
       ]
     },
     {
@@ -1007,19 +1280,38 @@
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "almost no readable text (may be JavaScript-rendered)",
+      "note": "",
       "title_changed": true,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [
-        "Please wait while your request is being verified..."
+      "dates": [
+        "17 December 2026",
+        "16 December 2026",
+        "8 December 2026"
       ],
-      "removed": [
+      "money": [
+        "\u00a35,000"
+      ],
+      "signals": [
+        "This grant programme is currently closed to applications.",
+        "Opening Date:",
+        "Closing Date:",
+        "Please note: The funds available for this programme are limited, so we can\u2019t approve every application. In the previous 2025 round, 25% of the applications received were successful.",
+        "The Bath & West Community Energy Fund Grant Programme is open to groups or projects working in Bath and the surrounding area. It is particularly targeted at small organisations with charitable aims. You do not have to be an energy or environmental group. Applications from proj\u2026",
+        "Apply online using the link below (The link is only visible when the grant programme is open). You can return to your online application form as many times as you like. However, please save the form as you go along. We encourage you to read the guidelines before applying. Also\u2026",
+        "We will email you the panel\u2019s decision within 8 weeks of the closing date.",
+        "17 December 2026",
+        "16 December 2026",
+        "8 December 2026"
+      ],
+      "added": [
         "Skip to content",
         "Home > Apply for funding > Apply for a grant >",
         "Bath & West Community Energy Fund",
-        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS",
+        "This grant programme is currently closed to applications.",
+        "Opening Date:"
+      ],
+      "removed": [
+        "Please wait while your request is being verified..."
       ]
     },
     {
@@ -1030,19 +1322,33 @@
       "change": "changed",
       "status": 200,
       "error": "",
-      "note": "almost no readable text (may be JavaScript-rendered)",
+      "note": "",
       "title_changed": true,
-      "dates": [],
-      "money": [],
-      "signals": [],
-      "added": [
-        "Please wait while your request is being verified..."
+      "dates": [
+        "17 December 2026",
+        "16 December 2026",
+        "8 December 2026"
       ],
-      "removed": [
+      "money": [
+        "\u00a320",
+        "\u00a3500"
+      ],
+      "signals": [
+        "This grant programme is open for applications all year.",
+        "17 December 2026",
+        "16 December 2026",
+        "8 December 2026"
+      ],
+      "added": [
         "Skip to content",
         "Home > Apply for funding > Apply for a grant >",
         "North Somerset Community Transport Grant",
-        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS",
+        "This grant programme is open for applications all year.",
+        "Maximum grant awarded:"
+      ],
+      "removed": [
+        "Please wait while your request is being verified..."
       ]
     },
     {
@@ -1066,10 +1372,10 @@
       "name": "Community Wellbeing & Health Fund",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/to-improve-wellbeing-and-health-outcomes-through-community-based-support/",
-      "change": "baseline",
-      "status": 200,
-      "error": "",
-      "note": "almost no readable text (may be JavaScript-rendered)",
+      "change": "unreachable",
+      "status": 404,
+      "error": "HTTP 404 Not Found",
+      "note": "",
       "title_changed": false,
       "dates": [],
       "money": [],
@@ -1147,151 +1453,151 @@
       "id": "acw-major-productions",
       "name": "Major Productions",
       "closes": "2026-11-18",
-      "problem": "deadline passed 29 days ago"
+      "problem": "deadline passed 30 days ago"
     },
     {
       "id": "matthew-good-grants-for-good",
       "name": "Grants for Good",
       "closes": "2026-12-15",
-      "problem": "deadline passed 2 days ago"
+      "problem": "deadline passed 3 days ago"
     },
     {
       "id": "unltd-awards",
       "name": "Starting Up and Scaling Up Awards",
       "closes": "2026-11-30",
-      "problem": "deadline passed 17 days ago"
+      "problem": "deadline passed 18 days ago"
     },
     {
       "id": "forest-of-dean-startup",
       "name": "Business Start Up Grant",
       "closes": "2026-11-19",
-      "problem": "deadline passed 28 days ago"
+      "problem": "deadline passed 29 days ago"
     },
     {
       "id": "leathersellers-small-grants",
       "name": "The Leathersellers \u2014 Small Grants Programme",
       "closes": "2026-12-10",
-      "problem": "deadline passed 7 days ago"
+      "problem": "deadline passed 8 days ago"
     },
     {
       "id": "city-bridge-economic-change",
       "name": "Communities Building Economic Change",
       "closes": "2026-11-03",
-      "problem": "deadline passed 44 days ago"
+      "problem": "deadline passed 45 days ago"
     },
     {
       "id": "acni-small-capital",
       "name": "Arts Council of Northern Ireland \u2014 Small Capital Grants",
       "closes": "2026-11-16",
-      "problem": "deadline passed 31 days ago"
+      "problem": "deadline passed 32 days ago"
     },
     {
       "id": "rosa-voices-frontline",
       "name": "Rosa \u2014 Voices from the Frontline",
       "closes": "2026-11-16",
-      "problem": "deadline passed 31 days ago"
+      "problem": "deadline passed 32 days ago"
     },
     {
       "id": "heritage-grants-large",
       "name": "National Lottery Heritage Grants \u00a3250,000\u2013\u00a310m",
       "closes": "2026-11-12",
-      "problem": "deadline passed 35 days ago"
+      "problem": "deadline passed 36 days ago"
     },
     {
       "id": "cfni-foyle",
       "name": "The Foyle Foundation Fund",
       "closes": "2026-11-16",
-      "problem": "deadline passed 31 days ago"
+      "problem": "deadline passed 32 days ago"
     },
     {
       "id": "essex-nhs-community-health",
       "name": "NHS Essex Community Health Partnership Fund",
       "closes": "2026-11-25",
-      "problem": "deadline passed 22 days ago"
+      "problem": "deadline passed 23 days ago"
     },
     {
       "id": "norfolk-breckland",
       "name": "Breckland Council Communities Grants",
       "closes": "2026-12-10",
-      "problem": "deadline passed 7 days ago"
+      "problem": "deadline passed 8 days ago"
     },
     {
       "id": "spen-community-benefit",
       "name": "SP Energy Networks Community Benefit Programme",
       "closes": "2026-11-06",
-      "problem": "deadline passed 41 days ago"
+      "problem": "deadline passed 42 days ago"
     },
     {
       "id": "oglesby-climate-action",
       "name": "Spotlight: Local Climate Action",
       "closes": "2026-11-03",
-      "problem": "deadline passed 44 days ago"
+      "problem": "deadline passed 45 days ago"
     },
     {
       "id": "sylvia-waddilove",
       "name": "Sylvia Waddilove Foundation UK Grants",
       "closes": "2026-10-30",
-      "problem": "deadline passed 48 days ago"
+      "problem": "deadline passed 49 days ago"
     },
     {
       "id": "create-and-engage",
       "name": "Create and Engage",
       "closes": "2026-12-16",
-      "problem": "deadline passed 1 day ago"
+      "problem": "deadline passed 2 days ago"
     },
     {
       "id": "voices-from-the-frontline",
       "name": "Voices from the Frontline",
       "closes": "2026-11-16",
-      "problem": "deadline passed 31 days ago"
+      "problem": "deadline passed 32 days ago"
     },
     {
       "id": "bath-west-community-energy-fund",
       "name": "Bath & West Community Energy Fund",
       "closes": "2026-10-29",
-      "problem": "deadline passed 49 days ago"
+      "problem": "deadline passed 50 days ago"
     },
     {
       "id": "brockaghboy-community-benefit-fund",
       "name": "Brockaghboy Community Benefit Fund",
       "closes": "2026-11-05",
-      "problem": "deadline passed 42 days ago"
+      "problem": "deadline passed 43 days ago"
     },
     {
       "id": "community-wellbeing-health-fund",
       "name": "Community Wellbeing & Health Fund",
       "closes": "2026-11-02",
-      "problem": "deadline passed 45 days ago"
+      "problem": "deadline passed 46 days ago"
     },
     {
       "id": "oak-grants",
       "name": "Oak Grants",
       "closes": "2026-12-11",
-      "problem": "deadline passed 6 days ago"
+      "problem": "deadline passed 7 days ago"
     },
     {
       "id": "rathsherry-community-benefit-fund",
       "name": "Rathsherry Community Benefit Fund",
       "closes": "2026-12-03",
-      "problem": "deadline passed 14 days ago"
+      "problem": "deadline passed 15 days ago"
     },
     {
       "id": "jean-sainsbury-animal-welfare-trust",
       "name": "Jean Sainsbury Animal Welfare Trust",
       "closes": "2026-12-01",
-      "problem": "deadline passed 16 days ago"
+      "problem": "deadline passed 17 days ago"
     },
     {
       "id": "severn-trent-core-funding",
       "name": "Severn Trent: Core funding",
       "closes": "2026-11-30",
-      "problem": "deadline passed 17 days ago"
+      "problem": "deadline passed 18 days ago"
     },
     {
       "id": "funding-for-local-charities-from-boots-charitabl",
       "name": "Funding for local charities from Boots Charitable Trust",
       "closes": "2026-11-30",
-      "problem": "deadline passed 17 days ago"
+      "problem": "deadline passed 18 days ago"
     }
   ]
 }

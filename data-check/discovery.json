@@ -1893,8 +1893,64 @@
       "seed": "https://www.nottinghamcvs.co.uk/news-and-events/news-articles?tid%5B12%5D=12&page=0",
       "first_seen": "2026-12-16T19:41:44+00:00",
       "last_checked": "2026-12-16T19:41:44+00:00"
+    },
+    "https://unltd.org.uk/awards/grants/starting-up": {
+      "status": "rejected",
+      "reason": "the page looks aimed at individuals rather than organisations",
+      "label": "Up to \u00a38,000 Can be used for: Social venture costs",
+      "seed": "https://unltd.org.uk/community-climate-action/",
+      "first_seen": "2026-12-18T12:52:05+00:00",
+      "last_checked": "2026-12-18T12:52:05+00:00"
+    },
+    "https://unltd.org.uk/awards/starting-up-millennium-awards-trust-award": {
+      "status": "rejected",
+      "reason": "the page looks aimed at individuals rather than organisations",
+      "label": "View eligibility criteria",
+      "seed": "https://unltd.org.uk/community-climate-action/",
+      "first_seen": "2026-12-18T12:52:05+00:00",
+      "last_checked": "2026-12-18T12:52:05+00:00"
+    },
+    "https://unltd.org.uk/awards/starting-up-funding-futures-award": {
+      "status": "rejected",
+      "reason": "the page looks aimed at individuals rather than organisations",
+      "label": "View eligibility criteria",
+      "seed": "https://unltd.org.uk/community-climate-action/",
+      "first_seen": "2026-12-18T12:52:05+00:00",
+      "last_checked": "2026-12-18T12:52:05+00:00"
+    },
+    "https://unltd.org.uk/awards/grants/scaling-up": {
+      "status": "rejected",
+      "reason": "the page looks aimed at individuals rather than organisations",
+      "label": "Up to \u00a318,000 Can be used for: Social venture costs Social entrepreneur living costs",
+      "seed": "https://unltd.org.uk/community-climate-action/",
+      "first_seen": "2026-12-18T12:52:05+00:00",
+      "last_checked": "2026-12-18T12:52:05+00:00"
+    },
+    "https://unltd.org.uk/awards/scaling-up-millennium-awards-trust-award": {
+      "status": "rejected",
+      "reason": "the page looks aimed at individuals rather than organisations",
+      "label": "View eligibility criteria",
+      "seed": "https://unltd.org.uk/community-climate-action/",
+      "first_seen": "2026-12-18T12:52:05+00:00",
+      "last_checked": "2026-12-18T12:52:05+00:00"
+    },
+    "https://unltd.org.uk/awards/scaling-up-funding-futures-award": {
+      "status": "rejected",
+      "reason": "the page looks aimed at individuals rather than organisations",
+      "label": "View eligibility criteria",
+      "seed": "https://unltd.org.uk/community-climate-action/",
+      "first_seen": "2026-12-18T12:52:05+00:00",
+      "last_checked": "2026-12-18T12:52:05+00:00"
+    },
+    "https://dttselfserve.nidirect.gov.uk/secure": {
+      "status": "rejected",
+      "reason": "almost no readable text (JavaScript-rendered or a stub page)",
+      "label": "Already Registered? Login to apply for a 2027/28 CGRF grant",
+      "seed": "https://www.executiveoffice-ni.gov.uk/articles/central-good-relations-fund",
+      "first_seen": "2026-12-18T12:52:05+00:00",
+      "last_checked": "2026-12-18T12:52:05+00:00"
     }
   },
-  "last_run": "2026-12-17T17:45:40+00:00",
+  "last_run": "2026-12-18T12:52:05+00:00",
   "added_total": 55
 }
