@@ -1949,8 +1949,40 @@
       "seed": "https://www.executiveoffice-ni.gov.uk/articles/central-good-relations-fund",
       "first_seen": "2026-12-18T12:52:05+00:00",
       "last_checked": "2026-12-18T12:52:05+00:00"
+    },
+    "https://unltd.org.uk/awards/programmes/funding-futures": {
+      "status": "rejected",
+      "reason": "the page looks aimed at individuals rather than organisations",
+      "label": "Funding Futures",
+      "seed": "https://unltd.org.uk/community-climate-action/",
+      "first_seen": "2026-12-19T12:17:08+00:00",
+      "last_checked": "2026-12-19T12:17:08+00:00"
+    },
+    "https://unltd.org.uk/awards/programmes/fostering-innovation": {
+      "status": "rejected",
+      "reason": "the page looks aimed at individuals rather than organisations",
+      "label": "Fostering Innovation",
+      "seed": "https://unltd.org.uk/community-climate-action/",
+      "first_seen": "2026-12-19T12:17:08+00:00",
+      "last_checked": "2026-12-19T12:17:08+00:00"
+    },
+    "https://unltd.org.uk/awards/millennium-awards-trust-starting-up-award": {
+      "status": "rejected",
+      "reason": "the page looks aimed at individuals rather than organisations",
+      "label": "View eligibility criteria",
+      "seed": "https://unltd.org.uk/community-climate-action/",
+      "first_seen": "2026-12-19T12:17:08+00:00",
+      "last_checked": "2026-12-19T12:17:08+00:00"
+    },
+    "https://unltd.org.uk/awards/millennium-awards-trust-scaling-up-award": {
+      "status": "rejected",
+      "reason": "the page looks aimed at individuals rather than organisations",
+      "label": "View eligibility criteria",
+      "seed": "https://unltd.org.uk/community-climate-action/",
+      "first_seen": "2026-12-19T12:17:08+00:00",
+      "last_checked": "2026-12-19T12:17:08+00:00"
     }
   },
-  "last_run": "2026-12-18T12:52:05+00:00",
+  "last_run": "2026-12-19T12:17:08+00:00",
   "added_total": 55
 }
