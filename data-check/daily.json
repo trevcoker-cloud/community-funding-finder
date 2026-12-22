@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-22T14:08:32+00:00",
+  "run_at": "2026-12-22T17:49:42+00:00",
   "date": "2026-12-22",
-  "duration_s": 52.9,
+  "duration_s": 48.7,
   "added": [],
   "queued": [],
   "queued_total": 0,
@@ -9,14 +9,14 @@
   "check": {
     "total": 114,
     "counts": {
-      "changed": 6,
+      "changed": 2,
       "baseline": 0,
-      "unchanged": 101,
+      "unchanged": 105,
       "blocked": 4,
       "unreachable": 3
     },
     "report": "report-2026-12-22.md",
-    "run_at": "2026-12-22T14:08:59+00:00",
+    "run_at": "2026-12-22T17:50:07+00:00",
     "verified": "2026-10-23"
   },
   "notes": []
