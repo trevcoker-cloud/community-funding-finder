@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-23T08:41:23+00:00",
+  "run_at": "2026-12-23T13:54:56+00:00",
   "date": "2026-12-23",
   "verified": "2026-10-23",
   "verified_age_days": 61,
@@ -7,18 +7,18 @@
   "report": "report-2026-12-23.md",
   "total": 114,
   "counts": {
-    "changed": 1,
-    "baseline": 0,
-    "unchanged": 106,
-    "blocked": 4,
-    "unreachable": 3
+    "changed": 11,
+    "baseline": 1,
+    "unchanged": 93,
+    "blocked": 7,
+    "unreachable": 2
   },
   "pending_total": 33,
   "pending": [
     {
       "id": "unltd-climate-action",
       "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 31,
+      "runs": 32,
       "dates": [
         "6 January 2027",
         "6 Jan 2027",
@@ -36,23 +36,18 @@
         "\u00a33.3 million"
       ],
       "signals": [
-        "Applications for this programme are currently closed but will reopen in January 2027.",
-        "For our initial rounds of applications, including those opening in January 2027, we'll be focusing on founders who are at the ideas stage, or who have been trading for less than one year.",
-        "Opportunities for founders at a later stage, including those who have already been creating impact for over a year, will open later in 2027.",
-        "This programme is open till July 2028.",
-        "Tuesday 12 January 2027, 12:30 - 1:30pm: Community Climate Action Programme Information Session",
-        "Thursday 21 January 2027, 12:30 - 1:30pm: Community Climate Action Programme Information Session"
+        "Next round on 6 January 2027 at 09:00 (13 days)"
       ],
       "name": "Community Climate Action",
       "funder": "UnLtd",
       "url": "https://unltd.org.uk/community-climate-action/",
-      "last_seen": "2026-12-23T08:41:23+00:00",
+      "last_seen": "2026-12-23T13:54:56+00:00",
       "title_changed": false
     },
     {
       "id": "unltd-awards",
       "first_seen": "2026-11-23T18:16:48+00:00",
-      "runs": 30,
+      "runs": 31,
       "dates": [
         "6 January 2027",
         "6 Jan 2027",
@@ -69,18 +64,18 @@
         "\u00a3250,000"
       ],
       "signals": [
-        "Next round on 6 January 2027 at 09:00 (14 days)"
+        "Next round on 6 January 2027 at 09:00 (13 days)"
       ],
       "name": "Starting Up and Scaling Up Awards",
       "funder": "UnLtd",
       "url": "https://unltd.org.uk/awards/eligibility-criteria/",
-      "last_seen": "2026-12-22T17:50:07+00:00",
+      "last_seen": "2026-12-23T13:54:56+00:00",
       "title_changed": false
     },
     {
       "id": "quartet-express",
       "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 9,
+      "runs": 10,
       "dates": [
         "8 December 2026",
         "16 December 2026",
@@ -102,13 +97,13 @@
       "name": "Express Grant Programme",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
-      "last_seen": "2026-12-22T14:08:59+00:00",
-      "title_changed": false
+      "last_seen": "2026-12-23T13:54:56+00:00",
+      "title_changed": true
     },
     {
       "id": "bath-west-community-energy-fund",
       "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 9,
+      "runs": 10,
       "dates": [
         "8 December 2026",
         "16 December 2026",
@@ -126,13 +121,13 @@
       "name": "Bath & West Community Energy Fund",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
-      "last_seen": "2026-12-22T14:08:59+00:00",
-      "title_changed": false
+      "last_seen": "2026-12-23T13:54:56+00:00",
+      "title_changed": true
     },
     {
       "id": "north-somerset-community-transport-grant",
       "first_seen": "2026-12-08T18:35:18+00:00",
-      "runs": 9,
+      "runs": 10,
       "dates": [
         "8 December 2026",
         "16 December 2026",
@@ -151,28 +146,13 @@
       "name": "North Somerset Community Transport Grant",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
-      "last_seen": "2026-12-22T14:08:59+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "acw-major-productions",
-      "first_seen": "2026-12-22T14:08:59+00:00",
-      "runs": 1,
-      "dates": [],
-      "money": [],
-      "signals": [
-        "The deadline for applications this year was:"
-      ],
-      "name": "Major Productions",
-      "funder": "Arts Council of Wales",
-      "url": "https://arts.wales/funding/organisations/major-productions",
-      "last_seen": "2026-12-22T14:08:59+00:00",
-      "title_changed": false
+      "last_seen": "2026-12-23T13:54:56+00:00",
+      "title_changed": true
     },
     {
       "id": "norfolk-breckland",
       "first_seen": "2026-11-29T15:37:48+00:00",
-      "runs": 9,
+      "runs": 10,
       "dates": [
         "10 December 2026",
         "11 March 2027"
@@ -195,13 +175,13 @@
       "name": "Breckland Council Communities Grants",
       "funder": "Norfolk Community Foundation",
       "url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
-      "last_seen": "2026-12-21T15:31:23+00:00",
+      "last_seen": "2026-12-23T13:54:56+00:00",
       "title_changed": true
     },
     {
       "id": "paul-hamlyn-youth",
       "first_seen": "2026-12-16T19:42:09+00:00",
-      "runs": 6,
+      "runs": 7,
       "dates": [],
       "money": [
         "\u00a3150,000",
@@ -216,13 +196,13 @@
       "name": "Paul Hamlyn Foundation \u2014 Youth Fund",
       "funder": "Paul Hamlyn Foundation",
       "url": "https://www.phf.org.uk/funding/youth-fund",
-      "last_seen": "2026-12-21T15:31:23+00:00",
+      "last_seen": "2026-12-23T13:54:56+00:00",
       "title_changed": true
     },
     {
       "id": "paul-hamlyn-migration",
       "first_seen": "2026-12-16T19:42:09+00:00",
-      "runs": 6,
+      "runs": 7,
       "dates": [],
       "money": [
         "\u00a360,000",
@@ -238,13 +218,13 @@
       "name": "Paul Hamlyn Foundation \u2014 Migration Fund",
       "funder": "Paul Hamlyn Foundation",
       "url": "https://www.phf.org.uk/funding/migration",
-      "last_seen": "2026-12-21T15:31:23+00:00",
+      "last_seen": "2026-12-23T13:54:56+00:00",
       "title_changed": true
     },
     {
       "id": "city-bridge-economic-change",
       "first_seen": "2026-12-16T19:42:09+00:00",
-      "runs": 6,
+      "runs": 7,
       "dates": [
         "22 September 2026",
         "3 November 2026",
@@ -277,13 +257,13 @@
       "name": "Communities Building Economic Change",
       "funder": "City Bridge Foundation",
       "url": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
-      "last_seen": "2026-12-21T15:31:23+00:00",
+      "last_seen": "2026-12-23T13:54:56+00:00",
       "title_changed": true
     },
     {
       "id": "key-fund",
       "first_seen": "2026-12-20T12:25:44+00:00",
-      "runs": 2,
+      "runs": 3,
       "dates": [],
       "money": [
         "\u00a35k",
@@ -298,28 +278,13 @@
       "name": "Key Fund social investment",
       "funder": "Key Fund",
       "url": "https://thekeyfund.co.uk/funding/",
-      "last_seen": "2026-12-21T15:31:23+00:00",
-      "title_changed": false
-    },
-    {
-      "id": "trust-for-london-disability",
-      "first_seen": "2026-12-17T17:43:26+00:00",
-      "runs": 2,
-      "dates": [],
-      "money": [
-        "\u00a33m"
-      ],
-      "signals": [],
-      "name": "Disability Justice Fund",
-      "funder": "Trust for London",
-      "url": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/",
-      "last_seen": "2026-12-21T15:31:23+00:00",
+      "last_seen": "2026-12-23T13:54:56+00:00",
       "title_changed": false
     },
     {
       "id": "matthew-good-grants-for-good",
       "first_seen": "2026-12-21T15:31:23+00:00",
-      "runs": 1,
+      "runs": 2,
       "dates": [],
       "money": [
         "\u00a32,000",
@@ -345,8 +310,38 @@
       "name": "Grants for Good",
       "funder": "Matthew Good Foundation",
       "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
-      "last_seen": "2026-12-21T15:31:23+00:00",
+      "last_seen": "2026-12-23T13:54:56+00:00",
       "title_changed": true
+    },
+    {
+      "id": "acw-major-productions",
+      "first_seen": "2026-12-22T14:08:59+00:00",
+      "runs": 1,
+      "dates": [],
+      "money": [],
+      "signals": [
+        "The deadline for applications this year was:"
+      ],
+      "name": "Major Productions",
+      "funder": "Arts Council of Wales",
+      "url": "https://arts.wales/funding/organisations/major-productions",
+      "last_seen": "2026-12-22T14:08:59+00:00",
+      "title_changed": false
+    },
+    {
+      "id": "trust-for-london-disability",
+      "first_seen": "2026-12-17T17:43:26+00:00",
+      "runs": 2,
+      "dates": [],
+      "money": [
+        "\u00a33m"
+      ],
+      "signals": [],
+      "name": "Disability Justice Fund",
+      "funder": "Trust for London",
+      "url": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/",
+      "last_seen": "2026-12-21T15:31:23+00:00",
+      "title_changed": false
     },
     {
       "id": "cgrf-ni-small",
@@ -715,6 +710,29 @@
       "removed": []
     },
     {
+      "id": "matthew-good-grants-for-good",
+      "name": "Grants for Good",
+      "funder": "Matthew Good Foundation",
+      "url": "https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Grants for Good",
+        "Funding for small charities and non-profits",
+        "Grants for Good provides unrestricted funding to small and growing local charities, voluntary groups or social enterprises. We support those making a big impact on people, communities or the environment. Non-profits apply to us, and if successful, flexible grants of \u00a32,000 \u2013 \u00a35,000 are funded by our business partners. To be eligible for our small charity funding, applicants must:",
+        "\ue052Be a UK-based community group, charity, voluntary group or social enterprise"
+      ]
+    },
+    {
       "id": "unltd-climate-action",
       "name": "Community Climate Action",
       "funder": "UnLtd",
@@ -725,31 +743,273 @@
       "note": "redirected",
       "title_changed": false,
       "dates": [
-        "12 January 2027",
-        "21 January 2027"
+        "6 January 2027"
       ],
-      "money": [
-        "\u00a3250,000",
-        "\u00a33.3 million"
-      ],
+      "money": [],
       "signals": [
-        "Applications for this programme are currently closed but will reopen in January 2027.",
-        "For our initial rounds of applications, including those opening in January 2027, we'll be focusing on founders who are at the ideas stage, or who have been trading for less than one year.",
-        "Opportunities for founders at a later stage, including those who have already been creating impact for over a year, will open later in 2027.",
-        "This programme is open till July 2028.",
-        "Tuesday 12 January 2027, 12:30 - 1:30pm: Community Climate Action Programme Information Session",
-        "Thursday 21 January 2027, 12:30 - 1:30pm: Community Climate Action Programme Information Session"
+        "Next round on 6 January 2027 at 09:00 (13 days)"
       ],
       "added": [
-        "Applications for this programme are currently closed but will reopen in January 2027.",
-        "Climate change is affecting communities unequally \u2013 but the people most impacted are often the least represented in climate action and funding.",
-        "Rooted in their communities, social entrepreneurs can bring valuable first-hand insight to the climate-related challenges people face and help create the sustainable, lasting action we need.",
-        "What we\u2019re looking forLink to this section",
-        "We\u2019re supporting founders across the UK who are helping people cut their carbon emissions and improve wellbeing, targeting one or more of our key focus areas: transport, home energy, sustainable food, and reduced waste and consumption.",
-        "While it\u2019s easy to feel powerless, the government estimates that 60% of the emissions savings required to achieve \u2018net zero\u2019 can be met through changes in consumer behaviour. That\u2019s why we\u2019re focusing on these four target areas and supporting social entrepreneurs who inspire people to make these changes, in ways that benefit them and their local communities."
+        "Next round on 6 January 2027 at 09:00 (13 days)"
       ],
       "removed": [
-        "Climate change is affecting communities unequally \u2013 but the people most impacted are often the least represented in climate action and funding. Rooted in their communities, social entrepreneurs can bring valuable first-hand insight to the climate-related challenges people face and help create the sustainable, lasting action we need."
+        "Next round on 6 January 2027 at 09:00 (14 days)"
+      ]
+    },
+    {
+      "id": "unltd-awards",
+      "name": "Starting Up and Scaling Up Awards",
+      "funder": "UnLtd",
+      "url": "https://unltd.org.uk/awards/eligibility-criteria/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "redirected",
+      "title_changed": false,
+      "dates": [
+        "6 January 2027"
+      ],
+      "money": [],
+      "signals": [
+        "Next round on 6 January 2027 at 09:00 (13 days)"
+      ],
+      "added": [
+        "Next round on 6 January 2027 at 09:00 (13 days)"
+      ],
+      "removed": [
+        "Next round on 6 January 2027 at 09:00 (14 days)"
+      ]
+    },
+    {
+      "id": "key-fund",
+      "name": "Key Fund social investment",
+      "funder": "Key Fund",
+      "url": "https://thekeyfund.co.uk/funding/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": false,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Stuart, Investing in Children",
+        "Getting the support you need",
+        "We can provide investments from \u00a35k to \u00a3300k to community and social enterprises.",
+        "Apply"
+      ]
+    },
+    {
+      "id": "paul-hamlyn-youth",
+      "name": "Paul Hamlyn Foundation \u2014 Youth Fund",
+      "funder": "Paul Hamlyn Foundation",
+      "url": "https://www.phf.org.uk/funding/youth-fund",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Our use of cookies",
+        "We use cookies to help our site function and to understand how we can improve our content.",
+        "Before you choose, you can read more about the cookies we use on our cookies page.",
+        "Skip to main content"
+      ]
+    },
+    {
+      "id": "paul-hamlyn-migration",
+      "name": "Paul Hamlyn Foundation \u2014 Migration Fund",
+      "funder": "Paul Hamlyn Foundation",
+      "url": "https://www.phf.org.uk/funding/migration",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Our use of cookies",
+        "We use cookies to help our site function and to understand how we can improve our content.",
+        "Before you choose, you can read more about the cookies we use on our cookies page.",
+        "Skip to main content"
+      ]
+    },
+    {
+      "id": "city-bridge-economic-change",
+      "name": "Communities Building Economic Change",
+      "funder": "City Bridge Foundation",
+      "url": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to main content",
+        "COOKIE STATUS:",
+        "Cookies on this website",
+        "We've put some small files called cookies on your device to make our site work."
+      ]
+    },
+    {
+      "id": "doyly-carte",
+      "name": "Small Charity Grants",
+      "funder": "The D'Oyly Carte Charitable Trust",
+      "url": "https://doylycartecharitabletrust.org/",
+      "change": "blocked",
+      "status": 403,
+      "error": "HTTP 403 Forbidden",
+      "note": "",
+      "title_changed": false,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [],
+      "removed": []
+    },
+    {
+      "id": "quartet-express",
+      "name": "Express Grant Programme",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/express-grant-programme/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to content",
+        "Home > Apply for funding > Apply for a grant >",
+        "Express Grant Programme",
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
+      ]
+    },
+    {
+      "id": "norfolk-breckland",
+      "name": "Breckland Council Communities Grants",
+      "funder": "Norfolk Community Foundation",
+      "url": "https://www.norfolkfoundation.com/funding-support/grants/groups/breckland-council-communities-grants/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Breckland Council Communities Grants 2026/27",
+        "Breckland Council Communities Grants is a funding scheme providing grants of up to \u00a35,000 for groups working in Breckland District.",
+        "Fund details",
+        "The funding is for community projects that can demonstrate their alignment to the priorities of the Breckland Council Communities Grants programme and the Breckland Health and Wellbeing Partnership (see below):"
+      ]
+    },
+    {
+      "id": "pilgrim-historic-buildings",
+      "name": "Historic Buildings and Structures",
+      "funder": "The Pilgrim Trust",
+      "url": "https://www.thepilgrimtrust.org.uk/preservation-and-conservation-grants/historic-buildings-and-structures/",
+      "change": "blocked",
+      "status": 401,
+      "error": "HTTP 401 Unauthorized",
+      "note": "",
+      "title_changed": false,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [],
+      "removed": []
+    },
+    {
+      "id": "toy-trust",
+      "name": "Toy Trust Grants",
+      "funder": "The Toy Trust",
+      "url": "https://www.toytrust.co.uk/apply/",
+      "change": "blocked",
+      "status": 401,
+      "error": "HTTP 401 Unauthorized",
+      "note": "",
+      "title_changed": false,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [],
+      "removed": []
+    },
+    {
+      "id": "bath-west-community-energy-fund",
+      "name": "Bath & West Community Energy Fund",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/bath-west-community-energy-fund/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to content",
+        "Home > Apply for funding > Apply for a grant >",
+        "Bath & West Community Energy Fund",
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
+      ]
+    },
+    {
+      "id": "north-somerset-community-transport-grant",
+      "name": "North Somerset Community Transport Grant",
+      "funder": "Quartet Community Foundation",
+      "url": "https://quartetcf.org.uk/grants/north-somerset-community-transport-grant/",
+      "change": "changed",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
+      "title_changed": true,
+      "dates": [],
+      "money": [],
+      "signals": [],
+      "added": [
+        "Please wait while your request is being verified..."
+      ],
+      "removed": [
+        "Skip to content",
+        "Home > Apply for funding > Apply for a grant >",
+        "North Somerset Community Transport Grant",
+        "DOWNLOAD OUR GUIDE FOR APPLICANTS"
       ]
     },
     {
@@ -773,10 +1033,10 @@
       "name": "Community Wellbeing & Health Fund",
       "funder": "Quartet Community Foundation",
       "url": "https://quartetcf.org.uk/grants/to-improve-wellbeing-and-health-outcomes-through-community-based-support/",
-      "change": "unreachable",
-      "status": 404,
-      "error": "HTTP 404 Not Found",
-      "note": "",
+      "change": "baseline",
+      "status": 200,
+      "error": "",
+      "note": "almost no readable text (may be JavaScript-rendered)",
       "title_changed": false,
       "dates": [],
       "money": [],
