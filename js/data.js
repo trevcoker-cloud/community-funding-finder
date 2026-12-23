@@ -775,7 +775,7 @@ const FUNDS = [
     summary:
       'Up to £8,000 plus coaching for early-stage ventures engaging communities in climate action.',
     description:
-      'Part grant, part support programme. Aimed at founder-led ventures incorporated for less than four years with turnover below £250,000, working on transport, home energy, sustainable food, or waste and consumption. Applications are assessed in rounds: the next round opens on 11 January 2027 at 09:00 and closes on 29 January 2027 at 17:00, or earlier if 60 applications are received.',
+      'Part grant, part support programme. Aimed at founder-led ventures incorporated for less than four years with turnover below £250,000, working on transport, home energy, sustainable food, or waste and consumption. Applications are assessed in rounds: the next round opens on 6 January 2027 at 09:00 and closes on 1 February 2027 at 17:00, or earlier if 650 applications are received. UnLtd says the programme runs until July 2028.',
     categories: ['Environment', 'Social enterprise', 'Community'],
     scope: 'UK-wide',
     scopeDetail: 'UK-wide',
@@ -803,17 +803,17 @@ const FUNDS = [
       'They fund the founder as much as the venture — explain your lived experience and motivation.',
       'Show early traction, even if small.',
     ],
-    opens: '2027-01-11',
-    closes: '2027-01-29',
+    opens: '2027-01-06',
+    closes: '2027-02-01',
     closesTime: '17:00',
     deadlineType: 'rounds',
     dateNote:
-      'Next round listed by UnLtd: 11 January 2027 09:00 to 29 January 2027 17:00 (60 applications). The UnLtd site banner says the next round opens 6 January 2027 at 09:00. Results 1-12 March 2027. Confirm on the UnLtd page.',
-    decisionTime: 'Results 1-12 March 2027',
+      'Next round listed by UnLtd: 6 January 2027 09:00 to 1 February 2027 17:00, capped at 650 applications. UnLtd and its information session listings say Community Climate Action applications reopen on 6 January 2027. Application review 2 February-30 April 2027; results 7-25 June 2027.',
+    decisionTime: 'Results 7-25 June 2027',
     effort: 'Medium',
     applyUrl: 'https://unltd.org.uk/community-climate-action/',
     sourceUrl: 'https://unltd.org.uk/community-climate-action/',
-    verified: '2026-12-22',
+    verified: '2026-12-23',
     confidence: 'check',
   },
   {
