@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-23T13:54:26+00:00",
-  "date": "2026-12-23",
-  "duration_s": 52.9,
+  "run_at": "2026-12-24T13:57:52+00:00",
+  "date": "2026-12-24",
+  "duration_s": 39.7,
   "added": [],
   "queued": [],
   "queued_total": 0,
@@ -10,13 +10,13 @@
     "total": 114,
     "counts": {
       "changed": 11,
-      "baseline": 1,
+      "baseline": 3,
       "unchanged": 93,
-      "blocked": 7,
-      "unreachable": 2
+      "blocked": 4,
+      "unreachable": 3
     },
-    "report": "report-2026-12-23.md",
-    "run_at": "2026-12-23T13:54:56+00:00",
+    "report": "report-2026-12-24.md",
+    "run_at": "2026-12-24T13:58:11+00:00",
     "verified": "2026-10-23"
   },
   "notes": []
