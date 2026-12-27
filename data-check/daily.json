@@ -1,30 +1,44 @@
 {
-  "run_at": "2026-12-26T13:12:59+00:00",
-  "date": "2026-12-26",
-  "duration_s": 39.3,
+  "run_at": "2026-12-27T13:25:05+00:00",
+  "date": "2026-12-27",
+  "duration_s": 70.8,
   "added": [
     {
-      "id": "further-help-with-applications",
-      "name": "further help with applications",
-      "funder": "Trust for London",
-      "reason": "open programme on trustforlondon.org.uk, rolling, up to \u00a3500 as published on the funder's page",
-      "seed": "https://trustforlondon.org.uk/funding/social-justice/disability-justice/"
+      "id": "bristol-city-council-sparking-social-action-in-r",
+      "name": "Bristol City Council Sparking Social Action in Recovery Grant",
+      "funder": "Quartet Community Foundation",
+      "reason": "open programme on quartetcf.org.uk, closes 2027-01-25, \u00a35,000\u2013\u00a310,000 as published on the funder's page",
+      "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/"
+    },
+    {
+      "id": "megawatt-community-energy-fund-grant",
+      "name": "Megawatt Community Energy Fund Grant",
+      "funder": "Quartet Community Foundation",
+      "reason": "open programme on quartetcf.org.uk, closes 2027-04-15, up to \u00a34,000 as published on the funder's page",
+      "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/"
+    },
+    {
+      "id": "access-support-bursary",
+      "name": "Access support bursary",
+      "funder": "Paul Hamlyn Foundation",
+      "reason": "open programme on phf.org.uk, rolling, up to \u00a3750 as published on the funder's page",
+      "seed": "https://www.phf.org.uk/funding/youth-fund"
     }
   ],
   "queued": [],
   "queued_total": 0,
-  "auto_total": 56,
+  "auto_total": 59,
   "check": {
-    "total": 115,
+    "total": 118,
     "counts": {
       "changed": 11,
-      "baseline": 2,
-      "unchanged": 93,
-      "blocked": 7,
-      "unreachable": 2
+      "baseline": 6,
+      "unchanged": 94,
+      "blocked": 4,
+      "unreachable": 3
     },
-    "report": "report-2026-12-26.md",
-    "run_at": "2026-12-26T13:13:24+00:00",
+    "report": "report-2026-12-27.md",
+    "run_at": "2026-12-27T13:25:48+00:00",
     "verified": "2026-10-23"
   },
   "notes": []

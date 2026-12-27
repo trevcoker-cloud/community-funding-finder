@@ -6,7 +6,7 @@
       "label": "Back",
       "seed": "https://quartetcf.org.uk/grants/express-grant-programme/",
       "first_seen": "2026-10-27T10:18:51+00:00",
-      "last_checked": "2026-10-27T10:18:51+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://bbcchildreninneed.co.uk/grants/communities-for-children/communities-for-children-transformative-philanthropy-in-action": {
       "status": "rejected",
@@ -14,7 +14,7 @@
       "label": "Communities for Children",
       "seed": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
       "first_seen": "2026-10-27T10:18:51+00:00",
-      "last_checked": "2026-10-27T10:18:51+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://mkcommunityfoundation.co.uk/apply-for-a-grant/seed-grants": {
       "status": "added",
@@ -140,7 +140,7 @@
       "label": "T G Heckels Fund",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:18:51+00:00",
-      "last_checked": "2026-10-27T10:18:51+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://tnlcommunityfund.org.uk/funding/funding-programmes/the-uk-fund/our-funding-aims": {
       "status": "rejected",
@@ -188,7 +188,7 @@
       "label": "Read More",
       "seed": "https://thekeyfund.co.uk/funding/",
       "first_seen": "2026-10-27T10:18:51+00:00",
-      "last_checked": "2026-10-27T10:18:51+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://coopfoundation.org.uk/how-we-fund/future-communities-fund": {
       "status": "rejected",
@@ -212,7 +212,7 @@
       "label": "general exclusions",
       "seed": "https://www.phf.org.uk/funding/youth-fund",
       "first_seen": "2026-10-27T10:18:51+00:00",
-      "last_checked": "2026-10-27T10:18:51+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://citybridgefoundation.org.uk/funding/economic-justice/communities-building-economic-change": {
       "status": "rejected",
@@ -284,7 +284,7 @@
       "label": "here",
       "seed": "https://quartetcf.org.uk/grants/express-grant-programme/",
       "first_seen": "2026-10-27T10:18:51+00:00",
-      "last_checked": "2026-10-27T10:18:51+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://localgiving.org/sp-energy-networks-community-benefit-funding-Chirmorie-Overhead-Lines": {
       "status": "rejected",
@@ -364,7 +364,7 @@
       "label": "Read More",
       "seed": "https://thekeyfund.co.uk/funding/",
       "first_seen": "2026-10-27T10:18:51+00:00",
-      "last_checked": "2026-10-27T10:18:51+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://coopfoundation.org.uk/how-we-fund/young-gamechangers": {
       "status": "rejected",
@@ -396,7 +396,7 @@
       "label": "Standing with Londoners",
       "seed": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
       "first_seen": "2026-10-27T10:18:51+00:00",
-      "last_checked": "2026-10-27T10:18:51+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://tfaforms.com/5142580": {
       "status": "rejected",
@@ -468,7 +468,7 @@
       "label": "Read More",
       "seed": "https://thekeyfund.co.uk/funding/",
       "first_seen": "2026-10-27T10:18:51+00:00",
-      "last_checked": "2026-10-27T10:18:51+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://coopfoundation.org.uk/how-we-fund/carbon-innovation-fund-2": {
       "status": "rejected",
@@ -504,11 +504,11 @@
     },
     "https://smallwoodtrust.org.uk/local-resilience-fund": {
       "status": "rejected",
-      "reason": "could not be read: connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'smallwoodtrust.org.uk'. (_ssl.c:1032)",
+      "reason": "could not be read: connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'smallwoodtrust.org.uk'. (_ssl.c:1011)",
       "label": "Local Resilience Fund",
       "seed": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://www.therobertsontrust.org.uk/funding/types-of-funding/large-grants": {
       "status": "added",
@@ -602,7 +602,7 @@
       "label": "Read More",
       "seed": "https://thekeyfund.co.uk/funding/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://coopfoundation.org.uk/how-we-fund/funding-futures": {
       "status": "rejected",
@@ -626,7 +626,7 @@
       "label": "Racial Justice Fund",
       "seed": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://trustforlondon.org.uk/funding/help-with-your-application": {
       "status": "rejected",
@@ -646,11 +646,11 @@
     },
     "https://thepilgrimtrust.org.uk/preservation-and-conservation-grants/places-of-worship": {
       "status": "rejected",
-      "reason": "the page lists 12 other programmes \u2014 it is a grants index, not one fund",
+      "reason": "no deadline, no amount and no clear apply route on the page",
       "label": "Places of worship",
       "seed": "https://www.thepilgrimtrust.org.uk/preservation-and-conservation-grants/historic-buildings-and-structures/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://arts.wales/creative-practice": {
       "status": "rejected",
@@ -682,7 +682,7 @@
       "label": "Read More",
       "seed": "https://thekeyfund.co.uk/funding/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://coopfoundation.org.uk/how-we-fund/lead-the-change": {
       "status": "rejected",
@@ -762,7 +762,7 @@
       "label": "Read More",
       "seed": "https://thekeyfund.co.uk/funding/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://coopfoundation.org.uk/how-we-fund/systemic-change-funding": {
       "status": "rejected",
@@ -786,7 +786,7 @@
       "label": "Our approach to funding",
       "seed": "https://www.citybridgefoundation.org.uk/funding/economic-justice",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://therobertsontrust.org.uk/funding/types-of-funding/advancing-racial-justice-fund": {
       "status": "rejected",
@@ -826,7 +826,7 @@
       "label": "Read More",
       "seed": "https://thekeyfund.co.uk/funding/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://garfieldweston.org/what-we-fund/projects-or-activity": {
       "status": "rejected",
@@ -846,11 +846,11 @@
     },
     "https://thepilgrimtrust.org.uk/grants-awarded": {
       "status": "rejected",
-      "reason": "the page lists 29 other programmes \u2014 it is a grants index, not one fund",
-      "label": "Grants awarded",
+      "reason": "the page never mentions organisations, charities or community groups",
+      "label": "Explore featured projects",
       "seed": "https://www.thepilgrimtrust.org.uk/preservation-and-conservation-grants/historic-buildings-and-structures/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://quartetcf.org.uk/grants/bristol-local-food-fund-grant": {
       "status": "rejected",
@@ -866,7 +866,7 @@
       "label": "Read More",
       "seed": "https://thekeyfund.co.uk/funding/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://thepilgrimtrust.org.uk/grants-awarded/360-giving": {
       "status": "rejected",
@@ -882,7 +882,7 @@
       "label": "Shakespeare at the Tobacco Factory Bursary Fund",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://thekeyfund.co.uk/funding/local-access-partnerships": {
       "status": "rejected",
@@ -890,7 +890,7 @@
       "label": "Read More",
       "seed": "https://thekeyfund.co.uk/funding/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://thepilgrimtrust.org.uk/grants-awarded/recent-grant-awards": {
       "status": "rejected",
@@ -906,7 +906,7 @@
       "label": "Bath Women\u2019s Fund",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://thepilgrimtrust.org.uk/getting-started": {
       "status": "rejected",
@@ -922,7 +922,7 @@
       "label": "Bristol Youth & Community Action \u2013 Holiday Activities Grant",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://quartetcf.org.uk/grants/lead-the-change": {
       "status": "rejected",
@@ -946,7 +946,7 @@
       "label": "Wessex Water Environment Fund",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://quartetcf.org.uk/grants/r-w-barnes-bursary-grant": {
       "status": "rejected",
@@ -954,7 +954,7 @@
       "label": "R W Barnes Bursary Grant",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://quartetcf.org.uk/grants/bch-nscp-professional-development-bursary-fund-grant": {
       "status": "rejected",
@@ -962,7 +962,7 @@
       "label": "BCH/NSCP Professional Development Bursary Fund Grant",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://quartetcf.org.uk/grants/bristol-city-council-sparking-social-action-in-recovery-grant": {
       "status": "rejected",
@@ -978,7 +978,7 @@
       "label": "Bristol City Council Culture Fund",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:23:57+00:00",
-      "last_checked": "2026-10-27T10:23:57+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://bbcchildreninneed.co.uk/grants/i-have-a-grant-2": {
       "status": "rejected",
@@ -1002,7 +1002,7 @@
       "label": "North Somerset Community Partnership Grant",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:32:41+00:00",
-      "last_checked": "2026-10-27T10:32:41+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://quartetcf.org.uk/grants/police-and-crime-commissioners-community-fund": {
       "status": "rejected",
@@ -1010,7 +1010,7 @@
       "label": "Police and Crime Commissioner\u2019s Community Fund",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:32:41+00:00",
-      "last_checked": "2026-10-27T10:32:41+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://quartetcf.org.uk/grants/wessex-water-community-fund": {
       "status": "rejected",
@@ -1018,7 +1018,7 @@
       "label": "Wessex Water Community Fund",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:32:41+00:00",
-      "last_checked": "2026-10-27T10:32:41+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://quartetcf.org.uk/grants/bristol-youth-and-play-support-programme": {
       "status": "rejected",
@@ -1026,7 +1026,7 @@
       "label": "Bristol Youth and Play Support Programme",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:32:41+00:00",
-      "last_checked": "2026-10-27T10:32:41+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://quartetcf.org.uk/philanthropy/set-up-a-fund": {
       "status": "rejected",
@@ -1034,7 +1034,7 @@
       "label": "Set up a named fund",
       "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
       "first_seen": "2026-10-27T10:32:41+00:00",
-      "last_checked": "2026-10-27T10:32:41+00:00"
+      "last_checked": "2026-12-27T13:25:05+00:00"
     },
     "https://bbcchildreninneed.co.uk/grantiau/gwnewch-gais-am-grant/ffrwd-gyllido-costau-prosiect": {
       "status": "rejected",
@@ -2007,8 +2007,38 @@
       "reason": "open programme on trustforlondon.org.uk, rolling, up to \u00a3500 as published on the funder's page",
       "first_seen": "2026-12-26T13:12:59+00:00",
       "last_checked": "2026-12-26T13:12:59+00:00"
+    },
+    "https://quartetcf.org.uk/grants/bristol-city-council-sparking-social-action-in-recovery-grant/": {
+      "status": "added",
+      "id": "bristol-city-council-sparking-social-action-in-r",
+      "name": "Bristol City Council Sparking Social Action in Recovery Grant",
+      "funder": "Quartet Community Foundation",
+      "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
+      "reason": "open programme on quartetcf.org.uk, closes 2027-01-25, \u00a35,000\u2013\u00a310,000 as published on the funder's page",
+      "first_seen": "2026-12-27T13:25:05+00:00",
+      "last_checked": "2026-12-27T13:25:05+00:00"
+    },
+    "https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/": {
+      "status": "added",
+      "id": "megawatt-community-energy-fund-grant",
+      "name": "Megawatt Community Energy Fund Grant",
+      "funder": "Quartet Community Foundation",
+      "seed": "https://quartetcf.org.uk/apply-for-funding/apply-for-a-grant/",
+      "reason": "open programme on quartetcf.org.uk, closes 2027-04-15, up to \u00a34,000 as published on the funder's page",
+      "first_seen": "2026-12-27T13:25:05+00:00",
+      "last_checked": "2026-12-27T13:25:05+00:00"
+    },
+    "https://www.phf.org.uk/funding/access-support-bursary": {
+      "status": "added",
+      "id": "access-support-bursary",
+      "name": "Access support bursary",
+      "funder": "Paul Hamlyn Foundation",
+      "seed": "https://www.phf.org.uk/funding/youth-fund",
+      "reason": "open programme on phf.org.uk, rolling, up to \u00a3750 as published on the funder's page",
+      "first_seen": "2026-12-27T13:25:05+00:00",
+      "last_checked": "2026-12-27T13:25:05+00:00"
     }
   },
-  "last_run": "2026-12-26T13:12:59+00:00",
-  "added_total": 56
+  "last_run": "2026-12-27T13:25:05+00:00",
+  "added_total": 59
 }
