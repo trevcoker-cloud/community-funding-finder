@@ -2037,8 +2037,32 @@
       "reason": "open programme on phf.org.uk, rolling, up to \u00a3750 as published on the funder's page",
       "first_seen": "2026-12-27T13:25:05+00:00",
       "last_checked": "2026-12-27T13:25:05+00:00"
+    },
+    "https://phf.org.uk/funding/start-an-application": {
+      "status": "rejected",
+      "reason": "the page title is too generic to name a fund ('Funding')",
+      "label": "our online funding portal",
+      "seed": "https://www.phf.org.uk/funding/access-support-bursary",
+      "first_seen": "2026-12-28T16:46:44+00:00",
+      "last_checked": "2026-12-28T16:46:44+00:00"
+    },
+    "https://phf.org.uk/where-does-our-funding-go": {
+      "status": "rejected",
+      "reason": "the page lists 7 other programmes \u2014 it is a grants index, not one fund",
+      "label": "Where does our funding go?",
+      "seed": "https://www.phf.org.uk/funding/access-support-bursary",
+      "first_seen": "2026-12-28T16:46:44+00:00",
+      "last_checked": "2026-12-28T16:46:44+00:00"
+    },
+    "https://phf.org.uk/funding/for-grant-holders": {
+      "status": "rejected",
+      "reason": "the page is guidance, an index or a sub-fund of a listed programme ('Information for grant holders')",
+      "label": "Information for grant holders",
+      "seed": "https://www.phf.org.uk/funding/access-support-bursary",
+      "first_seen": "2026-12-28T16:46:44+00:00",
+      "last_checked": "2026-12-28T16:46:44+00:00"
     }
   },
-  "last_run": "2026-12-27T13:25:05+00:00",
+  "last_run": "2026-12-28T16:46:44+00:00",
   "added_total": 59
 }
